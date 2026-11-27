@@ -189,3 +189,58 @@ h2 { font-size: 20px; margin: 0; }
 @media (prefers-reduced-motion: reduce) { .opt { transition: none; } }
 .lights[hidden] { display: none; }
 .entry-head .word { order: 3; flex-basis: 100%; }
+
+/* ---------- Der Flug ---------- */
+.game.flight-card { margin-top: 12px; background: linear-gradient(160deg, #3C86D6, #1E5AA8); }
+.pass { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pass > div:first-child { flex: 1; min-width: 180px; }
+.rank { font-size: 26px; font-weight: 800; margin-top: 2px; }
+.stamps { display: flex; flex-wrap: wrap; gap: 6px; font-size: 26px; }
+.dests { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 700px) { .dests { grid-template-columns: repeat(3, 1fr); } }
+.dest { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: var(--card); border-radius: 18px; box-shadow: var(--shadow); text-decoration: none; }
+.dest .dflag { font-size: 30px; }
+.dest b { font-size: 18px; }
+.dest small { color: var(--ink-3); font-size: 14px; font-weight: 700; }
+.dest small.new { color: var(--das); }
+.flight { display: grid; gap: 12px; }
+.sky-box { background: #4F8FDB; height: min(38dvh, 360px); }
+.cockpit { display: grid; gap: 12px; }
+.tower { padding: 16px 18px; }
+.tower-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.round.small { width: 38px; height: 38px; font-size: 16px; }
+.order { font-size: 22px; font-weight: 700; line-height: 1.35; margin: 8px 0 0; }
+.twarn { margin: 10px 0 0; color: var(--no); font-weight: 800; font-size: 17px; }
+.ack { margin: 8px 0 0; color: var(--ok); font-weight: 800; font-size: 17px; }
+.tower.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+@media (prefers-reduced-motion: reduce) { .tower.shake { animation: none; } }
+.panel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 12px; background: #1B1F27; border-radius: 22px; }
+.panel.off { opacity: .55; }
+.ctl { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 14px; border: 0; background: #2A303B; color: #E8EBF0; font-weight: 700; font-size: 13px; line-height: 1.15; min-height: 70px; }
+.lamp { width: 16px; height: 16px; border-radius: 50%; background: #444B57; }
+.ctl.on .lamp { background: #5CE08A; box-shadow: 0 0 10px #5CE08A; }
+.seg-ctl { grid-column: span 2; display: flex; flex-direction: column; gap: 6px; color: #AEB5C2; font-size: 13px; font-weight: 700; }
+.seg-ctl.wide-ctl { grid-column: span 4; }
+.seg-ctl > div { display: flex; gap: 4px; background: #2A303B; border-radius: 14px; padding: 4px; }
+.seg-ctl button { flex: 1; border: 0; border-radius: 10px; background: transparent; color: #E8EBF0; font-weight: 800; font-size: 15px; padding: 10px 4px; }
+.seg-ctl button.on { background: #F2A93B; color: #2A1A00; }
+.glide { position: absolute; right: 18px; top: 22%; bottom: 22%; width: 14px; border-radius: 7px; background: rgba(20, 24, 32, .55); }
+.glide::after { content: ""; position: absolute; left: -6px; right: -6px; top: 50%; height: 2px; background: #fff; }
+.glide i { position: absolute; left: 1px; width: 12px; height: 12px; border-radius: 3px; background: #F2A93B; transform: translateY(-50%) rotate(45deg); top: 50%; transition: top .4s; }
+.spell { font-size: 40px; font-weight: 800; letter-spacing: .02em; margin: 14px 0 16px; text-align: center; word-break: break-word; }
+.gapbox { display: inline-block; min-width: 1.3em; padding: 0 6px; margin: 0 2px; border-radius: 10px; background: var(--accent-soft); border-bottom: 4px solid var(--accent); color: var(--ink-3); }
+.gapbox.filled { color: var(--ink); }
+.opts.two { grid-template-columns: 1fr 1fr; }
+.arrive { text-align: center; }
+.stamp { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 22px; border: 3px dashed var(--der); border-radius: 18px; transform: rotate(-4deg); color: var(--der); }
+.stamp span { font-size: 44px; } .stamp b { font-size: 18px; }
+.stars { font-size: 36px; color: var(--accent); margin-top: 10px; letter-spacing: 4px; }
+.stars span { color: var(--line); }
+.arrive h2 { margin-top: 6px; }
+.klex.wd { text-align: left; margin-top: 12px; }
+@media (min-width: 900px) and (orientation: landscape) {
+  .flight { grid-template-columns: 1.2fr 1fr; align-items: start; }
+  .sky-box { height: calc(100dvh - 48px - env(safe-area-inset-top)); max-height: 680px; }
+}
+.panel[hidden] { display: none; }

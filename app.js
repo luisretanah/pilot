@@ -151,6 +151,7 @@ function bindSearch() {
 function home() {
   setTab('spielen');
   const best = store.get('race', {}); const cups = Object.values(best).filter(p => p <= 3).length;
+  const flown = (store.get('fl', {}).flights || 0) > 0;
   view.innerHTML = `
     <h1>Hallo!</h1>
     ${searchBox()}
@@ -160,7 +161,12 @@ function home() {
       <span class="go">${cups ? 'Weiterfahren' : 'Losfahren'}</span>
       <svg class="art" viewBox="0 0 300 150" aria-hidden="true">${carArt('#E0483D')}</svg>
     </a>
-    <div class="soon"><div>Der Flug<small>kommt bald</small></div><div>Das Match<small>kommt bald</small></div></div>`;
+    <a class="game flight-card" href="#/flug">
+      <h2>Der Flug</h2><p>Hör auf den Tower und lande sicher. Du suchst dir aus, wohin.</p>
+      <span class="go">${flown ? 'Weiterfliegen' : 'Abheben'}</span>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true">${planeArt()}</svg>
+    </a>
+    <div class="soon"><div>Das Match<small>kommt bald</small></div></div>`;
   bindSearch();
 }
 function carArt(col) {
@@ -172,6 +178,15 @@ function carArt(col) {
     <circle cx="70" cy="70" r="20" fill="#1C2230"/><circle cx="70" cy="70" r="8" fill="#B8BDC7"/>
     <circle cx="210" cy="70" r="20" fill="#1C2230"/><circle cx="210" cy="70" r="8" fill="#B8BDC7"/>
     <text x="120" y="64" font-family="ui-rounded, system-ui" font-weight="800" font-size="16" fill="#fff">8</text></g>`;
+}
+function planeArt() {
+  return `<g transform="translate(30 20)">
+    <path d="M10 70 Q10 58 30 56 L190 50 Q235 50 250 62 Q235 74 190 74 L30 78 Q10 80 10 70 Z" fill="#F4F6FA"/>
+    <path d="M200 54 Q228 54 242 62 L212 62 Z" fill="#1C2230" opacity=".8"/>
+    <path d="M95 60 L150 10 L170 10 L135 62 Z" fill="#DDE3EC"/><path d="M95 72 L140 112 L160 112 L130 72 Z" fill="#C9D1DD"/>
+    <path d="M14 60 L4 24 L22 24 L44 58 Z" fill="#F2A93B"/>
+    <rect x="120" y="76" width="40" height="14" rx="7" fill="#9AA5B5"/>
+    ${[60, 80, 100, 120, 140, 160, 180].map(x => `<circle cx="${x}" cy="62" r="3.2" fill="#2A4E8C"/>`).join('')}</g>`;
 }
 function searchPage() {
   setTab('suchen');
@@ -264,6 +279,7 @@ async function route() {
   await READY;
   document.body.classList.remove('racing'); view.classList.remove('wide');
   if (window.stopRace) window.stopRace();
+  if (window.stopFlight) window.stopFlight();
   const [, page, arg] = decodeURIComponent(location.hash.slice(1)).split('/');
   if (!page) home();
   else if (page === 'suchen') searchPage();
@@ -271,6 +287,7 @@ async function route() {
   else if (page === 'thema') topicPage(arg);
   else if (page === 'meine') myPage();
   else if (page === 'rennen' && window.racePage) window.racePage(arg);
+  else if (page === 'flug' && window.flightPage) window.flightPage(arg);
   else home();
   window.scrollTo(0, 0);
 }

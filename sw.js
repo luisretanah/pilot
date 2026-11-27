@@ -1,7 +1,7 @@
 // Offline support. App files: network first, so an update shows on the very next open;
 // the cache is only the fallback when there is no connection. Klexikon answers: network, then cache.
-const VERSION = 'pilot-v1';
-const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'race.js', 'dict.json', 'alias.json', 'manifest.webmanifest',
+const VERSION = 'pilot-v3';
+const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'race.js', 'flight.js', 'dict.json', 'alias.json', 'manifest.webmanifest',
   'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

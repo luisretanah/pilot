@@ -20,7 +20,12 @@ const CIRCUITS = [
     pts: [[.1, .4], [.25, .15], [.5, .25], [.7, .12], [.92, .3], [.8, .55], [.9, .8], [.6, .88], [.45, .65], [.25, .86], [.08, .7]] },
 ];
 const COLORS = ['#E0483D', '#2C6BE0', '#F2A93B', '#2E9B5A', '#8E5BD9', '#111827'];
-const RIVALS = [{ name: 'Blau', col: '#3D7BEA', f: 1.06 }, { name: 'Grün', col: '#33A866', f: .98 }, { name: 'Gelb', col: '#F0B429', f: .90 }];
+// Rivals by slot: the first is the fastest. Names only (no photos, no team logos): a family fan game.
+const SLOT = [{ col: '#FF8000', f: 1.06 }, { col: '#2742A8', f: .98 }, { col: '#0F9D58', f: .90 }];
+const DRIVERS = {
+  guatemala: ['Alonso', 'Hülkenberg', 'Albon'], mexiko: ['Leclerc', 'Russell', 'Gasly'], monaco: ['Hamilton', 'Piastri', 'Sainz'],
+  monza: ['Verstappen', 'Leclerc', 'Antonelli'], silverstone: ['Norris', 'Hamilton', 'Russell'], suzuka: ['Verstappen', 'Norris', 'Piastri'],
+};
 const Q = 12, RIGHT = 1.12, WRONG = .72;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -141,7 +146,7 @@ function mapPage() {
       const ok = unlocked(i);
       return `<a class="circuit ${ok ? '' : 'locked'}" ${ok ? `href="#/rennen/${c.id}"` : 'aria-disabled="true"'}>
         <svg viewBox="-4 -4 108 78" aria-hidden="true"><path d="${trackPath(c.pts)}" class="mini-track"/></svg>
-        <div><b>${c.flag} ${c.name}</b><small>${ok ? c.what : 'Erst einen Pokal auf der Strecke davor holen'}</small></div>
+        <div><b>${c.flag} ${c.name}</b><small>${ok ? `${c.what} · gegen ${DRIVERS[c.id].join(', ')}` : 'Erst einen Pokal auf der Strecke davor holen'}</small></div>
         <span class="cup">${ok ? cup(b[c.id]) : '🔒'}</span></a>`;
     }).join('')}</div>`;
   $$('.paint[data-c]').forEach(p => p.onclick = () => { store.set('car', p.dataset.c); mapPage(); });
@@ -228,7 +233,7 @@ function racePage(id) {
   // race state: progress in "steps"; the player's perfect race is RIGHT*Q steps = 2 laps
   const myCol = store.get('car', COLORS[0]);
   const cars = [{ me: true, col: myCol, name: 'Du', target: 0, shown: 0, lane: 0 },
-    ...RIVALS.map((r, i) => ({ col: r.col, name: r.name, f: r.f * c.diff, target: -.18 * (i + 1), shown: -.18 * (i + 1), lane: i + 1 }))];
+    ...SLOT.map((r, i) => ({ col: r.col, name: DRIVERS[c.id][i], f: r.f * c.diff, target: -.18 * (i + 1), shown: -.18 * (i + 1), lane: i + 1 }))];
   const steps = RIGHT * Q;
   let drift = 0, last = 0, qi = 0, finished = false;
   const misses = [];
@@ -257,7 +262,7 @@ function racePage(id) {
     $('#qbox').innerHTML = `<div class="card qcard start">
       <div class="eyebrow">${c.flag} ${esc(c.name)}</div>
       <h2>${esc(c.what)}</h2>
-      <p class="hint">Jede richtige Antwort macht dich schneller. Hol dir einen Platz auf dem Podest!</p>
+      <p class="hint">Heute fährst du gegen ${DRIVERS[c.id].join(', ')}. Jede richtige Antwort macht dich schneller.</p>
       <button class="btn-go" id="go">Start</button></div>`;
     $('#go').onclick = () => {
       ac(); $('#go').disabled = true;
@@ -336,7 +341,7 @@ function racePage(id) {
     if (place <= 3) fanfare();
     $('#qbox').innerHTML = `<div class="card qcard result">
       <div class="trophy">${place <= 3 ? cup(place) : '🏁'}</div>
-      <h2>${place === 1 ? 'Du hast gewonnen!' : place <= 3 ? `Platz ${place}! Ein Pokal für dich!` : `Platz ${place}`}</h2>
+      <h2>${place === 1 ? `Du hast gewonnen, vor ${esc(order[1].name)}!` : place <= 3 ? `Platz ${place}! Ein Pokal für dich!` : `Platz ${place}`}</h2>
       <ol class="standings">${order.map(x => `<li class="${x.me ? 'me' : ''}"><i style="background:${x.col}"></i>${x.me ? 'Du' : x.name}</li>`).join('')}</ol>
       ${opened ? `<p class="unlock">Neue Strecke frei: ${nextC.flag} ${nextC.name}</p>` : place > 3 ? '<p class="hint">Mit einem Platz auf dem Podest geht es zur nächsten Strecke.</p>' : ''}
       <div class="res-btns">
