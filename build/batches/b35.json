@@ -1,0 +1,3108 @@
+[
+{
+"w": "Waggon",
+"pos": "n",
+"art": "der",
+"pl": "Waggons",
+"wiktionary": [
+"Eisenbahnwagen, Eisenbahnanhänger",
+"Ladung eines Wagens"
+],
+"adult_simple": [
+"ein Wagen von einem Zug"
+]
+},
+{
+"w": "Baute",
+"pos": "n",
+"art": "die",
+"pl": "Bauten",
+"wiktionary": [
+"Bauwerk, Gebäude",
+"Tierbau"
+],
+"adult_simple": [
+"ein Haus oder Gebäude",
+"die Höhle von einem Tier"
+]
+},
+{
+"w": "Siedler",
+"pos": "n",
+"art": "der",
+"pl": "Siedler",
+"wiktionary": [
+"Person, die sich an einem neuen Ort ansässig macht, den sie für geeignet hält"
+],
+"adult_simple": [
+"ein Mensch, der sich an einem neuen Ort ein Zuhause baut"
+]
+},
+{
+"w": "hellen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"erhellen, heller werden",
+"bleichen, heller machen"
+],
+"adult_simple": [
+"heller werden",
+"hell machen"
+]
+},
+{
+"w": "Nana",
+"pos": "n",
+"art": "die",
+"pl": "Nanas",
+"wiktionary": [
+"weibliche Plastik der französischen Künstlerin Niki de Saint Phalle"
+]
+},
+{
+"w": "Apotheker",
+"pos": "n",
+"art": "der",
+"pl": "Apotheker",
+"wiktionary": [
+"Fachmann für Arzneimittel; typischerweise Inhaber oder auch Angestellter einer Apotheke"
+],
+"adult_simple": [
+"ein Mensch, der Medikamente verkauft"
+]
+},
+{
+"w": "Flinte",
+"pos": "n",
+"art": "die",
+"pl": "Flinten",
+"wiktionary": [
+"Gewehr mit glattem Lauf, zum Verschießen von Schrot"
+],
+"adult_simple": [
+"ein langes Gewehr für die Jagd"
+]
+},
+{
+"w": "Deo",
+"pos": "n",
+"art": "das",
+"pl": "Deos",
+"wiktionary": [
+"Deodorant"
+],
+"adult_simple": [
+"ein Mittel, damit man nicht schlecht riecht"
+]
+},
+{
+"w": "Diktator",
+"pos": "n",
+"art": "der",
+"pl": "Diktatoren",
+"wiktionary": [
+"Herrscher mit uneingeschränkter Machtfülle"
+],
+"adult_simple": [
+"ein Herrscher, der alles allein bestimmt"
+]
+},
+{
+"w": "weglassen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas nicht erwähnen oder verwenden",
+"jemanden gehen oder ziehen lassen"
+],
+"adult_simple": [
+"etwas nicht sagen oder nicht benutzen",
+"jemanden gehen lassen"
+]
+},
+{
+"w": "Erkrankung",
+"pos": "n",
+"art": "die",
+"pl": "Erkrankungen",
+"wiktionary": [
+"Störung der körperlichen, kognitiven, sozialen und/oder seelischen Funktionen, die die Leistungsfähigkeit oder das Wohlbefinden eines Lebewesens subjektiv oder intersubjektiv deutlich wahrnehmbar negativ beeinflusst oder eine solche Beeinflussung erwarten lässt"
+],
+"adult_simple": [
+"wenn jemand krank ist"
+]
+},
+{
+"w": "Strang",
+"pos": "n",
+"art": "der",
+"pl": "Stränge",
+"wiktionary": [
+"aus mehreren Fäden biegsamen Materials zusammengewirkter länglicher Strick",
+"lang und schmal sich erstreckender Gegenstand"
+],
+"adult_simple": [
+"ein dickes Seil",
+"eine lange, dünne Linie"
+]
+},
+{
+"w": "Edelstein",
+"pos": "n",
+"art": "der",
+"pl": "Edelsteine",
+"wiktionary": [
+"seltener kostbarer Stein",
+"Speisekartoffel: Sortenname: Edelstein"
+],
+"adult_simple": [
+"ein wertvoller, schöner Stein, zum Beispiel für Schmuck"
+]
+},
+{
+"w": "Aktive",
+"pos": "n",
+"art": "die",
+"pl": "Aktive",
+"wiktionary": [
+"in einer Gruppe – zum Beispiel einem (Sport- oder Karnevals-)Verein – engagierte weibliche Person"
+],
+"adult_simple": [
+"eine Frau, die in einem Club mitmacht"
+]
+},
+{
+"w": "hinziehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas oder jemanden zu einer bestimmten Stelle oder in eine bestimmte Richtung ziehen",
+"etwas oder jemanden an sich ziehen; jemandes Sympathie, Interesse oder Aufmerksamkeit erwecken, auf sich ziehen"
+],
+"adult_simple": [
+"an einen Ort ziehen und dort wohnen",
+"sich zu einem Ort bewegen"
+]
+},
+{
+"w": "Schmuggler",
+"pos": "n",
+"art": "der",
+"pl": "Schmuggler",
+"wiktionary": [
+"Person, die schmuggelt, die Ware illegal über die Staatsgrenze bringt und nicht den notwendigen Zoll und andere Steuern oder Abgaben zahlt"
+],
+"adult_simple": [
+"ein Mensch, der verbotene Waren über die Grenze bringt"
+]
+},
+{
+"w": "Scooter",
+"pos": "n",
+"art": "der",
+"pl": "Scooter",
+"wiktionary": [
+"zusammenklappbarer Stehroller (der durch einen Motor [zumeist Elektromotor] angetrieben wird)",
+"kleineres, einem Motorrad ähnliches, leicht besteigbares Kraftfahrzeug für kürzere Strecken und mäßig hohe Geschwindigkeiten"
+],
+"adult_simple": [
+"ein Roller, mit oder ohne Motor, zum Fahren in der Stadt"
+]
+},
+{
+"w": "Aufbau",
+"pos": "n",
+"art": "der",
+"pl": "Aufbauten",
+"wiktionary": [
+"der Vorgang des Aufbauens eines Gebäudes, eines Systems oder einer sonstwie gearteten Struktur",
+"die Gliederung oder Struktur eines bestehenden Systems (innerer Aufbau)"
+],
+"adult_simple": [
+"das Bauen von etwas",
+"die Form, wie etwas gebaut ist"
+]
+},
+{
+"w": "Waschlappen",
+"pos": "n",
+"art": "der",
+"pl": "Waschlappen",
+"wiktionary": [
+"Tuch zum feuchten Reinigen",
+"Feigling, Schwächling; jemand, der nichts wagt oder zu schwach ist"
+],
+"adult_simple": [
+"ein Tuch zum Waschen des Körpers",
+"ein ängstlicher, schwacher Mensch"
+]
+},
+{
+"w": "Einwanderer",
+"pos": "n",
+"art": "der",
+"pl": "Einwanderer",
+"wiktionary": [
+"eine Person, die aus einem anderen Land kommend in ein neues übersiedelt"
+],
+"adult_simple": [
+"ein Mensch, der in ein anderes Land zieht, um dort zu leben"
+]
+},
+{
+"w": "Mucks",
+"pos": "n",
+"art": "der",
+"pl": "Muckse",
+"wiktionary": [
+"ein hörbares, von einem Menschen verursachtes Geräusch"
+],
+"adult_simple": [
+"ein kleines Geräusch, das ein Mensch macht"
+]
+},
+{
+"w": "vulgär",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die kulturellen, sittlichen Konventionen der Gesellschaft verletzend",
+"gewöhnlich, im Sinne von schlicht, unqualifiziert, nicht wissenschaftlich dargestellt"
+],
+"adult_simple": [
+"unhöflich und grob",
+"einfach und ohne Bildung"
+]
+},
+{
+"w": "campen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"kampieren, seine Freizeit auf einem Zelt- bzw. Campingplatz verbringen",
+"exzessives Warten und Ausharren auf einer Position, um passierenden Gegenspielern aufzulauern"
+],
+"adult_simple": [
+"im Zelt oder Wohnwagen Urlaub machen"
+]
+},
+{
+"w": "bordeaux",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen ins leichte Violett übergehenden roten Farbton aufweisend"
+],
+"adult_simple": [
+"dunkelrot wie Rotwein"
+]
+},
+{
+"w": "ungünstig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Nachteilen verbunden"
+],
+"adult_simple": [
+"nicht gut, mit Problemen für jemanden"
+]
+},
+{
+"w": "Zimmermädchen",
+"pos": "n",
+"art": "das",
+"pl": "Zimmermädchen",
+"wiktionary": [
+"weibliche Person, die für die Pflege von Hotelzimmern beschäftigt ist"
+],
+"adult_simple": [
+"Frau, die im Hotel die Zimmer sauber macht"
+]
+},
+{
+"w": "erlernen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas begreifen und üben (lernen), meist über längere Zeit hinweg und mit dem Ziel, es zu können/beherrschen"
+],
+"adult_simple": [
+"etwas lange üben, bis man es kann"
+]
+},
+{
+"w": "zerstückeln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in einzelne kleinere Teile (Stücke) trennen"
+],
+"adult_simple": [
+"etwas in viele kleine Teile schneiden"
+]
+},
+{
+"w": "Röntgenbild",
+"pos": "n",
+"art": "das",
+"pl": "Röntgenbilder",
+"wiktionary": [
+"Bild, das beim Durchleuchten eines Körpers mit Röntgenstrahlen entsteht"
+],
+"adult_simple": [
+"Bild vom Inneren des Körpers, zum Beispiel von Knochen"
+]
+},
+{
+"w": "geradewegs",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Umweg",
+"ohne Umschweife, offen"
+],
+"adult_simple": [
+"direkt, nicht über andere Orte"
+]
+},
+{
+"w": "Gebäck",
+"pos": "n",
+"art": "das",
+"pl": "Gebäcke",
+"wiktionary": [
+"Speise auf Mehlbasis, welche auf einem Backblech oder in einer Form in einem Ofen oder in Fett in einer Pfanne eine ausreichend lange Zeit ausgebacken wurde"
+],
+"adult_simple": [
+"süße Sachen wie Kekse oder Kuchen, die man im Ofen macht"
+]
+},
+{
+"w": "Mitfahrgelegenheit",
+"pos": "n",
+"art": "die",
+"pl": "Mitfahrgelegenheiten",
+"wiktionary": [
+"Möglichkeit in einem fremden, privaten Auto von einem Ort zu einem anderen zu gelangen"
+],
+"adult_simple": [
+"die Chance, bei jemandem im Auto zu sitzen"
+]
+},
+{
+"w": "Opium",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"getrockneter Milchsaft unreifer Samenkapseln des Schlafmohns"
+],
+"adult_simple": [
+"eine starke Droge aus einer Pflanze, die auch Schmerzen nimmt"
+]
+},
+{
+"w": "Neunter",
+"pos": "n",
+"art": "der",
+"pl": "Neunte",
+"wiktionary": [
+"jemand, der dem Achten folgt (und eventuell dem Zehnten vorausgeht)"
+],
+"adult_simple": [
+"Person, die nach dem Achten kommt"
+]
+},
+{
+"w": "Kupfer",
+"pos": "n",
+"art": "das",
+"pl": "Kupfer",
+"wiktionary": [
+"rotes, leicht formbares Metall, das sich gut als Stromleiter eignet",
+"Gegenstand aus Kupfer"
+],
+"adult_simple": [
+"ein rotbraunes Metall, in dem Strom gut fließt"
+]
+},
+{
+"w": "Lacher",
+"pos": "n",
+"art": "der",
+"pl": "Lacher",
+"wiktionary": [
+"Person, die lacht",
+"kurzes, hörbares Auflachen"
+],
+"adult_simple": [
+"Person, die gerade lacht; ein kurzes Lachen aus dem Mund"
+]
+},
+{
+"w": "Stichwunde",
+"pos": "n",
+"art": "die",
+"pl": "Stichwunden",
+"wiktionary": [
+"eine durch einen Stich entstandene Wunde"
+],
+"adult_simple": [
+"Verletzung von einem Messer oder etwas Spitzem"
+]
+},
+{
+"w": "Goldstück",
+"pos": "n",
+"art": "das",
+"pl": "Goldstücke",
+"wiktionary": [
+"eine kleinere Menge Gold, unverarbeitet oder in Münzen- oder Medaillenform",
+"liebenswerter, wertvoller Mensch, auch als Kosewort"
+],
+"adult_simple": [
+"ein Stück aus Gold, oft eine Münze"
+]
+},
+{
+"w": "abbeißen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit den Zähnen ein Stück abtrennen",
+"mit den Zähnen durchtrennen"
+],
+"adult_simple": [
+"mit den Zähnen ein Stück vom Essen nehmen"
+]
+},
+{
+"w": "selbstständig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Hilfe anderer (auskommend)",
+"unternehmerisch oder freiberuflich tätig"
+],
+"adult_simple": [
+"ohne Hilfe von anderen",
+"mit einer eigenen Firma, ohne Chef"
+]
+},
+{
+"w": "Order",
+"pos": "n",
+"art": "die",
+"pl": "Orders",
+"wiktionary": [
+"Anordnung/Befehl, was zu tun oder zu unterlassen ist",
+"Auftrag, etwas Bestimmtes zu kaufen"
+],
+"adult_simple": [
+"ein Befehl oder ein Auftrag"
+]
+},
+{
+"w": "Autorin",
+"pos": "n",
+"art": "die",
+"pl": "Autorinnen",
+"wiktionary": [
+"Verfasserin",
+"Schriftstellerin"
+],
+"adult_simple": [
+"Frau, die ein Buch oder einen Text schreibt"
+]
+},
+{
+"w": "Bezeichnung",
+"pos": "n",
+"art": "die",
+"pl": "Bezeichnungen",
+"wiktionary": [
+"Code aus Zeichen und Symbolen, der auf einen Gegenstand oder Begriff verweist",
+"Wort, sprachlicher Ausdruck für etwas Gemeintes"
+],
+"adult_simple": [
+"das Wort oder der Name für etwas"
+]
+},
+{
+"w": "Leuchtturm",
+"pos": "n",
+"art": "der",
+"pl": "Leuchttürme",
+"wiktionary": [
+"weithin Lichtsignale ausstrahlender Turm an der Küste"
+],
+"adult_simple": [
+"hoher Turm am Meer mit einem Licht für Schiffe"
+]
+},
+{
+"w": "ungestraft",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne eine Strafe zu bekommen"
+],
+"adult_simple": [
+"ohne dass man eine Strafe bekommt"
+]
+},
+{
+"w": "Auffahrt",
+"pos": "n",
+"art": "die",
+"pl": "Auffahrten",
+"wiktionary": [
+"ansteigender Straßenabschnitt, der zu etwas hinführt",
+"das Befahren eines höher gelegenen Bereiches"
+],
+"adult_simple": [
+"Weg nach oben zu einem Haus oder zur Schnellstraße"
+]
+},
+{
+"w": "schildern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas anschaulich und detailreich erzählen, beschreiben"
+],
+"adult_simple": [
+"genau erzählen, wie etwas war"
+]
+},
+{
+"w": "verschulden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas durch eigene Schuld verursachen, hervorrufen",
+"Schulden aufnehmen; sich Geld leihen"
+],
+"adult_simple": [
+"selbst schuld an etwas sein"
+]
+},
+{
+"w": "anschaffen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas für sich erwerben",
+"Geld mit sexuellen Dienstleistungen verdienen"
+],
+"adult_simple": [
+"etwas kaufen, das man lange behalten will"
+]
+},
+{
+"w": "Verleumdung",
+"pos": "n",
+"art": "die",
+"pl": "Verleumdungen",
+"wiktionary": [
+"Rufschädigung durch falsche Aussagen oder Behauptungen",
+"Straftatbestand des § 187 StGB, der verwirklicht ist, wenn jemand wider besseres Wissen über einen anderen eine unwahre Tatsache, also Vorgänge oder Zustände der Vergangenheit oder der Gegenwart, die dem Beweis zugänglich sind, behauptet, das heißt, als nach seiner eigenen Überzeugung wahr hinstellt oder verbreitet, sie also als Gegenstand fremden Wissens weitergibt, die dazu geeignet ist, diesen verächtlich zu machen, ihn in der öffentlichen Meinung herabzuwürdigen oder seinen Kredit zu gefährden"
+],
+"adult_simple": [
+"falsche Sachen über jemanden erzählen, um ihm zu schaden"
+]
+},
+{
+"w": "erschweren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas schwieriger machen",
+"etwas schwerwiegender, schlimmer machen"
+],
+"adult_simple": [
+"etwas schwerer machen"
+]
+},
+{
+"w": "Atom",
+"pos": "n",
+"art": "das",
+"pl": "Atome",
+"wiktionary": [
+"kleinstes, nicht mehr chemisch weiter teilbares Teilchen mit ausgeglichener elektrischer Ladung"
+],
+"adult_simple": [
+"ein winzig kleiner Teil, aus dem alles besteht"
+]
+},
+{
+"w": "zutun",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu etwas fügen, was schon da ist",
+"schließen/verschließen"
+],
+"adult_simple": [
+"noch etwas dazu in ein Essen machen",
+"etwas schließen"
+]
+},
+{
+"w": "verduften",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Geruch verlieren",
+"sich unauffällig davonmachen, verschwinden"
+],
+"adult_simple": [
+"leise und schnell weggehen"
+]
+},
+{
+"w": "tränken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Tieren, besonders Vieh, zu trinken geben",
+"Gegenstände mit Flüssigkeit anreichern lassen"
+],
+"adult_simple": [
+"einem Tier Wasser zum Trinken geben",
+"etwas ganz nass machen"
+]
+},
+{
+"w": "Ausblick",
+"pos": "n",
+"art": "der",
+"pl": "Ausblicke",
+"wiktionary": [
+"Sicht über eine große Fläche; Aussicht",
+"Vorausschau, Vorschau auf die Zukunft"
+],
+"adult_simple": [
+"das, was man von einem Ort aus sehen kann"
+]
+},
+{
+"w": "Handschuhfach",
+"pos": "n",
+"art": "das",
+"pl": "Handschuhfächer",
+"wiktionary": [
+"Ablage in dem Armaturenbrett der Beifahrerseite in Personen- oder Lastkraftwagen"
+],
+"adult_simple": [
+"kleiner Kasten im Auto, in dem man Papiere lässt"
+]
+},
+{
+"w": "Scheißding",
+"pos": "n",
+"art": "das",
+"pl": "Scheißdinge",
+"wiktionary": [
+"grob abwertend: etwas, das nichts taugt"
+],
+"adult_simple": [
+"etwas, das schlecht ist und ärgert (sehr grob)"
+]
+},
+{
+"w": "Klassentreffen",
+"pos": "n",
+"art": "das",
+"pl": "Klassentreffen",
+"wiktionary": [
+"Treffen ehemaliger Schüler, die in die gleiche Klasse gegangen sind"
+],
+"adult_simple": [
+"Treffen von Leuten, die früher in dieselbe Klasse gingen"
+]
+},
+{
+"w": "updaten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Software, Datei oder Ähnliches auf den neusten Stand bringen; aktualisieren",
+"etwas auf den neusten Stand bringen; aktualisieren"
+],
+"adult_simple": [
+"ein Programm auf die neue Version bringen"
+]
+},
+{
+"w": "Hektar",
+"pos": "n",
+"art": "das",
+"pl": "Hektare",
+"wiktionary": [
+"Flächenmaß, das 100 Ar oder 10 000 Quadratmetern entspricht"
+],
+"adult_simple": [
+"Maß für Land, so groß wie ein großes Feld"
+]
+},
+{
+"w": "Altern",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"Älterwerden"
+],
+"adult_simple": [
+"wenn man immer älter wird"
+]
+},
+{
+"w": "gewährleisten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"garantieren, versichern, dass etwas sichergestellt ist"
+],
+"adult_simple": [
+"sicher dafür sorgen, dass etwas so ist"
+]
+},
+{
+"w": "Bogenschütze",
+"pos": "n",
+"art": "der",
+"pl": "Bogenschützen",
+"wiktionary": [
+"Sportler, der mit Pfeil und Bogen schießt",
+"Soldat, der mit Pfeil und Bogen schießt"
+],
+"adult_simple": [
+"Person, die mit Pfeil und Bogen schießt"
+]
+},
+{
+"w": "Komponist",
+"pos": "n",
+"art": "der",
+"pl": "Komponisten",
+"wiktionary": [
+"Künstler, der musikalische Werke schafft"
+],
+"adult_simple": [
+"Person, die Musik schreibt"
+]
+},
+{
+"w": "schwinden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in bedenklichem Maße nachlassen",
+"allmählich verschwinden"
+],
+"adult_simple": [
+"immer weniger werden"
+]
+},
+{
+"w": "Latino",
+"pos": "n",
+"art": "der",
+"pl": "Latinos",
+"wiktionary": [
+"Einwohner von Amerika mit lateinamerikanischen Wurzeln"
+],
+"adult_simple": [
+"Mann aus Südamerika oder Mittelamerika oder mit Familie von dort"
+]
+},
+{
+"w": "teilweise",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nur einen Teil (insbesondere einer Handlung) betreffend"
+],
+"adult_simple": [
+"nicht ganz, nur zum Teil"
+]
+},
+{
+"w": "Bauchschmerz",
+"pos": "n",
+"art": "der",
+"pl": "Bauchschmerzen",
+"wiktionary": [
+"meist Plural:",
+"Schmerzgefühl im Bauch"
+],
+"adult_simple": [
+"Schmerz im Bauch"
+]
+},
+{
+"w": "Karibik",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"südöstlicher Teil des Amerikanischen Mittelmeers mit der Inselwelt dieses Meeres"
+],
+"adult_simple": [
+"Meer mit vielen Inseln, warm, bei Mittelamerika"
+]
+},
+{
+"w": "regelrecht",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Regeln entsprechend",
+"wirklich, real, tatsächlich"
+],
+"adult_simple": [
+"wirklich, genau so"
+]
+},
+{
+"w": "Rampe",
+"pos": "n",
+"art": "die",
+"pl": "Rampen",
+"wiktionary": [
+"eine schräge Auffahrt",
+"erhöhter Bereich zum Be- und Entladen von Fahrzeugen"
+],
+"adult_simple": [
+"schräger Weg, auf dem man etwas hoch oder runter bringt"
+]
+},
+{
+"w": "Corps",
+"pos": "n",
+"art": "das",
+"pl": "Corps",
+"wiktionary": [
+"Großverband, dem oft mehrere Divisionen unterstehen",
+"Organisationsform von Studenten"
+]
+},
+{
+"w": "wohlhabend",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"großes Vermögen besitzend"
+],
+"adult_simple": [
+"mit viel Geld"
+]
+},
+{
+"w": "verrichten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Aktivität oder Arbeit ausführen"
+],
+"adult_simple": [
+"eine Arbeit machen"
+]
+},
+{
+"w": "ausarbeiten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas, das als Entwurf schon vorhanden ist, bis ins Detail fertig machen"
+],
+"adult_simple": [
+"einen Plan oder Text genau und fertig machen"
+]
+},
+{
+"w": "vorfinden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"beim Eintreffen an einem Ort oder in einer (neuen) Situation etwas/jemanden (in besonderer Art und Weise oder in einem besonderen Zustand) antreffen"
+],
+"adult_simple": [
+"etwas an einem Ort sehen, wenn man ankommt"
+]
+},
+{
+"w": "Quark",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"geronnenes, weiß ausgeflocktes Eiweiß (Kasein) der Kuhmilch",
+"Unsinn"
+],
+"adult_simple": [
+"weißes, weiches Essen aus Milch",
+"Unsinn"
+]
+},
+{
+"w": "brocken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas in unregelmäßige Stücke zerteilen, zerbrechen, zerreißen",
+"reife Früchte vom Strauch oder Baum ernten, pflücken; Pflanzen mit dem Stiel ernten, abreißen, sammeln"
+],
+"adult_simple": [
+"etwas in kleine Stücke brechen"
+]
+},
+{
+"w": "machbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"so, dass man es durchführen/machen kann"
+],
+"adult_simple": [
+"so, dass man es tun kann"
+]
+},
+{
+"w": "Großmaul",
+"pos": "n",
+"art": "das",
+"pl": "Großmäuler",
+"wiktionary": [
+"Person, die den Mund zu voll nimmt; Angeber"
+],
+"adult_simple": [
+"Person, die viel redet und sich wichtig macht"
+]
+},
+{
+"w": "Beleuchtung",
+"pos": "n",
+"art": "die",
+"pl": "Beleuchtungen",
+"wiktionary": [
+"optische Ausleuchtung und Erhellung eines Raumes oder Objektes mit Kunstlicht"
+],
+"adult_simple": [
+"Licht in einem Raum oder an einem Ort"
+]
+},
+{
+"w": "zynisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"boshaft und verletzend; in Art des Zynismus"
+],
+"adult_simple": [
+"gemein, so dass man darüber lacht und andere traurig sind"
+]
+},
+{
+"w": "Heimatstadt",
+"pos": "n",
+"art": "die",
+"pl": "Heimatstädte",
+"wiktionary": [
+"die Stadt, in der man sich zuhause fühlt (oft die Stadt, in der man geboren und/oder aufgewachsen ist)"
+],
+"adult_simple": [
+"die Stadt, in der man aufgewachsen ist"
+]
+},
+{
+"w": "Salami",
+"pos": "n",
+"art": "die",
+"pl": "Salami",
+"wiktionary": [
+"eine ursprünglich in Italien produzierte, stark gewürzte, luftgetrockene Dauerwurst aus Rind- oder Schweinefleisch - in früheren Zeiten auch aus Esels- oder Maultierfleisch -, deren Haut traditionell durch den Trocknungsprozess an der Luft mit einem Naturschimmelbelag überzogen wird"
+],
+"adult_simple": [
+"kalte Scheiben vom Schwein, die man aufs Brot legt"
+]
+},
+{
+"w": "Hinterhof",
+"pos": "n",
+"art": "der",
+"pl": "Hinterhöfe",
+"wiktionary": [
+"freier Platz auf der Rückseite eines Gebäudes"
+],
+"adult_simple": [
+"Platz hinter dem Haus"
+]
+},
+{
+"w": "Vorstellungskraft",
+"pos": "n",
+"art": "die",
+"pl": "Vorstellungskräfte",
+"wiktionary": [
+"Fähigkeit, sich einen Gegenstand, eine Person oder eine Szene anschaulich und bildhaft vorzustellen"
+],
+"adult_simple": [
+"die Fähigkeit, sich etwas im Kopf zu denken und zu sehen"
+]
+},
+{
+"w": "Kontaktlinse",
+"pos": "n",
+"art": "die",
+"pl": "Kontaktlinsen",
+"wiktionary": [
+"als Sehhilfe anstelle einer Brille getragene, ehemals aus Glas, heutzutage aus verschiedenen Kunststoffen gefertigte kleine, dünne Linse, die direkt vor die Pupille platziert wird, wo sie durch Kontakt mit der Augenflüssigkeit haften bleibt"
+],
+"adult_simple": [
+"kleines Glas, das man statt einer Brille im Auge trägt"
+]
+},
+{
+"w": "Kirchenglocke",
+"pos": "n",
+"art": "die",
+"pl": "Kirchenglocken",
+"wiktionary": [
+"Glocke, die zum Geläut einer Kirche gehört"
+],
+"adult_simple": [
+"große Glocke an einer Kirche"
+]
+},
+{
+"w": "Original",
+"pos": "n",
+"art": "das",
+"pl": "Originale",
+"wiktionary": [
+"erste Fassung eines Textes, Bildes oder Ähnliches",
+"von einem Künstler geschaffenes, von anderen Leuten unangetastetes, unverändertes und nicht kopiertes Werk"
+],
+"adult_simple": [
+"das erste echte Stück, keine Kopie"
+]
+},
+{
+"w": "Abweichung",
+"pos": "n",
+"art": "die",
+"pl": "Abweichungen",
+"wiktionary": [
+"die Nichterfüllung einer Regelmäßigkeit",
+"Verletzung einer grammatischen Regel oder Verstoß gegen eine geltende Sprachnorm oder -konvention"
+],
+"adult_simple": [
+"ein Unterschied zu dem, was normal oder geplant ist"
+]
+},
+{
+"w": "knallhart",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ganz besonders hart, mit besonderer Strenge, durch besondere Brutalität ausgezeichnet, unter besonders schwierigen Bedingungen"
+],
+"adult_simple": [
+"sehr streng und ohne Mitleid"
+]
+},
+{
+"w": "Kraftwerk",
+"pos": "n",
+"art": "das",
+"pl": "Kraftwerke",
+"wiktionary": [
+"technischer Betrieb, in dem elektrische Energie erzeugt wird"
+],
+"adult_simple": [
+"Anlage, die Strom macht"
+]
+},
+{
+"w": "walten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine bestimmende oder herrschende Funktion erfüllen",
+"deutlich zum Ausdruck kommen"
+],
+"adult_simple": [
+"herrschen und bestimmen"
+]
+},
+{
+"w": "Mitgift",
+"pos": "n",
+"art": "die",
+"pl": "Mitgiften",
+"wiktionary": [
+"Vermögen, in Form von Geld, Gütern oder Hausrat, das die Eltern ihrer Tochter bei der zukünftigen Heirat mitgeben"
+],
+"adult_simple": [
+"Geld und Dinge, die eine Braut früher von ihren Eltern bekam"
+]
+},
+{
+"w": "Aktentasche",
+"pos": "n",
+"art": "die",
+"pl": "Aktentaschen",
+"wiktionary": [
+"Tasche für den Transport von Akten, Büchern und sonstigen Büromaterialien"
+],
+"adult_simple": [
+"Tasche für Papiere und Bücher, oft für die Arbeit"
+]
+},
+{
+"w": "Besorgung",
+"pos": "n",
+"art": "die",
+"pl": "Besorgungen",
+"wiktionary": [
+"Heranschaffen von Gütern oder Erledigen von Aufgaben"
+],
+"adult_simple": [
+"etwas, das man einkauft oder erledigt"
+]
+},
+{
+"w": "Suchtrupp",
+"pos": "n",
+"art": "der",
+"pl": "Suchtrupps",
+"wiktionary": [
+"Personengruppe, deren Aufgabe die Suche nach einem vermissten Gegenstand oder Lebewesen ist"
+],
+"adult_simple": [
+"Gruppe von Leuten, die nach jemandem sucht"
+]
+},
+{
+"w": "heften",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Klammern vorläufig oder dauerhaft verbinden",
+"mit Fäden vorläufig verbinden"
+],
+"adult_simple": [
+"Blätter mit Draht oder Faden zusammen machen"
+]
+},
+{
+"w": "schmal",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wenig breit, keine große Ausdehnung in der Breite aufweisend",
+"wenig, knapp, unzureichend"
+],
+"adult_simple": [
+"nicht breit"
+]
+},
+{
+"w": "wegfliegen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich durch die Luft (fliegend) entfernen",
+"sich mit einem Flugzeug auf eine Reise begeben"
+],
+"adult_simple": [
+"in der Luft weggehen"
+]
+},
+{
+"w": "Ägyptisch",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"die ausgestorbene afroasiatische Sprache der alten Ägypter, die eine eigene Sprachfamilie darstellt"
+],
+"adult_simple": [
+"die Sprache der alten Ägypter"
+]
+},
+{
+"w": "Pflaume",
+"pos": "n",
+"art": "die",
+"pl": "Pflaumen",
+"wiktionary": [
+"Baum, der zu den Rosengewächsen zählt",
+"Frucht des Pflaumenbaums"
+],
+"adult_simple": [
+"kleines, rundes Obst mit einem Kern"
+]
+},
+{
+"w": "wortwörtlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ganz genau dem Wortlaut entsprechend, Wort für Wort übereinstimmend"
+],
+"adult_simple": [
+"genau mit den gleichen Worten"
+]
+},
+{
+"w": "Tresorraum",
+"pos": "n",
+"art": "der",
+"pl": "Tresorräume",
+"wiktionary": [
+"besonders gut gesicherter und verschlossener Raum zur Aufbewahrung großer Geldsummen oder wertvoller Gegenstände"
+],
+"adult_simple": [
+"sicherer, verschlossener Raum für Geld und wichtige Dinge"
+]
+},
+{
+"w": "vergebens",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu keinem Erfolg führend"
+],
+"adult_simple": [
+"ohne Erfolg, umsonst"
+]
+},
+{
+"w": "Brise",
+"pos": "n",
+"art": "die",
+"pl": "Brisen",
+"wiktionary": [
+"ein leichter (See-)Wind"
+],
+"adult_simple": [
+"leichter Wind"
+]
+},
+{
+"w": "Krishna",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"Inkarnation (Avatar) des hinduistischen Gottes Vishnu"
+]
+},
+{
+"w": "unverantwortlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"keine Verantwortung habend"
+],
+"adult_simple": [
+"so, dass man damit andere in Gefahr bringt"
+]
+},
+{
+"w": "Redakteur",
+"pos": "n",
+"art": "der",
+"pl": "Redakteure",
+"wiktionary": [
+"Person, die in den Medien (Fernsehen, Presse, Rundfunk, Verlage) Manuskripte abfasst, überarbeitet und verbessert"
+],
+"adult_simple": [
+"Person, die bei Zeitung oder Fernsehen Texte schreibt und prüft"
+]
+},
+{
+"w": "mailen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine E-Mail versenden, schicken"
+],
+"adult_simple": [
+"eine Nachricht am Computer schicken"
+]
+},
+{
+"w": "Pimmel",
+"pos": "n",
+"art": "der",
+"pl": "Pimmel",
+"wiktionary": [
+"männliches Geschlechtsglied"
+],
+"adult_simple": [
+"das männliche Teil zwischen den Beinen (grob)"
+]
+},
+{
+"w": "Straßenrand",
+"pos": "n",
+"art": "der",
+"pl": "Straßenränder",
+"wiktionary": [
+"seitliche Grenze einer Straße"
+],
+"adult_simple": [
+"der Rand der Straße"
+]
+},
+{
+"w": "Ecstasy",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"Droge aus künstlich hergestellten Amphetaminderivaten, die zumeist in Form von Tabletten konsumiert wird",
+"vom englischen ecstasy ^(→ en) ‚ Ekstase‘, das auf das altfranzösische extasie zurückgeht, dem seinerseits das spätlateinische ecstasis ^(→ la) zugrunde liegt; diesem ging das altgriechische ἔκστασις (ekstasis^☆) ^(→ grc) ‚Aus-sich-Heraustreten‘ voraus"
+],
+"adult_simple": [
+"eine Droge, die es oft als Tablette gibt"
+]
+},
+{
+"w": "Frachtraum",
+"pos": "n",
+"art": "der",
+"pl": "Frachträume",
+"wiktionary": [
+"Raum, in dem Waren für den Transport untergebracht werden können"
+],
+"adult_simple": [
+"Raum im Schiff oder Flugzeug für Waren"
+]
+},
+{
+"w": "unangemessen",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht angemessen, nicht passend für die Umstände"
+],
+"adult_simple": [
+"nicht richtig für die Situation"
+]
+},
+{
+"w": "Bündel",
+"pos": "n",
+"art": "das",
+"pl": "Bündel",
+"wiktionary": [
+"etwas Zusammengebundenes oder Zusammengefasstes"
+],
+"adult_simple": [
+"mehrere Dinge, die mit einem Band zusammen sind"
+]
+},
+{
+"w": "Außenposten",
+"pos": "n",
+"art": "der",
+"pl": "Außenposten",
+"wiktionary": [
+"Standort fern vom Zentrum"
+],
+"adult_simple": [
+"Ort weit weg von der Mitte"
+]
+},
+{
+"w": "kitschig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"künstlerisch minderwertig und geschmacklos; zu Kitsch gehörend; unter Kitsch fallend"
+],
+"adult_simple": [
+"zu süß und ohne guten Geschmack"
+]
+},
+{
+"w": "Wichtigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Wichtigkeiten",
+"wiktionary": [
+"Eigenschaft, bedeutsam, wichtig zu sein",
+"Eigenschaft, notwendig zu sein"
+],
+"adult_simple": [
+"wie wichtig etwas ist"
+]
+},
+{
+"w": "Spa",
+"pos": "n",
+"art": "das",
+"pl": "Spas",
+"wiktionary": [
+"Heilbad (als Kurort oder in Kurorten); Heilquelle, Mineralquelle",
+"Bereich in Hotels, Ferienanlagen, der als Schwimmbad, zur Wasseranwendung, als Sauna, Entspannungsraum, Fitnessraum oder zur Gesundheitspflege, Massage genutzt wird"
+],
+"adult_simple": [
+"Ort zum Entspannen, mit warmem Wasser"
+]
+},
+{
+"w": "Juwelier",
+"pos": "n",
+"art": "der",
+"pl": "Juweliere",
+"wiktionary": [
+"jemand, der teuren Schmuck verkauft",
+"das Geschäft von jemandem, der teuren Schmuck verkauft"
+],
+"adult_simple": [
+"Person oder Geschäft, die teuren Schmuck verkauft"
+]
+},
+{
+"w": "Mediziner",
+"pos": "n",
+"art": "der",
+"pl": "Mediziner",
+"wiktionary": [
+"Person, die Medizin studiert hat"
+],
+"adult_simple": [
+"Person, die Arzt oder Ärztin ist"
+]
+},
+{
+"w": "Vertretung",
+"pos": "n",
+"art": "die",
+"pl": "Vertretungen",
+"wiktionary": [
+"Person, die jemanden vorübergehend vertritt",
+"Person, die jemanden vorübergehend vertritt / Person oder Gruppe von Personen, Delegation, deren Aufgabe es ist, jemanden, etwas zu vertreten"
+],
+"adult_simple": [
+"Person, die für eine andere kurz die Arbeit macht"
+]
+},
+{
+"w": "anfragen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Frage an jemanden richten; etwas wissen wollen; etwas erbeten"
+],
+"adult_simple": [
+"jemanden etwas fragen oder um etwas bitten"
+]
+},
+{
+"w": "abwehren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas oder jemanden zurückschlagen, um auf einen Angriff zu reagieren",
+"eine Bedrohung, einen Schlag oder Ähnliches verhindern"
+],
+"adult_simple": [
+"sich wehren, damit etwas nicht kommt"
+]
+},
+{
+"w": "Umlauf",
+"pos": "n",
+"art": "der",
+"pl": "Umläufe",
+"wiktionary": [
+"fortgesetzte Weitergabe von etwas, häufig über Zahlungsmittel oder auch Akten",
+"einmalige oder wiederholte Bewegung eines Himmelskörpers um ein Zentralgestirn, auch für die dazu benötigte Zeit"
+],
+"adult_simple": [
+"wenn etwas von Hand zu Hand geht oder im Kreis läuft"
+]
+},
+{
+"w": "Schrein",
+"pos": "n",
+"art": "der",
+"pl": "Schreine",
+"wiktionary": [
+"ein verschließbarer, meist kastenförmiger oder schrankähnlicher Behälter zur Aufbewahrung von kostbaren Dingen wie Reliquien oder Ähnlichem",
+"ein Bauwerk zur Aufbewahrung heiliger Gegenstände, besonders die japanischen Shinto-Kultstätten, die meist als schlichte Holzbauten in heiligen Bezirken realisiert sind"
+],
+"adult_simple": [
+"verschlossener Kasten oder kleiner Ort für etwas Heiliges"
+]
+},
+{
+"w": "Schleim",
+"pos": "n",
+"art": "der",
+"pl": "Schleime",
+"wiktionary": [
+"zähflüssige, klebrige Masse, gebildet von Drüsen bei Mensch, Tier und Pflanze",
+"dickflüssige, breiartige Speise"
+],
+"adult_simple": [
+"dicke, nasse Flüssigkeit, zum Beispiel in der Nase"
+]
+},
+{
+"w": "Beherrschung",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"das Ausüben der Kontrolle über etwas/jemanden",
+"Fähigkeit zur Kontrolle über sich selbst"
+],
+"adult_simple": [
+"die Fähigkeit, ruhig zu bleiben",
+"die Kontrolle über etwas oder jemanden"
+]
+},
+{
+"w": "Ausdauer",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Fähigkeit, etwas über längere Zeit unnachgiebig, beständig durchzuhalten",
+"„Widerstandsfähigkeit des Organismus gegen Ermüdung und die schnelle Regenerationsfähigkeit nach einer Belastung“"
+],
+"adult_simple": [
+"die Kraft, lange etwas zu tun, ohne müde zu werden"
+]
+},
+{
+"w": "schäbig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Spuren von Schaben tragend; abgewetzt, abgenutzt, abgetragen sein, hässlich, alt, minderwertig, verschlissen",
+"gewöhnlich, zwielichtig, von zweifelhaftem Ruf, moralisch anfechtbar sein"
+],
+"adult_simple": [
+"alt und kaputt, in schlechtem Zustand",
+"gemein"
+]
+},
+{
+"w": "Bewertung",
+"pos": "n",
+"art": "die",
+"pl": "Bewertungen",
+"wiktionary": [
+"Vorgang, der den Wert von etwas abschätzt, festlegt"
+],
+"adult_simple": [
+"Urteil darüber, wie gut etwas ist"
+]
+},
+{
+"w": "durchschnittlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"im Mittel; dem Durchschnitt entsprechend, diesen repräsentierend, in der Art und Weise des Durchschnitts",
+"nicht bemerkenswert, mittelmäßig, bescheiden"
+],
+"adult_simple": [
+"nicht besonders gut, nicht besonders schlecht"
+]
+},
+{
+"w": "freinehmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich selber (von einer anstrengenden Tätigkeit) eine Auszeit verschaffen"
+],
+"adult_simple": [
+"einen Tag nicht zur Arbeit gehen"
+]
+},
+{
+"w": "Jarl",
+"pos": "n",
+"art": "der",
+"pl": "Jarls",
+"wiktionary": [
+"Adelstitel, dem Grafen entsprechend",
+"Adeliger mit dem Titel eines Jarls"
+]
+},
+{
+"w": "abbauen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bauliche und andere (auch zeitweilig errichteten) technische oder künstliche Anlagen, Einrichtungen, Aufbauten und Ähnliches beseitigen, zurückbauen",
+"Rohstoffe, Baustoffe vor allem durch Bergbau und ähnliche Technologien gewinnen"
+],
+"adult_simple": [
+"etwas Gebautes wieder wegnehmen"
+]
+},
+{
+"w": "erhaben",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(als Mensch) darüberstehend, unangreifbar; andere weit übertreffend",
+"aus der Fläche nach oben gewölbt"
+],
+"adult_simple": [
+"so schön und groß, dass man still wird"
+]
+},
+{
+"w": "festbinden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit einem Seil (Band) befestigen"
+],
+"adult_simple": [
+"mit einem Seil fest machen"
+]
+},
+{
+"w": "Latte",
+"pos": "n",
+"art": "die",
+"pl": "Latten",
+"wiktionary": [
+"langes, vierkantiges Holz, dünner als ein Balken, dicker als eine Leiste und schmaler als ein Brett",
+"waagerechter Teil eines Tores"
+],
+"adult_simple": [
+"langes, dünnes Stück Holz"
+]
+},
+{
+"w": "Zugabe",
+"pos": "n",
+"art": "die",
+"pl": "Zugaben",
+"wiktionary": [
+"nach einem Konzert zusätzlich gespieltes Stück",
+"das Hinzufügen von Dingen"
+],
+"adult_simple": [
+"noch ein Lied nach dem Konzert",
+"etwas, das man noch dazu bekommt"
+]
+},
+{
+"w": "barfuß",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Schuhe und Strümpfe, mit nackten Füßen"
+],
+"adult_simple": [
+"ohne Schuhe und Socken"
+]
+},
+{
+"w": "Rücktritt",
+"pos": "n",
+"art": "der",
+"pl": "Rücktritte",
+"wiktionary": [
+"Ausscheiden aus einem Amt oder Dienst",
+"Erklärung, dass eine Vereinbarung nicht wahrgenommen wird"
+],
+"adult_simple": [
+"wenn jemand seine Arbeit im Amt nicht mehr macht"
+]
+},
+{
+"w": "Polo",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"Ballsportart zu Pferd"
+],
+"adult_simple": [
+"Spiel, bei dem man auf Pferden einen Ball mit einem Stock schlägt"
+]
+},
+{
+"w": "Kanne",
+"pos": "n",
+"art": "die",
+"pl": "Kannen",
+"wiktionary": [
+"größeres Gefäß für Flüssigkeiten"
+],
+"adult_simple": [
+"Behälter für Tee oder Kaffee"
+]
+},
+{
+"w": "aufmuntern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"versuchen, jemandem mehr Freude oder Fröhlichkeit zu geben",
+"versuchen, jemandem mehr Mut zu geben"
+],
+"adult_simple": [
+"jemanden wieder froh machen"
+]
+},
+{
+"w": "beibehalten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas nicht verändern"
+],
+"adult_simple": [
+"etwas so lassen, wie es ist"
+]
+},
+{
+"w": "aufholen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"oder einen Rückstand oder eine Verspätung verringern",
+"etwas an einem Seil nach oben ziehen"
+],
+"adult_simple": [
+"schneller sein, um den Abstand kleiner zu machen"
+]
+},
+{
+"w": "Krücke",
+"pos": "n",
+"art": "die",
+"pl": "Krücken",
+"wiktionary": [
+"mit einem Handgriff versehener Stock für an den Beinen verletzte oder gehbehinderte Personen",
+"ein Hilfsmittel"
+],
+"adult_simple": [
+"Stock, der beim Gehen hilft, wenn das Bein verletzt ist"
+]
+},
+{
+"w": "Mutant",
+"pos": "n",
+"art": "der",
+"pl": "Mutanten",
+"wiktionary": [
+"Individuum mit durch Mutation verändertem Erbgut",
+"(Chor-)Knabe im Stimmwechsel"
+],
+"adult_simple": [
+"Lebewesen, das anders ist als seine Eltern, zum Beispiel im Film"
+]
+},
+{
+"w": "Blinder",
+"pos": "n",
+"art": "der",
+"pl": "Blinde",
+"wiktionary": [
+"Person, die nicht sehen kann"
+],
+"adult_simple": [
+"Mann, der nicht sehen kann"
+]
+},
+{
+"w": "einklemmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas so zwischen zwei Gegenständen platzieren, dass es nicht ohne weiteres bewegt werden kann"
+],
+"adult_simple": [
+"etwas so drücken, dass es nicht mehr raus geht"
+]
+},
+{
+"w": "Movie",
+"pos": "n",
+"art": "das",
+"pl": "Movies",
+"wiktionary": [
+"für die Vorführung im Kino oder die Ausstrahlung im Fernsehen produzierte Abfolge von Szenen aus bewegten Bildern, in denen zumeist der Fortgang einer durchgehenden Handlung dargestellt wird"
+]
+},
+{
+"w": "patschen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit etwas (meist der Hand) (auf eine Flüssigkeit, zum Beispiel Wasser) schlagen, so dass ein klatschendes Geräusch erklingt",
+"mit einem klatschenden Geräusch irgendwo aufschlagen/hineinfallen"
+],
+"adult_simple": [
+"mit der flachen Hand auf Wasser oder etwas Weiches schlagen"
+]
+},
+{
+"w": "Hochzeitskleid",
+"pos": "n",
+"art": "das",
+"pl": "Hochzeitskleider",
+"wiktionary": [
+"Kleid, das am Tag der Trauung von der Braut getragen wird"
+],
+"adult_simple": [
+"Kleid, das die Braut bei der Hochzeit trägt"
+]
+},
+{
+"w": "Genugtuung",
+"pos": "n",
+"art": "die",
+"pl": "Genugtuungen",
+"wiktionary": [
+"das Gefühl, das Richtige und Notwendige getan zu haben",
+"Maßnahme, um einen materiellen oder immateriellen Schaden auszugleichen"
+],
+"adult_simple": [
+"gutes Gefühl, weil man etwas Richtiges getan hat"
+]
+},
+{
+"w": "Norm",
+"pos": "n",
+"art": "die",
+"pl": "Normen",
+"wiktionary": [
+"etwas, das für eine bestimmte Gruppe von Personen verbindlich ist",
+"ein Schriftstück, auf das sich interessierte Kreise durch Mitarbeit in einem Normenausschuss geeinigt haben, das Empfehlungscharakter besitzt und das durch ein Gesetz, eine Verordnung oder einen Vertrag verbindlich gemacht werden kann"
+],
+"adult_simple": [
+"eine Regel, nach der sich alle richten"
+]
+},
+{
+"w": "impulsiv",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"plötzlichen Eingebungen folgend"
+],
+"adult_simple": [
+"so, dass man schnell und ohne Nachdenken handelt"
+]
+},
+{
+"w": "Maultier",
+"pos": "n",
+"art": "das",
+"pl": "Maultiere",
+"wiktionary": [
+"die Kreuzung einer Pferdestute und eines Eselhengstes"
+],
+"adult_simple": [
+"Tier, dessen Mutter ein Pferd und dessen Vater ein Esel ist"
+]
+},
+{
+"w": "Henne",
+"pos": "n",
+"art": "die",
+"pl": "Hennen",
+"wiktionary": [
+"weiblicher Vogel (insbesondere bei Hühnern)"
+],
+"adult_simple": [
+"das Huhn, das Eier legt"
+]
+},
+{
+"w": "Symbiont",
+"pos": "n",
+"art": "der",
+"pl": "Symbionten",
+"wiktionary": [
+"Lebewesen, das in Symbiose mit einem anderen Lebewesen lebt"
+],
+"adult_simple": [
+"Lebewesen, das mit einem anderen eng zusammen lebt"
+]
+},
+{
+"w": "Pott",
+"pos": "n",
+"art": "der",
+"pl": "Pötte",
+"wiktionary": [
+"Trinkgefäß",
+"größeres Gefäß im Haushalt; häufig Kochtopf"
+],
+"adult_simple": [
+"großer Topf"
+]
+},
+{
+"w": "ängstigen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden in Angst versetzen",
+"reflexiv: vor etwas Angst, Furcht haben"
+],
+"adult_simple": [
+"jemandem Angst machen",
+"Angst haben"
+]
+},
+{
+"w": "Damm",
+"pos": "n",
+"art": "der",
+"pl": "Dämme",
+"wiktionary": [
+"durch schüttende Anhäufung von Erdmassen und/oder Felsen, Steinen errichteter Wall",
+"der unter [1] beschriebene Wall als Uferbefestigung eines Gewässers zum Schutz vor Hochwasser"
+],
+"adult_simple": [
+"hohe Mauer aus Erde oder Stein gegen Wasser"
+]
+},
+{
+"w": "feierlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in der Art und Weise einer Feier, auf eine Feier bezogen; mit festlicher Stimmung oder Ausstattung"
+],
+"adult_simple": [
+"schön, ernst und wie ein großes Fest"
+]
+},
+{
+"w": "betrüben",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"traurig stimmen"
+],
+"adult_simple": [
+"jemanden traurig machen"
+]
+},
+{
+"w": "Nachhilfe",
+"pos": "n",
+"art": "die",
+"pl": "Nachhilfen",
+"wiktionary": [
+"Nachhilfeunterricht, Lernunterstützung, meist ergänzender Einzelunterricht",
+"das Nachhelfen"
+],
+"adult_simple": [
+"Hilfe beim Lernen für Schüler, außerhalb der Schule"
+]
+},
+{
+"w": "Tracht",
+"pos": "n",
+"art": "die",
+"pl": "Trachten",
+"wiktionary": [
+"Bekleidung einer bestimmten Personengruppe",
+"in den Bienenstock eingetragene Nahrung (Nektar und Pollen)"
+],
+"adult_simple": [
+"Kleidung, die für eine Gegend typisch ist"
+]
+},
+{
+"w": "Dings",
+"pos": "n",
+"art": "der",
+"pl": "Dings",
+"wiktionary": [
+"Wort als Ersatz für einen momentan nicht erinnerten Ausdruck"
+],
+"adult_simple": [
+"Wort für etwas, dessen Namen man vergessen hat"
+]
+},
+{
+"w": "Fehlgeburt",
+"pos": "n",
+"art": "die",
+"pl": "Fehlgeburten",
+"wiktionary": [
+"spontane (ungewollte) oder artifizielle (gewollte) vorzeitige Unterbrechung der Schwangerschaft durch Verlust der Leibesfrucht mit einem Gewicht von weniger als fünfhundert Gramm und dem Fehlen von Lebenszeichen"
+],
+"adult_simple": [
+"wenn ein Baby vor der Geburt im Bauch der Mutter stirbt"
+]
+},
+{
+"w": "erträumen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich etwas in Gedanken vorstellen (träumen), das man sehr gerne hätte oder wäre"
+],
+"adult_simple": [
+"sich etwas Schönes sehr wünschen und es sich vorstellen"
+]
+},
+{
+"w": "Kannibale",
+"pos": "n",
+"art": "der",
+"pl": "Kannibalen",
+"wiktionary": [
+"Mensch, der Menschenfleisch verzehrt"
+],
+"adult_simple": [
+"Mensch, der andere Menschen isst"
+]
+},
+{
+"w": "Rührei",
+"pos": "n",
+"art": "das",
+"pl": "Rühreier",
+"wiktionary": [
+"mit Flüssigkeit (etwa Kondensmilch oder Sahne), Salz, Pfeffer und anderen Gewürzen verschlagene Eier, die in der Pfanne gestockt werden"
+],
+"adult_simple": [
+"Eier, die man in der Pfanne mischt und brät"
+]
+},
+{
+"w": "Orchidee",
+"pos": "n",
+"art": "die",
+"pl": "Orchideen",
+"wiktionary": [
+"ausdauerndes Kraut mit Wurzel- oder Sprossknollen, wechselständig oder zweizeilig einfachen Laubblättern, meist zygomorphen Blüten in Trauben oder Ähren und Kapselfrüchten",
+"Familie der Ordnung Spargelartige"
+],
+"adult_simple": [
+"Pflanze mit besonders schönen Blumen"
+]
+},
+{
+"w": "entreißen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(jemandem) einen Gegenstand gewaltsam durch kräftiges/ruckartiges Ziehen wegnehmen",
+"jemandem etwas (Abstraktes) wegnehmen"
+],
+"adult_simple": [
+"jemandem etwas mit Gewalt aus der Hand nehmen"
+]
+},
+{
+"w": "simulieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich verstellen (besonders so tun, als sei man krank)",
+"etwas vortäuschen (besonders eine Krankheit)"
+],
+"adult_simple": [
+"so tun, als ob man krank ist",
+"etwas zum Üben nachmachen"
+]
+},
+{
+"w": "zunichte",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit der Wirkung der Zerstörung"
+],
+"adult_simple": [
+"kaputt, ohne Wirkung"
+]
+},
+{
+"w": "Reinfall",
+"pos": "n",
+"art": "der",
+"pl": "Reinfälle",
+"wiktionary": [
+"ein schlechter Ausgang, Verfehlen eines gesteckten Ziels"
+],
+"adult_simple": [
+"etwas, das schlecht ausgeht und enttäuscht"
+]
+},
+{
+"w": "Mitbürger",
+"pos": "n",
+"art": "der",
+"pl": "Mitbürger",
+"wiktionary": [
+"Bewohner der gleichen Stadt, des gleichen Staates"
+],
+"adult_simple": [
+"Mann, der in derselben Stadt oder im selben Land wohnt"
+]
+},
+{
+"w": "problemlos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Probleme"
+],
+"adult_simple": [
+"ohne Schwierigkeiten"
+]
+},
+{
+"w": "Zimmermann",
+"pos": "n",
+"art": "der",
+"pl": "Zimmermänner",
+"wiktionary": [
+"Bauhandwerker, der mit Holz arbeitet"
+],
+"adult_simple": [
+"Mann, der aus Holz Häuser baut"
+]
+},
+{
+"w": "Gläschen",
+"pos": "n",
+"art": "das",
+"pl": "Gläschen",
+"wiktionary": [
+"ein kleiner Behälter aus Glas",
+"eine unbestimmte, kleinere Menge eines (alkoholischen) Getränks"
+],
+"adult_simple": [
+"kleines Glas"
+]
+},
+{
+"w": "Veröffentlichung",
+"pos": "n",
+"art": "die",
+"pl": "Veröffentlichungen",
+"wiktionary": [
+"Vorgang der Verfügbarmachung eines Mediums der breiten Masse",
+"der Öffentlichkeit zugänglich gemachtes Medium"
+],
+"adult_simple": [
+"wenn etwas für alle zu lesen oder zu sehen ist"
+]
+},
+{
+"w": "Airline",
+"pos": "n",
+"art": "die",
+"pl": "Airlines",
+"wiktionary": [
+"Unternehmen, das Passagiere per Flugzeug befördert"
+]
+},
+{
+"w": "zurückweisen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"deutlich zeigen, dass man etwas nicht erfüllen, annehmen oder beantworten will",
+"energisch zum Ausdruck bringen, dass etwas nicht wahr (oder gerechtfertigt) ist"
+],
+"adult_simple": [
+"etwas nicht nehmen wollen",
+"jemanden wegschicken"
+]
+},
+{
+"w": "Fahrgast",
+"pos": "n",
+"art": "der",
+"pl": "Fahrgäste",
+"wiktionary": [
+"Person, die ein öffentliches Verkehrsmittel benutzt"
+],
+"adult_simple": [
+"Person, die in Bus, Bahn oder Taxi fährt"
+]
+},
+{
+"w": "überrumpeln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden so unvorbereitet treffen, dass eine angemessene Reaktion kaum möglich ist"
+],
+"adult_simple": [
+"jemanden so schnell überraschen, dass er nicht reagieren kann"
+]
+},
+{
+"w": "Verwundeter",
+"pos": "n",
+"art": "der",
+"pl": "Verwundete",
+"wiktionary": [
+"Person, die eine Verwundung erlitten hat"
+],
+"adult_simple": [
+"Mann, der verletzt ist"
+]
+},
+{
+"w": "Gurt",
+"pos": "n",
+"art": "der",
+"pl": "Gurte",
+"wiktionary": [
+"aus einem breiten Band bestehende Sicherungsvorrichtung",
+"breiter Gürtel, vor allem bei Uniformen"
+],
+"adult_simple": [
+"breites Band im Auto, das man über den Bauch zieht"
+]
+},
+{
+"w": "Einigung",
+"pos": "n",
+"art": "die",
+"pl": "Einigungen",
+"wiktionary": [
+"die Verbindung zu einer Einheit (zum Beispiel mehrerer Personen oder Völker)",
+"Beendigung eines Streites; Versöhnung"
+],
+"adult_simple": [
+"wenn alle das Gleiche wollen, nach einem Streit"
+]
+},
+{
+"w": "Drucker",
+"pos": "n",
+"art": "der",
+"pl": "Drucker",
+"wiktionary": [
+"Peripheriegerät, das digitale Zeichen und Bilder zu Papier bringt und ausgibt",
+"Beruf in der grafischen Industrie oder im Druckereiwesen"
+],
+"adult_simple": [
+"Gerät, das Texte und Bilder auf Papier bringt"
+]
+},
+{
+"w": "jährlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jedes Jahr; von Jahr zu Jahr; Jahr für Jahr"
+],
+"adult_simple": [
+"jedes Jahr einmal"
+]
+},
+{
+"w": "vertrauenswürdig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wert, jemandes Zutrauen zu erfahren"
+],
+"adult_simple": [
+"so, dass man ihm glauben und trauen kann"
+]
+},
+{
+"w": "Jonny",
+"pos": "n",
+"art": "der",
+"pl": "Jonnys",
+"wiktionary": [
+"primäres äußeres Geschlechtsorgan des Mannes"
+]
+},
+{
+"w": "Giraffe",
+"pos": "n",
+"art": "die",
+"pl": "Giraffen",
+"wiktionary": [
+"(in afrikanischen Savannen der mittelafrikanischen Steppen beheimatetes, in Herden lebendes) großes, langbeiniges, pflanzenfressendes Säugetier (Giraffa camelopardalis) mit einem 2–3 Meter langen Hals, dessen kurzes Fell sandfarben gefärbt und unregelmäßig mit (rost-)braunen Flecken versehen ist, dessen Rücken stark abfällt und auf dessen Stirn sich mehrere fellüberzogene Knochenzapfen befinden",
+"mit einem langen, schwenkbaren Arm versehenes Gerät, an dem beispielsweise eine Kamera oder ein (nicht sichtbares) Mikrofon montiert ist"
+],
+"adult_simple": [
+"Tier in Afrika mit sehr langem Hals"
+]
+},
+{
+"w": "Kar",
+"pos": "n",
+"art": "das",
+"pl": "Kare",
+"wiktionary": [
+"kesselförmige Eintiefung an einem Berghang mit flachem Boden und steilen Rückwänden"
+],
+"adult_simple": [
+"runde Stelle hoch oben im Berg, wie eine Schüssel"
+]
+},
+{
+"w": "nachlässig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht sorgfältig, unordentlich",
+"ohne auf die Form zu achten, ungezwungen"
+],
+"adult_simple": [
+"nicht genau und sorgfältig"
+]
+},
+{
+"w": "rädern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen zum Tode Verurteilten im Zusammenhang mit der Strafe auf ein Rad binden"
+],
+"adult_simple": [
+"früher: jemanden auf ein Rad binden, als Todesstrafe"
+]
+},
+{
+"w": "Schotten",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"ausgetrockneter Topfen, zu Bröseln zerfallener Käse"
+]
+},
+{
+"w": "youtuben",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Video (für das Videoportal YouTube®) erstellen",
+"das Videoportal YouTube® nutzen, etwa dort Videos ansehen oder Videos suchen"
+],
+"adult_simple": [
+"Videos im Internet machen oder anschauen"
+]
+},
+{
+"w": "Einklang",
+"pos": "n",
+"art": "der",
+"pl": "Einklänge",
+"wiktionary": [
+"Übereinstimmung, Harmonie; in einem Zustand, in dem sich zwei Dinge miteinander so vereinbaren lassen, dass sie nicht widersprüchlich sind",
+"die gleiche Meinung haben (wie ein anderer/andere)"
+],
+"adult_simple": [
+"wenn zwei Dinge gut zueinander passen"
+]
+},
+{
+"w": "Erdling",
+"pos": "n",
+"art": "der",
+"pl": "Erdlinge",
+"wiktionary": [
+"Bewohner der Erde"
+],
+"adult_simple": [
+"Mensch, der auf der Erde wohnt"
+]
+},
+{
+"w": "komponieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(kunstvoll) aus Einzelteilen nach bestimmten Regeln zusammenstellen und anordnen",
+"ein Musikstück erstellen"
+],
+"adult_simple": [
+"Musik schreiben"
+]
+},
+{
+"w": "vorhersehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Ereignis in der Zukunft bereits vorher erkennen / prognostizieren"
+],
+"adult_simple": [
+"vorher wissen, was passieren wird"
+]
+},
+{
+"w": "vorwarnen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(jemanden) einige Zeit im Voraus, rechtzeitig auf eine drohende Gefahr hinweisen"
+],
+"adult_simple": [
+"jemandem vorher sagen, dass etwas Schlimmes kommt"
+]
+},
+{
+"w": "detaillieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas (sehr) genau/im Einzelnen/ausführlich darstellen"
+],
+"adult_simple": [
+"etwas ganz genau und mit allen Einzelheiten erklären"
+]
+},
+{
+"w": "hindurch",
+"pos": "p",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine bestimmte Zeit lang, über einen gewissen Zeitraum hinweg",
+"eine bestimmte Strecke lang, durch einen gewissen Raum"
+],
+"adult_simple": [
+"durch etwas ganz durch",
+"die ganze Zeit"
+]
+},
+{
+"w": "beigen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(mehr oder weniger) ordentlich aufeinanderlegen, einen Stoß, Stapel bilden"
+],
+"adult_simple": [
+"Holz oder Papier ordentlich übereinander legen"
+]
+},
+{
+"w": "gedulden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"warten, bis etwas an der Zeit ist, Geduld zeigen"
+],
+"adult_simple": [
+"ruhig warten"
+]
+},
+{
+"w": "vorläufig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht endgültig, bis zu einer späteren Festlegung gültig"
+],
+"adult_simple": [
+"nur für jetzt, nicht für immer"
+]
+},
+{
+"w": "Hinterzimmer",
+"pos": "n",
+"art": "das",
+"pl": "Hinterzimmer",
+"wiktionary": [
+"Zimmer, das nur über andere Zimmer, also nicht direkt, zugänglich ist und zu dem oft nur ein beschränkter Personenkreis Zugang hat"
+],
+"adult_simple": [
+"Zimmer ganz hinten im Haus, nicht gleich zu sehen"
+]
+},
+{
+"w": "Einführung",
+"pos": "n",
+"art": "die",
+"pl": "Einführungen",
+"wiktionary": [
+"Bekanntmachen eines Neulings mit einem Thema",
+"Kurzform für Bücher, Vorträge oder Ähnliches, die ^([1]) bewerkstelligen"
+],
+"adult_simple": [
+"erste Erklärung zu einem neuen Thema",
+"wenn etwas Neues beginnt"
+]
+},
+{
+"w": "Skala",
+"pos": "n",
+"art": "die",
+"pl": "Skalen",
+"wiktionary": [
+"Zuordnungsvorschrift, Einteilung zu einer Bewertung",
+"Tonleiter"
+],
+"adult_simple": [
+"Reihe von Zahlen oder Stufen zum Messen"
+]
+},
+{
+"w": "leidtun",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bei jemandem Mitleid hervorrufen, von jemandem bedauert werden"
+],
+"adult_simple": [
+"traurig machen, weil man es bedauert"
+]
+},
+{
+"w": "überfluten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Gebiet unter Wasser setzen, über die Ufer treten",
+"in großen Mengen auftauchen"
+],
+"adult_simple": [
+"viel Wasser über ein Gebiet fließen lassen"
+]
+},
+{
+"w": "melken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Milch vom Milchvieh gewinnen",
+"andere ausnehmen"
+],
+"adult_simple": [
+"einem Tier die Milch wegnehmen"
+]
+},
+{
+"w": "gescheit",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von großer Intelligenz, einen scharfen Verstand habend",
+"kluge Überlegungen enthaltend, einigen Verstand zum Ausdruck bringend"
+],
+"adult_simple": [
+"klug und vernünftig"
+]
+},
+{
+"w": "rekonstruieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas Zerstörtes oder nicht mehr Vorhandenes (aus den Überresten oder mit Hilfe indirekter Zeugnisse) möglichst originalgetreu wiederaufbauen und/oder nachbilden",
+"einen Vorgang oder Ablauf mithilfe von Anhaltspunkten in seinen Einzelheiten erschließen und genau wiedergeben, darstellen"
+],
+"adult_simple": [
+"etwas, das kaputt ist, wieder so machen oder erklären, wie es war"
+]
+},
+{
+"w": "Kleinkind",
+"pos": "n",
+"art": "das",
+"pl": "Kleinkinder",
+"wiktionary": [
+"Kind unter sechs Jahren"
+],
+"adult_simple": [
+"ganz kleines Kind, noch nicht in der Schule"
+]
+},
+{
+"w": "weiterentwickeln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas verändern, um es zu verbessern",
+"sich verändern, um eine neue Entwicklungsstufe zu erreichen"
+],
+"adult_simple": [
+"etwas besser machen, Schritt für Schritt"
+]
+},
+{
+"w": "Rodeo",
+"pos": "n",
+"art": "der",
+"pl": "Rodeos",
+"wiktionary": [
+"vor allem in Nordamerika verbreitete Sportart, bei der die Sportler unter anderem Fähigkeiten im Reiten von wilden Pferden oder Stieren zeigen",
+"das Zusammentreiben des Viehs"
+],
+"adult_simple": [
+"Show, bei der Reiter auf wilden Tieren sitzen"
+]
+},
+{
+"w": "abwärts",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nach unten"
+],
+"adult_simple": [
+"nach unten"
+]
+},
+{
+"w": "Aufschub",
+"pos": "n",
+"art": "der",
+"pl": "Aufschübe",
+"wiktionary": [
+"Gewährung einer längeren Frist, als ursprünglich vorgesehen"
+],
+"adult_simple": [
+"mehr Zeit, als man zuerst hatte"
+]
+},
+{
+"w": "Anhalter",
+"pos": "n",
+"art": "der",
+"pl": "Anhalter",
+"wiktionary": [
+"Person, die Fahrzeuge zwecks Mitnahme anhält",
+"Bewohner von Anhalt"
+],
+"adult_simple": [
+"Person, die an der Straße steht und im Auto mitfahren will"
+]
+},
+{
+"w": "Zuhörer",
+"pos": "n",
+"art": "der",
+"pl": "Zuhörer",
+"wiktionary": [
+"Person, die einem akustischen Ereignis folgt"
+],
+"adult_simple": [
+"Person, die zuhört, wenn jemand spricht oder spielt"
+]
+},
+{
+"w": "Gerichtshof",
+"pos": "n",
+"art": "der",
+"pl": "Gerichtshöfe",
+"wiktionary": [
+"Höhere Instanz zur gesetzlichen Entscheidung von Rechtsstreitigkeiten"
+],
+"adult_simple": [
+"Ort, an dem Richter über einen Streit entscheiden"
+]
+},
+{
+"w": "Schlafanzug",
+"pos": "n",
+"art": "der",
+"pl": "Schlafanzüge",
+"wiktionary": [
+"für die Nachtruhe vorgesehene Kleidung, oft aus Hose und Oberteil bestehend"
+],
+"adult_simple": [
+"Kleidung, die man nachts im Bett trägt"
+]
+},
+{
+"w": "Todesangst",
+"pos": "n",
+"art": "die",
+"pl": "Todesängste",
+"wiktionary": [
+"Angst davor, zu sterben"
+],
+"adult_simple": [
+"große Angst, zu sterben"
+]
+},
+{
+"w": "Zahltag",
+"pos": "n",
+"art": "der",
+"pl": "Zahltage",
+"wiktionary": [
+"Tag, an dem der Lohn oder eine andere Zahlung ausgezahlt wird",
+"Zeitpunkt des Ausgleichs für konträre Taten"
+],
+"adult_simple": [
+"der Tag, an dem man sein Geld bekommt"
+]
+},
+{
+"w": "Cello",
+"pos": "n",
+"art": "das",
+"pl": "Celli",
+"wiktionary": [
+"zweitgrößtes Instrument der Familie der Streichinstrumente"
+],
+"adult_simple": [
+"großes Instrument mit Saiten, man sitzt beim Spielen"
+]
+},
+{
+"w": "bestürzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"tief bewegen (durch etwas Schlimmes/Trauriges, das geschehen ist)",
+"auf negative Art stark überraschen"
+],
+"adult_simple": [
+"jemanden sehr traurig und schockiert machen"
+]
+},
+{
+"w": "Codename",
+"pos": "n",
+"art": "der",
+"pl": "Codenamen",
+"wiktionary": [
+"geheimer, zur Verschleierung des Realnamens verwendeter Name"
+],
+"adult_simple": [
+"geheimer Name, der den echten Namen versteckt"
+]
+},
+{
+"w": "vermählen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"verheiraten",
+"sich heiraten"
+],
+"adult_simple": [
+"heiraten"
+]
+},
+{
+"w": "Kreide",
+"pos": "n",
+"art": "die",
+"pl": "Kreiden",
+"wiktionary": [
+"weicher, weißer Kalkstein (Hauptbestandteil Kalziumkarbonat)",
+"ein Stück (meist gemahlene und gepresste) Kreide^([1]) zum Malen, Schreiben und Zeichnen"
+],
+"adult_simple": [
+"weißer Stift zum Schreiben auf einer Tafel"
+]
+},
+{
+"w": "Rennbahn",
+"pos": "n",
+"art": "die",
+"pl": "Rennbahnen",
+"wiktionary": [
+"hergerichtete Strecke für Rennveranstaltungen"
+],
+"adult_simple": [
+"Strecke für Rennen von Pferden oder Autos"
+]
+},
+{
+"w": "Trunkenheit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Zustand nach dem übermäßigen Konsum alkoholhaltiger Getränke"
+],
+"adult_simple": [
+"Zustand, wenn man zu viel Alkohol getrunken hat"
+]
+},
+{
+"w": "allemal",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"immer, jedes Mal",
+"auf jeden Fall, ganz sicher, natürlich"
+],
+"adult_simple": [
+"auf jeden Fall, ganz sicher"
+]
+},
+{
+"w": "herbitten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden in höflicher Form ersuchen, an einen bestimmten Ort zu kommen (in Richtung zum Sprecher her)"
+],
+"adult_simple": [
+"jemanden höflich bitten, an einen Ort zu kommen"
+]
+},
+{
+"w": "Mitmensch",
+"pos": "n",
+"art": "der",
+"pl": "Mitmenschen",
+"wiktionary": [
+"Mensch an sich, der mit anderen in der Gesellschaft lebt und mit ihnen den Lebensraum teilt"
+],
+"adult_simple": [
+"jeder andere Mensch, mit dem man lebt"
+]
+},
+{
+"w": "vorzüglich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"besonders gut; sehr gut"
+],
+"adult_simple": [
+"sehr gut"
+]
+},
+{
+"w": "beieinander",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"alle einer bestimmen Gruppe (nah) zusammen"
+],
+"adult_simple": [
+"nah zusammen, alle an einem Ort"
+]
+},
+{
+"w": "Brüderchen",
+"pos": "n",
+"art": "das",
+"pl": "Brüderchen",
+"wiktionary": [
+"kleiner Bruder"
+],
+"adult_simple": [
+"kleiner Bruder"
+]
+},
+{
+"w": "Anmut",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"bewundernswerte Schönheit und Eleganz"
+],
+"adult_simple": [
+"schöne, leichte Art, sich zu bewegen"
+]
+},
+{
+"w": "kooperativ",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bereit zur Zusammenarbeit"
+],
+"adult_simple": [
+"bereit, mit anderen zu arbeiten"
+]
+},
+{
+"w": "jugendlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zwischen Kindheit und Erwachsensein",
+"frisch und jung aussehend"
+],
+"adult_simple": [
+"so wie ein junger Mensch",
+"zwischen Kind und Erwachsenem"
+]
+},
+{
+"w": "Ventilator",
+"pos": "n",
+"art": "der",
+"pl": "Ventilatoren",
+"wiktionary": [
+"Gerät, welches umgebende Luft durch Drehung eines Laufrades mit Schaufeln fördert"
+],
+"adult_simple": [
+"Gerät, das mit einem Rad Luft bewegt, damit es kühl wird"
+]
+},
+{
+"w": "röcheln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit rasselnden, schnarchenden Nebengeräuschen atmen, besonders von Schwerkranken"
+],
+"adult_simple": [
+"laut und schwer atmen"
+]
+},
+{
+"w": "exekutieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"an jemandem die Todesstrafe vollstrecken",
+"etwas (ein Gesetz, den Regierungsauftrag, ein Ritual) anwenden oder ausführen"
+],
+"adult_simple": [
+"jemanden als Strafe töten"
+]
+},
+{
+"w": "Gesuchter",
+"pos": "n",
+"art": "der",
+"pl": "Gesuchte",
+"wiktionary": [
+"gesuchte Person, Zielperson einer Fahndung"
+],
+"adult_simple": [
+"Mann, den die Polizei sucht"
+]
+},
+{
+"w": "Hirte",
+"pos": "n",
+"art": "der",
+"pl": "Hirten",
+"wiktionary": [
+"Besitzer und Hüter einer Tierherde",
+"kirchliches Gemeindeoberhaupt, Seelenhirte"
+],
+"adult_simple": [
+"Person, die auf Tiere wie Schafe aufpasst"
+]
+}
+]

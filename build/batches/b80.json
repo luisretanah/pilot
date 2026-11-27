@@ -1,0 +1,2576 @@
+[
+{
+"w": "halleluja",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, um Gott zu preisen und/oder zu danken",
+"Ausruf, um seiner Freude oder Erleichterung Ausdruck zu verleihen"
+],
+"adult_simple": [
+"Ruf, wenn man sich sehr freut oder erleichtert ist"
+]
+},
+{
+"w": "igitt",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"meist spontaner Ausdruck des Ekels: ‚wie ekelig!‘, ‚das ist/schmeckt/riecht ja widerlich!‘ ‚das ist obszön!‘"
+],
+"adult_simple": [
+"Ruf, wenn man etwas eklig findet"
+]
+},
+{
+"w": "Scheiße",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"meist feste Ausscheidung des Darmes, Kot",
+"etwas Schlechtes, Wertloses, Unsinniges Schwierigkeiten"
+],
+"adult_simple": [
+"grobes Wort, wenn man wütend ist"
+]
+},
+{
+"w": "peng",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Knall; ein Schuss aus einer Waffe",
+"drückt ein plötzliches Ereignis aus"
+],
+"adult_simple": [
+"so klingt ein lauter, kurzer Knall"
+]
+},
+{
+"w": "adieu",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Abschiedsgruß"
+],
+"adult_simple": [
+"so sagt man zum Abschied"
+]
+},
+{
+"w": "och",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck des Bedauerns, der Überraschung, der Freude oder anderer Gemütsbewegungen"
+],
+"adult_simple": [
+"ein kleines Wort für Mitleid oder Enttäuschung"
+]
+},
+{
+"w": "juhu",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf von Begeisterung, Freude und Jubel",
+"Ausruf der Signalisierung, der Lenkung der Aufmerksamkeit auf jemanden"
+],
+"adult_simple": [
+"ruft man, wenn man sich freut"
+]
+},
+{
+"w": "merci",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Wort, das man benutzt, um seinen Dank auszudrücken"
+],
+"adult_simple": [
+"Wort, mit dem man danke sagt"
+]
+},
+{
+"w": "hoppla",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf der Überraschung, bei einem Versehen"
+],
+"adult_simple": [
+"ein Wort bei einer Überraschung oder einem kleinen Fehler"
+]
+},
+{
+"w": "Arbeitnehmer",
+"pos": "n",
+"art": "der",
+"pl": "Arbeitnehmer",
+"wiktionary": [
+"jemand, der bei einer Firma eingestellt ist und für seine Arbeit bezahlt wird"
+],
+"adult_simple": [
+"eine Person, die für eine Firma arbeitet und Geld dafür bekommt"
+]
+},
+{
+"w": "Weiterbildung",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"weiterführende, persönliche Ausbildung und Qualifizierung"
+],
+"adult_simple": [
+"ein Kurs, in dem man für die Arbeit noch mehr lernt"
+]
+},
+{
+"w": "Selbstständigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Selbstständigkeiten",
+"wiktionary": [
+"Zustand, auf eigenen Füßen zu stehen",
+"Zustand, sein Berufsleben unabhängig von Arbeitgebern zu gestalten"
+],
+"adult_simple": [
+"ohne Chef für sich selbst arbeiten",
+"alles allein machen können"
+]
+},
+{
+"w": "belastbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"stabil und widerstandsfähig genug, um ein (angemessenes) Gewicht zu tragen, eine Belastung auszuhalten",
+"von neutraler Seite bestätigt, geprüft, gesichert, nachgeprüft, nachprüfbar"
+],
+"adult_simple": [
+"so, dass man auch bei viel Arbeit ruhig bleibt"
+]
+},
+{
+"w": "erschöpft",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sehr müde und ausgelaugt sein",
+"verfügbares Pensum aufgebraucht"
+],
+"adult_simple": [
+"sehr, sehr müde und ohne Kraft"
+]
+},
+{
+"w": "ausgewogen",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"gut gewichtet, abgestimmt; genau gewogen, gewägt; im Gleichgewicht befindlich; harmonisch"
+],
+"adult_simple": [
+"so, dass alles gut zusammen passt"
+]
+},
+{
+"w": "Nachhaltigkeit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Wirkung über einen kurzen Zeitraum hinaus"
+],
+"adult_simple": [
+"so leben und arbeiten, dass die Natur lange gut bleibt"
+]
+},
+{
+"w": "Mülltrennung",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Sortierung des Mülls nach dessen Sorte"
+],
+"adult_simple": [
+"Papier, Glas und anderen Müll getrennt wegwerfen"
+]
+},
+{
+"w": "Folge",
+"pos": "n",
+"art": "die",
+"pl": "Folgen",
+"wiktionary": [
+"Ergebnis oder Wirkung einer Handlung oder eines Geschehens",
+"Reihe von aufeinanderfolgenden Dingen oder Ereignissen"
+],
+"adult_simple": [
+"das, was nach etwas anderem passiert"
+]
+},
+{
+"w": "Tierart",
+"pos": "n",
+"art": "die",
+"pl": "Tierarten",
+"wiktionary": [
+"nach bestimmten Kriterien von anderen Tieren abgegrenzte Tiergruppe"
+],
+"adult_simple": [
+"eine Gruppe, zu der zum Beispiel alle Katzen gehören"
+]
+},
+{
+"w": "Aussterben",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"Verschwinden einer Art in ihrem Ansiedlungsgebiet durch das Sterben aller Individuen dieser Art"
+],
+"adult_simple": [
+"wenn es von einem Tier keines mehr gibt"
+]
+},
+{
+"w": "umweltfreundlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die natürliche Umwelt schonend"
+],
+"adult_simple": [
+"so, dass die Natur dabei nicht kaputt geht"
+]
+},
+{
+"w": "erneuerbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für etwas Neues geeignet, zum Renovieren geeignet"
+],
+"adult_simple": [
+"so, dass es nie weniger wird, zum Beispiel Sonne und Wind"
+]
+},
+{
+"w": "Datenschutz",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"im engeren Sinne: der Schutz personenbezogener Daten vor Missbrauch",
+"im weiteren Sinne: der Schutz wirtschaftlicher, wissenschaftlicher oder technischer Daten gegen Verlust, Veränderung oder Diebstahl"
+],
+"adult_simple": [
+"Regeln, damit niemand deine Informationen falsch benutzt"
+]
+},
+{
+"w": "Schlagzeile",
+"pos": "n",
+"art": "die",
+"pl": "Schlagzeilen",
+"wiktionary": [
+"besonders auffällig aufgemachte Überschrift, vor allem auf Plakaten, in der Presse und Werbung"
+],
+"adult_simple": [
+"der große Titel oben in der Zeitung"
+]
+},
+{
+"w": "Staatsangehörigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Staatsangehörigkeiten",
+"wiktionary": [
+"Eigenschaft, Bürger eines bestimmten Staates zu sein"
+],
+"adult_simple": [
+"das Land, dessen Pass man hat"
+]
+},
+{
+"w": "Miete",
+"pos": "n",
+"art": "die",
+"pl": "Mieten",
+"wiktionary": [
+"Stapel von Feldfrüchten oder dergleichen, der winters als Schutz vor ungünstiger Witterung, vor allem als Frostschutz, in einer flachen, hoch mit Erde und Stroh bedeckten Grube angelegt wird",
+"großer Haufen von Heu, Stroh, Getreide oder Holz, der im Freien in Schichten übereinandergelegt wird"
+],
+"adult_simple": [
+"das Geld, das man jeden Monat für die Wohnung zahlt"
+]
+},
+{
+"w": "Wohngemeinschaft",
+"pos": "n",
+"art": "die",
+"pl": "Wohngemeinschaften",
+"wiktionary": [
+"Wohnung, die sich mehrere Personen teilen",
+"Gemeinschaft von Personen (Mitbewohner), die sich eine Wohnung teilen"
+],
+"adult_simple": [
+"eine Wohnung, in der mehrere Leute zusammen wohnen"
+]
+},
+{
+"w": "Reklamation",
+"pos": "n",
+"art": "die",
+"pl": "Reklamationen",
+"wiktionary": [
+"Beanstandung eines bestimmten Mangels oder Inkorrektheit (zumeist einer Kaufsache oder Dienstleistung); eine Aufforderung zur Gewährleistung"
+],
+"adult_simple": [
+"wenn man sagt, dass eine Sache, die man kaufte, kaputt ist"
+]
+},
+{
+"w": "Umtausch",
+"pos": "n",
+"art": "der",
+"pl": "Umtausche",
+"wiktionary": [
+"Tausch eines Produktes nach dessen Kauf (meist in einem Geschäft), um diesen Kauf rückgängig zu machen und für die zurückgegebene Ware einen Ersatz, Geld oder einen Gutschein zu erhalten",
+"Tausch einer Währung in eine andere"
+],
+"adult_simple": [
+"wenn man etwas zurück bringt und dafür etwas anderes bekommt"
+]
+},
+{
+"w": "Ratenzahlung",
+"pos": "n",
+"art": "die",
+"pl": "Ratenzahlungen",
+"wiktionary": [
+"Zahlungsart, bei der man in zeitlich gleichmäßigen Abständen Teilbeträge zahlt (bis der Gesamtbetrag abgedeckt ist)",
+"die Zahlung eines Gesamtbetrages in zeitlich gleichmäßig erstatteten Teilbeträgen"
+],
+"adult_simple": [
+"wenn man etwas in kleinen Teilen bezahlt, jeden Monat ein bisschen"
+]
+},
+{
+"w": "Schulden",
+"pos": "n",
+"art": "die",
+"pl": "Schulden",
+"wiktionary": [
+"die gesamten Verpflichtungen (Passiva) einer Person oder einer Firma, die dem vorhandenen Vermögen (Aktiva) gegenüber stehen"
+],
+"adult_simple": [
+"Geld, das man jemandem noch geben muss"
+]
+},
+{
+"w": "Steuer",
+"pos": "n",
+"art": "die",
+"pl": "Steuern",
+"wiktionary": [
+"nicht zweckgebundene Abgabe an den Staat",
+"Kurzwort für Steuerbehörde, Steuerfahndung"
+],
+"adult_simple": [
+"Geld, das man an den Staat zahlen muss",
+"das Rad im Auto, mit dem man fährt"
+]
+},
+{
+"w": "Digitalisierung",
+"pos": "n",
+"art": "die",
+"pl": "Digitalisierungen",
+"wiktionary": [
+"Umwandlung von analogen Signalen in diskrete Werte",
+"Prozess der Einführung von digitaler Technik in der Produktion, bei Dienstleistungen und in der Verwaltung; die daraus folgenden gesellschaftlichen Chancen und Probleme"
+],
+"adult_simple": [
+"wenn Arbeit und Leben mehr mit dem Computer und Internet gehen"
+]
+},
+{
+"w": "Daten",
+"pos": "n",
+"art": "",
+"pl": "Daten",
+"wiktionary": [
+"Sammlung ermittelter/gewonnener Messwerte oder auch statistischer Angaben zu etwas",
+"strukturierte Information"
+],
+"adult_simple": [
+"Informationen, zum Beispiel Zahlen und Namen im Computer"
+]
+},
+{
+"w": "Buchung",
+"pos": "n",
+"art": "die",
+"pl": "Buchungen",
+"wiktionary": [
+"Übertragung eines Betrages von einem Konto auf ein anderes",
+"Reservierung eines Platzes (siehe Beispiel)"
+],
+"adult_simple": [
+"wenn man ein Zimmer oder einen Platz für später bestellt"
+]
+},
+{
+"w": "Grenze",
+"pos": "n",
+"art": "die",
+"pl": "Grenzen",
+"wiktionary": [
+"Rand eines Raumes und damit ein Trennwert, eine Trennlinie oder Trennfläche"
+],
+"adult_simple": [
+"die Linie, wo ein Land zu Ende ist"
+]
+},
+{
+"w": "überfüllt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit mehr Dingen/Personen versehen/belegt als (bequem) Platz finden"
+],
+"adult_simple": [
+"so voll, dass kein Platz mehr da ist"
+]
+},
+{
+"w": "abwechslungsreich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"durch Abwechslung gekennzeichnet"
+],
+"adult_simple": [
+"so, dass es nie langweilig ist, weil immer etwas anderes kommt"
+]
+},
+{
+"w": "Rolle",
+"pos": "n",
+"art": "die",
+"pl": "Rollen",
+"wiktionary": [
+"drehbares, kreisförmiges Rad oder Walze, zum Beispiel",
+"drehbares, kreisförmiges Rad oder Walze, zum Beispiel / mit einer Rille versehene Scheibe zum Umlenken eines Seiles"
+],
+"adult_simple": [
+"die Aufgabe einer Person in einer Gruppe oder einem Film",
+"ein Rad, auf dem etwas fährt"
+]
+},
+{
+"w": "Sorge",
+"pos": "n",
+"art": "die",
+"pl": "Sorgen",
+"wiktionary": [
+"bedrückendes Gefühl der Unruhe und Angst, durch eine unangenehme und/oder gefahrvolle Situation hervorgerufen",
+"Bemühen um die als positiv empfundene Entwicklung einer Situation, speziell um das Wohlergehen eines anderen"
+],
+"adult_simple": [
+"das schlechte Gefühl, dass etwas Schlimmes passieren kann"
+]
+},
+{
+"w": "Weihnachten",
+"pos": "n",
+"art": "das",
+"pl": "Weihnachten",
+"wiktionary": [
+"christlicher Feiertag am 25. Dezember, an dem die Geburt von Jesus Christus gefeiert wird; in vielen Staaten ein gesetzlicher Feiertag und Auftakt der Weihnachtsferien; in Deutschland, Österreich und Teilen der Schweiz kommt der 26. Dezember als zweiter staatlicher Feiertag (zweiter Weihnachtstag, zweiter Weihnachtsfeiertag) dazu"
+],
+"adult_simple": [
+"ein Fest im Dezember, an dem man sich Geschenke macht"
+]
+},
+{
+"w": "Kohle",
+"pos": "n",
+"art": "die",
+"pl": "Kohlen",
+"wiktionary": [
+"dunkelbraune oder schwarze, stark kohlenstoffhaltige, brennbare Substanz, meist aus fossilisierten Pflanzen entstanden",
+"Geld"
+],
+"adult_simple": [
+"schwarze Steine, die man verbrennt, damit es warm wird",
+"Geld (locker gesagt)"
+]
+},
+{
+"w": "Scheibe",
+"pos": "n",
+"art": "die",
+"pl": "Scheiben",
+"wiktionary": [
+"rundes, flaches Etwas",
+"Verglasung eines Fensters"
+],
+"adult_simple": [
+"ein flaches, dünnes Stück, zum Beispiel vom Brot",
+"das Glas im Fenster oder im Auto"
+]
+},
+{
+"w": "Felsen",
+"pos": "n",
+"art": "der",
+"pl": "Felsen",
+"wiktionary": [
+"größere in die Höhe ragende Masse fest zusammenhängenden harten Gesteins",
+"zusammenhängende Masse festen Gesteins"
+],
+"adult_simple": [
+"ein sehr großer Stein"
+]
+},
+{
+"w": "Wüste",
+"pos": "n",
+"art": "die",
+"pl": "Wüsten",
+"wiktionary": [
+"Gebiet, in dem wegen enormer Trockenheit und Hitze oder Kälte nur schwer oder kein Leben möglich ist",
+"Gebiet, das verlassen wurde, von Zerstörung geprägt ist oder sehr monoton oder einseitig ist"
+],
+"adult_simple": [
+"ein großes, heißes Land mit viel Sand und fast ohne Wasser"
+]
+},
+{
+"w": "Münze",
+"pos": "n",
+"art": "die",
+"pl": "Münzen",
+"wiktionary": [
+"flaches, meist kreisförmiges und geprägtes Stück Metall, das als Zahlungsmittel benutzt wird",
+"Institution zur Herstellung von [1]: Kurzform für Münzprägeanstalt"
+],
+"adult_simple": [
+"Geld aus Metall, kein Papier"
+]
+},
+{
+"w": "Liste",
+"pos": "n",
+"art": "die",
+"pl": "Listen",
+"wiktionary": [
+"ein schriftliches Verzeichnis, in dem mehrere Punkte in einer bestimmten Reihenfolge aufgeführt sind",
+"Bezeichnung für eine Aufzählung"
+],
+"adult_simple": [
+"Dinge, die man untereinander aufschreibt"
+]
+},
+{
+"w": "Kehle",
+"pos": "n",
+"art": "die",
+"pl": "Kehlen",
+"wiktionary": [
+"unter dem Kinn gelegener Teil des Halses; Bezeichnung für Luftröhre oder Speiseröhre",
+"Kante am Dach, an der zwei Dachflächen aufeinander treffen, die zusammen eine Innenecke bilden"
+],
+"adult_simple": [
+"der vordere Teil vom Hals, innen"
+]
+},
+{
+"w": "Asche",
+"pos": "n",
+"art": "die",
+"pl": "Aschen",
+"wiktionary": [
+"Verbrennungsrückstand",
+"feinkörniger Auswurf von Vulkanen"
+],
+"adult_simple": [
+"das Graue, das nach einem Feuer übrig bleibt"
+]
+},
+{
+"w": "Champagner",
+"pos": "n",
+"art": "der",
+"pl": "Champagner",
+"wiktionary": [
+"ein Schaumwein, der in der Weinbauregion Champagne in Frankreich nach streng festgelegten Regeln angebaut und gekeltert wird"
+],
+"adult_simple": [
+"ein teurer Wein aus Frankreich, mit kleinen Luftblasen"
+]
+},
+{
+"w": "Leinwand",
+"pos": "n",
+"art": "die",
+"pl": "Leinwände",
+"wiktionary": [
+"Gewebe aus Leinenfasern",
+"Tuch aus Leinenfasern"
+],
+"adult_simple": [
+"die große weiße Fläche, auf der man im Kino den Film sieht",
+"ein Stoff, auf den Künstler malen"
+]
+},
+{
+"w": "Beule",
+"pos": "n",
+"art": "die",
+"pl": "Beulen",
+"wiktionary": [
+"Anschwellung der Haut",
+"eine Vertiefung oder Delle in einem Blech"
+],
+"adult_simple": [
+"eine runde Stelle, die nach einem Stoß dick wird"
+]
+},
+{
+"w": "Lappen",
+"pos": "n",
+"art": "der",
+"pl": "Lappen",
+"wiktionary": [
+"relativ kleines Stück aus Leder oder Stoff",
+"Führerschein"
+],
+"adult_simple": [
+"ein Stück Stoff zum Putzen"
+]
+},
+{
+"w": "Krabbe",
+"pos": "n",
+"art": "die",
+"pl": "Krabben",
+"wiktionary": [
+"ein zu den Zehnfußkrebsen gehörendes, meist im Meer lebendes Tier mit zurückgebildetem Hinterleib, nahezu kreisrundem Körper und großen Scheren am ersten Beinpaar (Brachyura)",
+"eine kleine Garnelenart (Crangon crangon), vor allem als so genannte Nordseekrabbe (korrekt: Nordseegarnele)"
+],
+"adult_simple": [
+"ein kleines Tier aus dem Meer mit harter Schale, das man essen kann"
+]
+},
+{
+"w": "Vanille",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"immergrüne ausdauernde krautige Kletterpflanze mit ledrigen lanzettlichen Laubblättern und duftenden gelblichen zygomorphen Blüten",
+"Art der Familie Orchideen"
+],
+"adult_simple": [
+"ein süßer Geschmack, zum Beispiel für Eis oder Kuchen"
+]
+},
+{
+"w": "Motte",
+"pos": "n",
+"art": "die",
+"pl": "Motten",
+"wiktionary": [
+"Kleinschmetterling mit etwa 1 cm spannenden schmalen Flügeln, dessen Raupe unter anderem Wolle, Seide, Pelzwerk und Tapeten befällt",
+"nicht zu den Tagfaltern gehörender Schmetterling"
+],
+"adult_simple": [
+"ein kleines Tier mit Flügeln, das nachts fliegt und Kleidung kaputt macht"
+]
+},
+{
+"w": "Diele",
+"pos": "n",
+"art": "die",
+"pl": "Dielen",
+"wiktionary": [
+"ein langes, schmales, 12 bis 35 Millimeter starkes hölzernes Brett, welches als Fußbodenbelag und als Verschalung dient",
+"ein Hausflur, ein Vorraum, der sich hinter dem Eingang eines Hauses oder einer Wohnung befindet und von dem aus die einzelnen Wohnungen oder aber die einzelnen Zimmer zugänglich sind"
+],
+"adult_simple": [
+"der Raum direkt hinter der Wohnungstür",
+"ein langes Brett im Fußboden"
+]
+},
+{
+"w": "Gaumen",
+"pos": "n",
+"art": "der",
+"pl": "Gaumen",
+"wiktionary": [
+"obere Begrenzung des Mundraums zur Nasenhöhle hin, die im Anschluss an den Zahndamm als harter Gaumen beginnt und sich als weicher Gaumen fortsetzt"
+],
+"adult_simple": [
+"der obere Teil im Mund, über der Zunge"
+]
+},
+{
+"w": "Zecke",
+"pos": "n",
+"art": "die",
+"pl": "Zecken",
+"wiktionary": [
+"parasitisch lebendes Spinnentier",
+"eine Person mit linker politischer Gesinnung"
+],
+"adult_simple": [
+"ein sehr kleines Tier, das sich in die Haut beißt und Blut trinkt"
+]
+},
+{
+"w": "Galle",
+"pos": "n",
+"art": "die",
+"pl": "Gallen",
+"wiktionary": [
+"Gewebewucherungen an Pflanzenteilen, die oft durch Parasiten hervorgerufen werden",
+"Umfangsvermehrung synovialer Strukturen beim Pferd (Gelenke, Sehnenscheiden, Schleimbeutel), die durch eine entzündliche Vermehrung der Synovia hervorgerufen wird."
+],
+"adult_simple": [
+"ein kleines Organ im Bauch, das bei der Verdauung hilft"
+]
+},
+{
+"w": "autsch",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, um Schmerz zu signalisieren"
+],
+"adult_simple": [
+"ein Ruf, wenn etwas wehtut"
+]
+},
+{
+"w": "nanu",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Erstaunen oder Verwunderung ausdrückend"
+],
+"adult_simple": [
+"sagt man, wenn man überrascht ist"
+]
+},
+{
+"w": "ups",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck der Überraschung"
+],
+"adult_simple": [
+"sagt man bei einem kleinen Fehler"
+]
+},
+{
+"w": "piep",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"der Laut eines Pfeifens"
+],
+"adult_simple": [
+"ein hoher, kurzer Ton"
+]
+},
+{
+"w": "huch",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf der Überraschung, wird heute als geziert oder weniger veraltet empfunden"
+],
+"adult_simple": [
+"sagt man, wenn man kurz Angst hat"
+]
+},
+{
+"w": "kuckuck",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Lautäußerung des Kuckucks",
+"Ausruf, der auf die eigene, zuvor nicht wahrgenommene Anwesenheit aufmerksam macht"
+],
+"adult_simple": [
+"so ruft ein Vogel",
+"man ruft es, wenn man sich zeigt, zum Beispiel beim Spiel mit Babys"
+]
+},
+{
+"w": "voilà",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, um auf etwas besonders hinzuweisen: sieh da! seht her! da schau an!"
+],
+"adult_simple": [
+"man sagt es, wenn man etwas zeigt: Hier ist es!"
+]
+},
+{
+"w": "pfui",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des Ekels, der Abscheu, der Verachtung, der Empörung, der Missbilligung, des Missfallens und des Hohns"
+],
+"adult_simple": [
+"man ruft es, wenn man etwas eklig oder schlecht findet"
+]
+},
+{
+"w": "puh",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Lautäußerung vor, während oder nach einer körperlichen oder geistigen Anstrengung oder bei dem Gedanken daran",
+"Ausruf des Missfallens oder Unbehagen"
+],
+"adult_simple": [
+"man sagt es, wenn man müde oder erleichtert ist"
+]
+},
+{
+"w": "haha",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, der Lachen imitiert"
+],
+"adult_simple": [
+"so klingt es, wenn jemand lacht"
+]
+},
+{
+"w": "hallöchen",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf zur Begrüßung"
+],
+"adult_simple": [
+"ein lockeres Wort, wenn man jemanden trifft, wie hallo"
+]
+},
+{
+"w": "puff",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Geräusch eines dumpf klingenden, verhältnismäßig leisen Knalles (gelegentlich unter Austritt von Dampf/Rauch)"
+],
+"adult_simple": [
+"ein kurzes, leises Geräusch wie ein kleiner Knall"
+]
+},
+{
+"w": "buh",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf bei der Absicht, jemanden zu erschrecken",
+"Ausruf zum Ausdruck des Missfallens, der Unzufriedenheit"
+],
+"adult_simple": [
+"ein Ruf, um jemanden zu erschrecken"
+]
+},
+{
+"w": "hicks",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"lautmalerische Nachahmung des Schluckaufs"
+],
+"adult_simple": [
+"so klingt es, wenn man ein Geräusch im Hals hat und zuckt"
+]
+},
+{
+"w": "basta",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"es reicht; es ist genug!"
+],
+"adult_simple": [
+"Schluss, genug, darüber wird nicht mehr geredet"
+]
+},
+{
+"w": "ahoi",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bei der Schifffahrt gebräuchlicher Ausruf, um ein anderes Schiff anzurufen oder auf dieses aufmerksam zu machen",
+"allgemeine Begrüßung, die aus der Bedeutung [1] hervorgegangen ist"
+],
+"adult_simple": [
+"ein Ruf auf dem Schiff",
+"ein freundliches Hallo"
+]
+},
+{
+"w": "servus",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"traditioneller, eher intimer Gruß im bairischen Sprachraum; kann als Begrüßung ebenso wie zur Verabschiedung verwendet werden"
+],
+"adult_simple": [
+"Gruß für Freunde, sagt man zum Hallo und zum Tschüss"
+]
+},
+{
+"w": "pscht",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Aufforderung, still oder leise zu sein"
+],
+"adult_simple": [
+"Sei leise!"
+]
+},
+{
+"w": "boah",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des Erstaunens, der Überraschung oder des Genervtseins"
+],
+"adult_simple": [
+"sagt man, wenn man etwas toll oder nervig findet"
+]
+},
+{
+"w": "bäh",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck der Abscheu, der Verachtung, der Schadenfreude",
+"das Blöken des Schafes"
+],
+"adult_simple": [
+"Laut, wenn man etwas eklig findet",
+"Laut vom Schaf"
+]
+},
+{
+"w": "moin",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"norddeutscher Gruß"
+],
+"adult_simple": [
+"so grüßt man im Norden Deutschlands"
+]
+},
+{
+"w": "wau",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Laut, der beim Bellen eines Hundes entsteht"
+],
+"adult_simple": [
+"so macht ein Hund, wenn er bellt"
+]
+},
+{
+"w": "ui",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck des Bestaunens"
+],
+"adult_simple": [
+"ein Wort, das man sagt, wenn man erstaunt ist"
+]
+},
+{
+"w": "uff",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Lautäußerung vor, während oder nach einer körperlichen oder geistigen Anstrengung oder bei dem Gedanken daran."
+],
+"adult_simple": [
+"ein Laut, wenn etwas anstrengend oder schwer ist"
+]
+},
+{
+"w": "oho",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des Erstaunens, des Unwillens, des Widerspruchs"
+],
+"adult_simple": [
+"ein Wort, wenn man überrascht oder nicht einverstanden ist"
+]
+},
+{
+"w": "hach",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf der freudigen Überraschung",
+"Ausruf einer gewissen Begeisterung"
+],
+"adult_simple": [
+"ein Ruf, wenn man sich freut oder etwas schön findet"
+]
+},
+{
+"w": "oha",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des Erstaunens, der Bewunderung",
+"Kommando an Zugtiere mit der Bedeutung „anhalten“, „stehen bleiben“"
+],
+"adult_simple": [
+"ein Ruf, wenn man überrascht ist"
+]
+},
+{
+"w": "brr",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Befehl zum Anhalten (nur zu Zug- oder Reittieren, meistens zu Pferden; zu Menschen nur scherzhaft)",
+"Ausruf bei übermäßiger Kälte"
+],
+"adult_simple": [
+"ein Ruf, den man bei Kälte sagt",
+"ein Ruf an ein Pferd: Halt!"
+]
+},
+{
+"w": "quak",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Laut, in der Art, wie ihn Enten, Quaker und Frösche von sich geben"
+],
+"adult_simple": [
+"der Laut, den eine Ente oder ein Frosch macht"
+]
+},
+{
+"w": "pah",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck für Geringschätzung oder Verachtung"
+],
+"adult_simple": [
+"Ausdruck: ich finde etwas dumm oder unwichtig"
+]
+},
+{
+"w": "wusch",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"schneller als erwartet, ehe man sich versieht"
+],
+"adult_simple": [
+"zeigt, dass etwas ganz schnell passiert"
+]
+},
+{
+"w": "olé",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(spanischer) Ausruf zum Ausdruck von Freude/Stimmung/Anerkennung"
+],
+"adult_simple": [
+"ein spanischer Ruf, wenn man etwas toll findet"
+]
+},
+{
+"w": "muh",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"muh ist der besondere Tierlaut der Kuh"
+],
+"adult_simple": [
+"so macht die Kuh"
+]
+},
+{
+"w": "hahaha",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, der Lachen imitiert"
+],
+"adult_simple": [
+"so schreibt man lautes Lachen"
+]
+},
+{
+"w": "bah",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck für Geringschätzung oder Verachtung"
+],
+"adult_simple": [
+"sagt man, wenn man etwas eklig oder schlecht findet"
+]
+},
+{
+"w": "hatschi",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"lautmalerische Nachahmung des Niesens"
+],
+"adult_simple": [
+"so klingt es, wenn jemand niest"
+]
+},
+{
+"w": "holla",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Überraschung, Verwunderung ausdrückender Ausruf"
+],
+"adult_simple": [
+"das sagt man, wenn man überrascht ist"
+]
+},
+{
+"w": "prosit",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausspruch zum Anstoßen beim Trinken bzw. bei einem Toast"
+],
+"adult_simple": [
+"das sagt man beim Trinken zusammen"
+]
+},
+{
+"w": "ticktack",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"onomatopoetische Nachahmung eines mechanischen Uhrwerks"
+],
+"adult_simple": [
+"so klingt eine Uhr"
+]
+},
+{
+"w": "auweia",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des Erschreckens, der Überraschung, des Bedauerns und/oder der Bestürzung"
+],
+"adult_simple": [
+"sagt man, wenn man Angst hat oder etwas schlimm findet"
+]
+},
+{
+"w": "papperlapapp",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"abweisender Ausruf gegenüber dummem Geschwätz oder unsinnigen Aussagen"
+],
+"adult_simple": [
+"so sagt man, wenn man etwas für Unsinn hält"
+]
+},
+{
+"w": "heda",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf, um die Aufmerksamkeit einer (meist unbekannten oder unbestimmten) Person zu erreichen"
+],
+"adult_simple": [
+"ruft man, damit jemand zuhört"
+]
+},
+{
+"w": "hops",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Interjektion, die einen Sprung, einen Hüpfer beschreibt oder zu einem Sprung auffordert"
+],
+"adult_simple": [
+"ruft man beim Springen"
+]
+},
+{
+"w": "mäh",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Tierlaut des Schafes und der Ziege"
+],
+"adult_simple": [
+"so macht ein Schaf oder eine Ziege"
+]
+},
+{
+"w": "hoho",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf der Verwunderung oder der (überlegenen) Ablehnung"
+],
+"adult_simple": [
+"Wort, das man sagt, wenn man überrascht ist"
+]
+},
+{
+"w": "caramba",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des beeindruckten Erstaunens"
+],
+"adult_simple": [
+"ruft man, wenn man sehr überrascht ist"
+]
+},
+{
+"w": "knack",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bezeichnet das kurze Geräusch, wenn etwas ab- oder zerbricht"
+],
+"adult_simple": [
+"das kurze Geräusch, wenn etwas bricht"
+]
+},
+{
+"w": "brumm",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Laut, der beim Nachahmen eines Motorengeräusches entsteht.",
+"Laut, der beim Nachahmen eines Bärens entsteht."
+],
+"adult_simple": [
+"so klingt ein Motor oder ein Bär"
+]
+},
+{
+"w": "kikeriki",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Laut, den ein Hahn ausstößt"
+],
+"adult_simple": [
+"so ruft ein Hahn"
+]
+},
+{
+"w": "avanti",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Aufruf zum Weitermachen oder Weitergehen"
+],
+"adult_simple": [
+"ruft man, wenn es weitergehen soll (aus dem Italienischen)"
+]
+},
+{
+"w": "grüezi",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Begrüßung tagsüber („guten Tag“), heute hauptsächlich Personen gegenüber, mit denen man nicht per du (sondern per Ihr oder per Sie) ist, veraltend auch gegenüber Personen, die man duzt"
+],
+"adult_simple": [
+"so grüßt man in der Schweiz am Tag"
+]
+},
+{
+"w": "hoi",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf des (freudigen) Erstaunens",
+"Ausruf der ärgerlichen Feststellung"
+],
+"adult_simple": [
+"sagt man, wenn man überrascht ist"
+]
+},
+{
+"w": "summ",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"summ ist ein besonderer Tierlaut der Fluginsekten"
+],
+"adult_simple": [
+"so klingt eine Biene oder Fliege"
+]
+},
+{
+"w": "juchhu",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausruf der puren Freude"
+],
+"adult_simple": [
+"ein Ruf, wenn man sich sehr freut"
+]
+},
+{
+"w": "heureka",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ich habe die Lösung gefunden"
+],
+"adult_simple": [
+"ein Ruf, wenn man plötzlich die Lösung findet"
+]
+},
+{
+"w": "inschallah",
+"pos": "i",
+"art": "",
+"pl": "",
+"wiktionary": [
+"»so Allah will«, ein auf ein baldiges Geschehen bezogener Ausdruck der Muslime"
+],
+"adult_simple": [
+"arabisch für „wenn Gott es will“, man sagt es über die Zukunft"
+]
+},
+{
+"w": "Mittäterschaft",
+"pos": "n",
+"art": "die",
+"pl": "Mittäterschaften",
+"wiktionary": [
+"Beteiligung an einer gemeinschaftlich begangenen Straftat"
+],
+"adult_simple": [
+"wenn man bei einem Verbrechen mit anderen mitmacht"
+]
+},
+{
+"w": "Äußerlichkeit",
+"pos": "n",
+"art": "die",
+"pl": "Äußerlichkeiten",
+"wiktionary": [
+"äußere Erscheinung (Kleidung und Benehmen) einer Person",
+"nicht wesentliches Detail"
+],
+"adult_simple": [
+"etwas, das man von außen sieht, nicht wichtig",
+"das Aussehen"
+]
+},
+{
+"w": "Falschheit",
+"pos": "n",
+"art": "die",
+"pl": "Falschheiten",
+"wiktionary": [
+"die Unrichtigkeit, das Falschsein",
+"die Unaufrichtigkeit, die Verlogenheit"
+],
+"adult_simple": [
+"wenn etwas nicht stimmt",
+"wenn jemand nicht ehrlich ist"
+]
+},
+{
+"w": "rebellisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen Aufstand (gegen einen Machthaber/eine Regierung) beginnend/anzettelnd",
+"offen gegen etwas Widerstand leistend, sich offen gegen jemanden/etwas auflehnend"
+],
+"adult_simple": [
+"so, dass man sich gegen Regeln oder Chefs wehrt"
+]
+},
+{
+"w": "Vollstreckung",
+"pos": "n",
+"art": "die",
+"pl": "Vollstreckungen",
+"wiktionary": [
+"Umsetzung, Vollzug eines Urteils",
+"Vollzug eines Vorhabens"
+],
+"adult_simple": [
+"wenn man ein Urteil wirklich ausführt"
+]
+},
+{
+"w": "übergewichtig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Übergewicht habend, zu viel wiegend"
+],
+"adult_simple": [
+"mit mehr Gewicht, als gut für den Körper ist"
+]
+},
+{
+"w": "Selbstlosigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Selbstlosigkeiten",
+"wiktionary": [
+"Einstellung, das Wohlergehen anderer über das eigene zu stellen; großherzige Haltung"
+],
+"adult_simple": [
+"wenn man an andere denkt und nicht an sich"
+]
+},
+{
+"w": "Voreingenommenheit",
+"pos": "n",
+"art": "die",
+"pl": "Voreingenommenheiten",
+"wiktionary": [
+"Eigenschaft, sich im Voraus eine Meinung gebildet zu haben, voreingenommen zu sein"
+],
+"adult_simple": [
+"wenn man schon eine feste Meinung hat, bevor man etwas kennt"
+]
+},
+{
+"w": "Schädigung",
+"pos": "n",
+"art": "die",
+"pl": "Schädigungen",
+"wiktionary": [
+"schädigendes Ereignis, bei dem eine materielle oder ideelle Verschlechterung eines Rechtsgutes entsteht",
+"Beeinträchtigung, Deformation oder Zerstörung eines Gutes oder einer Person"
+],
+"adult_simple": [
+"wenn etwas kaputt oder schlechter wird"
+]
+},
+{
+"w": "wortlos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Worte, ohne etwas zu sagen"
+],
+"adult_simple": [
+"ohne ein Wort zu sagen"
+]
+},
+{
+"w": "Zeugung",
+"pos": "n",
+"art": "die",
+"pl": "Zeugungen",
+"wiktionary": [
+"die Befruchtung einer Eizelle durch ein Spermium"
+],
+"adult_simple": [
+"wenn ein Kind entsteht"
+]
+},
+{
+"w": "Tageszeitung",
+"pos": "n",
+"art": "die",
+"pl": "Tageszeitungen",
+"wiktionary": [
+"Zeitung, die arbeits-/werktäglich erscheint"
+],
+"adult_simple": [
+"eine Zeitung, die jeden Tag erscheint"
+]
+},
+{
+"w": "Zugehörigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Zugehörigkeiten",
+"wiktionary": [
+"Eigenschaft, zu etwas dazuzugehören, Mitglied von etwas zu sein"
+],
+"adult_simple": [
+"das Gefühl, dass man zu einer Gruppe gehört"
+]
+},
+{
+"w": "Unsichtbarkeit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Zustand in dem etwas oder jemand nicht von menschlichen oder tierischen Augen wahrgenommen werden kann"
+],
+"adult_simple": [
+"wenn man etwas nicht sehen kann"
+]
+},
+{
+"w": "würdelos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"keine Würde ausstrahlend, ohne Würde; die Würde verletzend, missachtend"
+],
+"adult_simple": [
+"ohne Respekt für einen Menschen"
+]
+},
+{
+"w": "nutzbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich für etwas nutzen/verwenden lassend"
+],
+"adult_simple": [
+"so, dass man es gebrauchen kann"
+]
+},
+{
+"w": "beispiellos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einmalig, in seiner Art einzigartig, noch nie dagewesen"
+],
+"adult_simple": [
+"so, dass es das noch nie gab"
+]
+},
+{
+"w": "terroristisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Terror betreffend"
+],
+"adult_simple": [
+"mit Gewalt und Angst gegen viele Menschen"
+]
+},
+{
+"w": "Seltenheit",
+"pos": "n",
+"art": "die",
+"pl": "Seltenheiten",
+"wiktionary": [
+"die Eigenschaft, selten zu sein",
+"etwas, das selten ist"
+],
+"adult_simple": [
+"etwas, das es nicht oft gibt"
+]
+},
+{
+"w": "Freisetzung",
+"pos": "n",
+"art": "die",
+"pl": "Freisetzungen",
+"wiktionary": [
+"die Aussetzung",
+"das Freiwerden"
+],
+"adult_simple": [
+"wenn etwas frei wird und nach außen kommt"
+]
+},
+{
+"w": "Linderung",
+"pos": "n",
+"art": "die",
+"pl": "Linderungen",
+"wiktionary": [
+"Abnahme oder Verringerung einer unangenehmen Erscheinung (Leiden, Schmerzen)"
+],
+"adult_simple": [
+"wenn Schmerzen oder Leid weniger werden"
+]
+},
+{
+"w": "gespenstisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Angst verursachend; unheimlich, gruselig",
+"in der Art eines Gespenstes, wie ein Gespenst"
+],
+"adult_simple": [
+"so, dass man Angst bekommt, unheimlich"
+]
+},
+{
+"w": "Bestrebung",
+"pos": "n",
+"art": "die",
+"pl": "Bestrebungen",
+"wiktionary": [
+"ernsthafte Bemühung, ein bestimmtes Ziel zu erreichen"
+],
+"adult_simple": [
+"der feste Wille und die Mühe, ein Ziel zu erreichen"
+]
+},
+{
+"w": "bockig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wie ein Bock, in der Art eines Bockes",
+"trotzig, demonstrativ eigensinnig"
+],
+"adult_simple": [
+"stur, man macht nicht mit"
+]
+},
+{
+"w": "Überwindung",
+"pos": "n",
+"art": "die",
+"pl": "Überwindungen",
+"wiktionary": [
+"Anstreben/Erreichen eines gewünschten Ergebnisses trotz hinderlicher Gegebenheiten",
+"Anstreben eines als wertvoll angesehenen Ziels gegen innere Widerstände"
+],
+"adult_simple": [
+"wenn man etwas Schwieriges trotzdem schafft",
+"wenn man sich selbst zwingen muss"
+]
+},
+{
+"w": "Färbung",
+"pos": "n",
+"art": "die",
+"pl": "Färbungen",
+"wiktionary": [
+"das Färben beziehungsweise Gefärbtwerden",
+"die Art und Weise, wie etwas gefärbt worden ist; das Gefärbtsein; die Farbgebung"
+],
+"adult_simple": [
+"die Farbe, die etwas hat"
+]
+},
+{
+"w": "Zersetzung",
+"pos": "n",
+"art": "die",
+"pl": "Zersetzungen",
+"wiktionary": [
+"Vorgang, bei dem sich etwas physisch auflöst",
+"Strategische Maßnahme aus der psychologischen Kriegsführung, um die Kampfmoral gegnerischer Soldaten zu schwächen"
+],
+"adult_simple": [
+"wenn etwas langsam kaputt wird"
+]
+},
+{
+"w": "Imperialismus",
+"pos": "n",
+"art": "der",
+"pl": "Imperialismen",
+"wiktionary": [
+"Bestrebungen eines Staates, die Herrschaft oder zumindest Kontrolle über (möglichst alle) angrenzenden Länder oder Völker zu erringen"
+],
+"adult_simple": [
+"wenn ein Staat andere Länder mit Macht beherrschen will"
+]
+},
+{
+"w": "polizeilich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zur Polizei gehörend, sie oder ihre Arbeit betreffend"
+],
+"adult_simple": [
+"von der Polizei"
+]
+},
+{
+"w": "kopflos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"keinen Kopf (mehr) habend",
+"nicht (mehr) klar denken könnend, nur unüberlegt handelnd"
+],
+"adult_simple": [
+"so, dass man nicht mehr klar denkt"
+]
+},
+{
+"w": "Bestimmtheit",
+"pos": "n",
+"art": "die",
+"pl": "Bestimmtheiten",
+"wiktionary": [
+"Zustand/Qualität voller Gewissheit; Zustand, in dem es keinen Zweifel gibt",
+"Zustand/Qualität fest entschlossen, energisch und entschieden zu sein oder entsprechend zu handeln"
+],
+"adult_simple": [
+"große Sicherheit, ohne Zweifel"
+]
+},
+{
+"w": "hygienisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"der Verhütung von Krankheiten dienend"
+],
+"adult_simple": [
+"sauber, so dass man nicht krank wird"
+]
+},
+{
+"w": "Erfrierung",
+"pos": "n",
+"art": "die",
+"pl": "Erfrierungen",
+"wiktionary": [
+"durch übermäßige Kälte entstandene Gewebeschädigung"
+],
+"adult_simple": [
+"eine Verletzung der Haut durch große Kälte"
+]
+},
+{
+"w": "Gerätschaft",
+"pos": "n",
+"art": "die",
+"pl": "Gerätschaften",
+"wiktionary": [
+"einzelnes Gerät, einzelner Ausrüstungsgegenstand",
+"Gesamtheit von Geräten/Ausrüstungsgegenständen"
+],
+"adult_simple": [
+"Geräte und Werkzeuge, die man für eine Arbeit braucht"
+]
+},
+{
+"w": "therapeutisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Therapie betreffend, durch eine Therapie"
+],
+"adult_simple": [
+"so, dass es bei einer Krankheit hilft"
+]
+},
+{
+"w": "Verriegelung",
+"pos": "n",
+"art": "die",
+"pl": "Verriegelungen",
+"wiktionary": [
+"das Verriegeln",
+"die technische Einrichtung zum Verriegeln"
+],
+"adult_simple": [
+"ein Schloss, mit dem eine Tür fest zu ist"
+]
+},
+{
+"w": "schlaflos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne den Zustand tiefer Ruhe"
+],
+"adult_simple": [
+"ohne Schlaf, man kann nicht schlafen"
+]
+},
+{
+"w": "Eigenheit",
+"pos": "n",
+"art": "die",
+"pl": "Eigenheiten",
+"wiktionary": [
+"Merkwürdigkeit, Auffälligkeit , die jemand oder etwas aufweist"
+],
+"adult_simple": [
+"etwas Besonderes, das nur eine Person hat"
+]
+},
+{
+"w": "hirnlos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"kein Gehirn aufweisend",
+"in einer ärgerlichen, unerfreulichen Weise dumm, unverständig, unüberlegt"
+],
+"adult_simple": [
+"sehr dumm und ohne nachzudenken"
+]
+},
+{
+"w": "Beschlagnahmung",
+"pos": "n",
+"art": "die",
+"pl": "Beschlagnahmungen",
+"wiktionary": [
+"Entzug von Besitztum aufgrund amtlicher Anweisung"
+],
+"adult_simple": [
+"wenn die Polizei einem etwas nimmt"
+]
+},
+{
+"w": "handwerklich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"das Handwerk betreffend"
+],
+"adult_simple": [
+"von der Arbeit mit den Händen, zum Beispiel am Haus"
+]
+},
+{
+"w": "Abschiebung",
+"pos": "n",
+"art": "die",
+"pl": "Abschiebungen",
+"wiktionary": [
+"Erzwingung der Ausreisepflicht gegenüber Personen, die dieser nicht freiwillig nachkommen",
+"Verwerfung in den geologischen Schichten"
+],
+"adult_simple": [
+"wenn jemand das Land verlassen muss und gebracht wird"
+]
+},
+{
+"w": "Kennung",
+"pos": "n",
+"art": "die",
+"pl": "Kennungen",
+"wiktionary": [
+"markantes, charakteristisches Merkmal, eigenes Zeichen oder die Gesamtheit charakteristischer Merkmale, Zeichen zur eindeutigen Identifizierung",
+"akustisches, elektronisches Signal, an dem eine Funkstation zu erkennen oder zu identifizieren ist"
+],
+"adult_simple": [
+"ein Zeichen oder Name, an dem man etwas erkennt"
+]
+},
+{
+"w": "Erhebung",
+"pos": "n",
+"art": "die",
+"pl": "Erhebungen",
+"wiktionary": [
+"kleiner Hügel",
+"Verfahren, mittels dessen bestimmte Erkenntnisse gewonnen werden können"
+],
+"adult_simple": [
+"ein kleiner Berg oder Hügel",
+"eine Befragung, um Zahlen zu sammeln"
+]
+},
+{
+"w": "Unklarheit",
+"pos": "n",
+"art": "die",
+"pl": "Unklarheiten",
+"wiktionary": [
+"Eigenschaft/Zustand von etwas, nicht klar zu sein",
+"jemand oder etwas mit Bedingung [1]"
+],
+"adult_simple": [
+"wenn man etwas nicht genau versteht"
+]
+},
+{
+"w": "farblos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Farbe",
+"blass, ohne Reiz, Stimmung, Liebe oder Ähnliches"
+],
+"adult_simple": [
+"ohne Farbe",
+"langweilig und ohne Leben"
+]
+},
+{
+"w": "Exhumierung",
+"pos": "n",
+"art": "die",
+"pl": "Exhumierungen",
+"wiktionary": [
+"Ausgrabung einer bereits bestatteten Leiche"
+],
+"adult_simple": [
+"wenn man einen Toten wieder aus dem Grab holt"
+]
+},
+{
+"w": "Verstauchung",
+"pos": "n",
+"art": "die",
+"pl": "Verstauchungen",
+"wiktionary": [
+"stumpfe Verletzung eines Körperteils (Hand, Fuß etc.) durch eine ungünstige Belastung oder Bewegung"
+],
+"adult_simple": [
+"eine Verletzung am Fuß oder an der Hand, wenn man falsch auftritt"
+]
+},
+{
+"w": "Biegung",
+"pos": "n",
+"art": "die",
+"pl": "Biegungen",
+"wiktionary": [
+"die Richtungsänderung einer Straße, eine Kurve",
+"deutscher Terminus für Flexion"
+],
+"adult_simple": [
+"eine Kurve"
+]
+},
+{
+"w": "Wirksamkeit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"das Wirksamsein; der Grad, in dem etwas wirksam ist"
+],
+"adult_simple": [
+"wie gut etwas hilft"
+]
+},
+{
+"w": "Abtrennung",
+"pos": "n",
+"art": "die",
+"pl": "Abtrennungen",
+"wiktionary": [
+"Entfernung/Absonderung eines Teils von einem Ganzen"
+],
+"adult_simple": [
+"wenn man einen Teil vom Ganzen trennt"
+]
+},
+{
+"w": "Reduzierung",
+"pos": "n",
+"art": "die",
+"pl": "Reduzierungen",
+"wiktionary": [
+"Abbau, Verminderung von etwas; das Reduzieren",
+"Querschnittsverengung für Volumen- oder Massenströme; räumliche Verengung"
+],
+"adult_simple": [
+"wenn etwas weniger oder kleiner wird"
+]
+},
+{
+"w": "Rekrutierung",
+"pos": "n",
+"art": "die",
+"pl": "Rekrutierungen",
+"wiktionary": [
+"Aktion, um Personen zwangsweise zum Dienst heranzuziehen",
+"Werbung/Zusammenstellung von Personen für eine bestimmte Aufgabe"
+],
+"adult_simple": [
+"wenn man neue Leute für eine Aufgabe sucht und holt"
+]
+},
+{
+"w": "Abbildung",
+"pos": "n",
+"art": "die",
+"pl": "Abbildungen",
+"wiktionary": [
+"etwas bildlich, grafisch, durch optische oder elektronische Verfahren oder symbolisch Dargestelltes, eine mehr oder weniger gute Kopie des eigentlichen, realen Bildes realer Gegenstände, Personen, Situationen, …",
+"Vorgang des Abbildens von etwas"
+],
+"adult_simple": [
+"ein Bild in einem Buch oder Text"
+]
+},
+{
+"w": "Bekleidung",
+"pos": "n",
+"art": "die",
+"pl": "Bekleidungen",
+"wiktionary": [
+"Stoffgewebe zum Tragen auf dem Körper",
+"Verkleidung von Gegenständen, beispielsweise von Wänden"
+],
+"adult_simple": [
+"die Sachen, die man anzieht"
+]
+},
+{
+"w": "schwächlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"physisch und/oder gesundheitlich schwach",
+"einen schwachen Charakter besitzend"
+],
+"adult_simple": [
+"nicht stark und oft krank"
+]
+},
+{
+"w": "ewiglich",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zeitlich unbegrenzt in die Zukunft fortbestehend, ewig",
+"sonst veraltet:"
+],
+"adult_simple": [
+"für immer, ohne Ende"
+]
+},
+{
+"w": "beschwerlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"so dass es Beschwerden bereitet"
+],
+"adult_simple": [
+"anstrengend und schwer"
+]
+},
+{
+"w": "zwischenzeitlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für einen gewissen, begrenzten Zeitraum in der Vergangenheit [bestehend, stattfindend]",
+"nur in der seither vergangenen Zeit"
+],
+"adult_simple": [
+"in der Zeit dazwischen",
+"inzwischen"
+]
+},
+{
+"w": "Erfassung",
+"pos": "n",
+"art": "die",
+"pl": "Erfassungen",
+"wiktionary": [
+"das Erfassen einer Gesamtsituation oder das Wesentliche einer Sache begreifen, verstehen",
+"zielgerichtete Suche oder auch Ermittlung zur Registrierung"
+],
+"adult_simple": [
+"wenn man Daten sammelt und speichert"
+]
+},
+{
+"w": "Kränkung",
+"pos": "n",
+"art": "die",
+"pl": "Kränkungen",
+"wiktionary": [
+"die Verletzung eines anderen Menschen in seiner Ehre, seinen Gefühlen oder seinem Selbstbewusstsein"
+],
+"adult_simple": [
+"wenn man jemanden verletzt, sodass er traurig oder wütend ist"
+]
+},
+{
+"w": "ernstlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit schwerwiegenden, weitreichenden Folgen",
+"ohne Verstellung"
+],
+"adult_simple": [
+"wirklich und ohne Spaß",
+"so, dass es schlimm ist"
+]
+},
+{
+"w": "Admiralität",
+"pos": "n",
+"art": "die",
+"pl": "Admiralitäten",
+"wiktionary": [
+"oberste Behörde für das Kommando und die Verwaltung der Kriegsmarine",
+"Gesamtheit der Admirale"
+],
+"adult_simple": [
+"die oberste Leitung der Marine"
+]
+},
+{
+"w": "Verfärbung",
+"pos": "n",
+"art": "die",
+"pl": "Verfärbungen",
+"wiktionary": [
+"Verlust der ursprünglichen Farbe, Farbwechsel",
+"verfärbte Stelle"
+],
+"adult_simple": [
+"wenn etwas eine andere Farbe bekommt"
+]
+},
+{
+"w": "Beurlaubung",
+"pos": "n",
+"art": "die",
+"pl": "Beurlaubungen",
+"wiktionary": [
+"die Gewährung oder Anordnung von Urlaub",
+"der Verzicht des Arbeitgebers auf Arbeitsleistung aus einem Arbeitsverhältnis, meist im Rahmen einer Kündigung"
+],
+"adult_simple": [
+"wenn jemand frei bekommt und nicht arbeiten muss"
+]
+},
+{
+"w": "absehbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich im Vorhinein erkennen lassend"
+],
+"adult_simple": [
+"so, dass man es schon vorher erkennen kann"
+]
+},
+{
+"w": "Untätigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Untätigkeiten",
+"wiktionary": [
+"Zustand, in dem jemand nichts tut",
+"Unterlassung; Versäumnis zu handeln (obwohl es nötig wäre)"
+],
+"adult_simple": [
+"wenn man nichts tut"
+]
+},
+{
+"w": "Gutmütigkeit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Eigenschaft, gutmütig (nachsichtig und umgänglich) zu sein"
+],
+"adult_simple": [
+"wenn man freundlich ist und leicht verzeiht"
+]
+},
+{
+"w": "kompromisslos",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu keinen Kompromissen bereit"
+],
+"adult_simple": [
+"man will alles und gibt nicht nach"
+]
+},
+{
+"w": "heuchlerisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in der Art eines Heuchlers handelnd, unaufrichtig",
+"von Heuchelei zeugend"
+],
+"adult_simple": [
+"so, dass man etwas anderes zeigt, als man meint"
+]
+},
+{
+"w": "Handhabung",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"die Art und Weise, wie man etwas Bestimmtes benutzt"
+],
+"adult_simple": [
+"die Art, wie man etwas benutzt"
+]
+},
+{
+"w": "tauglich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für etwas geeignet",
+"wehrdiensttauglich; geeignet Wehrdienst zu leisten"
+],
+"adult_simple": [
+"gut genug für eine Aufgabe"
+]
+},
+{
+"w": "Wählerschaft",
+"pos": "n",
+"art": "die",
+"pl": "Wählerschaften",
+"wiktionary": [
+"Gesamtheit der Wähler, die eine bestimmte politische Partei oder einen bestimmten, zur Wahl stehenden Kandidaten wählen"
+],
+"adult_simple": [
+"alle Menschen, die eine Partei wählen"
+]
+},
+{
+"w": "Stallung",
+"pos": "n",
+"art": "die",
+"pl": "Stallungen",
+"wiktionary": [
+"großes Gebäude für die Unterbringung von Haustieren"
+],
+"adult_simple": [
+"Gebäude für Pferde, Kühe oder andere Tiere"
+]
+},
+{
+"w": "Unfruchtbarkeit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"landwirtschaftliche Unnutzbarkeit, Unfähigkeit zum Erzeugen von landwirtschaftlichen Erträgen",
+"fehlende Fortpflanzungsfähigkeit, Unfähigkeit zum Zeugen von Nachwuchs"
+],
+"adult_simple": [
+"wenn man keine Kinder bekommen kann",
+"wenn auf dem Boden nichts wächst"
+]
+},
+{
+"w": "Huldigung",
+"pos": "n",
+"art": "die",
+"pl": "Huldigungen",
+"wiktionary": [
+"Zeichen der Ergebenheit",
+"ritualisiertes Treueversprechen zwischen einem Lehnsnehmer und einem Lehnsherrn"
+],
+"adult_simple": [
+"ein Zeichen von großem Respekt vor jemandem"
+]
+},
+{
+"w": "Absetzung",
+"pos": "n",
+"art": "die",
+"pl": "Absetzungen",
+"wiktionary": [
+"Entfernung von jemandem aus seinem Amt/Posten (in der Regel gegen seinen Willen)",
+"Streichung von etwas, das geplant war, zum Beispiel einer Sendung von ihrem (Sende-)Platz, eines Tagesordnungspunkts, und so weiter"
+],
+"adult_simple": [
+"wenn jemand sein Amt verliert",
+"wenn etwas Geplantes nicht stattfindet"
+]
+},
+{
+"w": "verbindlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in der Begegnung mit anderen Menschen, Dingen, Ereignissen positiv eingestellt; entgegenkommend, freundlich",
+"als Pflicht, Bestimmung festgelegt, gültig"
+],
+"adult_simple": [
+"so, dass es gilt und man sich daran halten muss",
+"freundlich"
+]
+},
+{
+"w": "Förmlichkeit",
+"pos": "n",
+"art": "die",
+"pl": "Förmlichkeiten",
+"wiktionary": [
+"verbindliche/vorgeschriebene Form",
+"Einhaltung gewohnter/üblicher Formen im Umgang"
+],
+"adult_simple": [
+"Regeln für höfliches, genaues Verhalten"
+]
+},
+{
+"w": "Eliminierung",
+"pos": "n",
+"art": "die",
+"pl": "Eliminierungen",
+"wiktionary": [
+"Vorgang der Beseitigung von etwas",
+"Entfernung eines Satzteiles, ohne dass dadurch die Bedeutung des Satzes verändert wird"
+],
+"adult_simple": [
+"wenn etwas ganz weg ist"
+]
+},
+{
+"w": "Zuckung",
+"pos": "n",
+"art": "die",
+"pl": "Zuckungen",
+"wiktionary": [
+"kurze, heftige, oft unwillkürliche Bewegung"
+],
+"adult_simple": [
+"eine kurze, schnelle Bewegung, die man nicht steuert"
+]
+},
+{
+"w": "Beantwortung",
+"pos": "n",
+"art": "die",
+"pl": "Beantwortungen",
+"wiktionary": [
+"mündliche oder schriftliche Antwort auf eine Frage, eine Anfrage; eine Reaktion auf etwas"
+],
+"adult_simple": [
+"wenn man auf eine Frage antwortet"
+]
+},
+{
+"w": "Wanderschaft",
+"pos": "n",
+"art": "die",
+"pl": "Wanderschaften",
+"wiktionary": [
+"längeres Umherziehen"
+],
+"adult_simple": [
+"eine lange Reise zu Fuß von Ort zu Ort"
+]
+},
+{
+"w": "kontrollierbar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"so, dass es kontrolliert werden kann"
+],
+"adult_simple": [
+"so, dass man es überwachen und steuern kann"
+]
+},
+{
+"w": "Abschaltung",
+"pos": "n",
+"art": "die",
+"pl": "Abschaltungen",
+"wiktionary": [
+"die Handlung des Abschaltens; Unterbrechung des elektrischen Stroms"
+],
+"adult_simple": [
+"wenn man ein Gerät oder den Strom ausmacht"
+]
+},
+{
+"w": "malerisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zur Malerei gehörend, in der Art und Weise der Malkunst",
+"schön; zum Malen geeignet, sich zum Malen anbietend"
+],
+"adult_simple": [
+"so schön, dass man es malen möchte"
+]
+},
+{
+"w": "kränklich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"dazu neigend, häufig krank zu werden oder zu sein; für Krankheiten anfällig"
+],
+"adult_simple": [
+"oft krank und nicht stark"
+]
+},
+{
+"w": "muffig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nach abgestandener Luft, nach Muff, Moder riechend"
+],
+"adult_simple": [
+"mit schlechtem, altem Geruch, wie in einem nassen Keller"
+]
+},
+{
+"w": "Umschreibung",
+"pos": "n",
+"art": "die",
+"pl": "Umschreibungen",
+"wiktionary": [
+"Beschreibung eines Sachverhaltes mit anderen sprachlichen Mitteln",
+"Eigentum jemandem anderen übertragen"
+],
+"adult_simple": [
+"etwas mit anderen Worten sagen",
+"Besitz auf eine andere Person übertragen"
+]
+}
+]

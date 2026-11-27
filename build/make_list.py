@@ -78,6 +78,11 @@ for t in json.load(open(os.path.join(WS, 'top_words.json'))):
     if t.get('family'): continue
     if t['pos'] in ('name', 'pron', 'article', 'intj'): continue
     add(t['word'], 'freq', 3)
+# then every remaining word of the adult app (Wortschatz simple.json, incl. its word-family pass), rewritten for a child later
+if N > len(out):
+    for w in json.load(open(os.path.expanduser('~/Developer/wortschatz/simple.json'))):
+        if len(out) >= N: break
+        if w not in seen: add(w, 'adult', 3)
 json.dump(out, open(os.path.join(HERE, 'words_raw.json'), 'w'), ensure_ascii=False)
 open(os.path.join(HERE, 'known_words.txt'), 'w').write('\n'.join(sorted(by)))
 from collections import Counter

@@ -1,0 +1,2395 @@
+[
+{
+"w": "Espresso",
+"m": [
+"ein starker Kaffee in einer kleinen Tasse"
+],
+"x": "Papa trinkt jeden Morgen einen ⟦Espresso⟧.",
+"sil": "Es-pres-so",
+"fam": [
+"Kaffee"
+]
+},
+{
+"w": "mangeln",
+"m": [
+"nicht oder zu wenig da sein"
+],
+"x": "Im Dorf ⟦mangelt⟧ es an Wasser.",
+"sil": "man-geln",
+"fam": [
+"Mangel"
+]
+},
+{
+"w": "Heimatschutz",
+"skip": true
+},
+{
+"w": "weiterlaufen",
+"m": [
+"nicht stehen bleiben"
+],
+"x": "Der Bus fährt nicht an, er ⟦läuft⟧ immer ⟦weiter⟧.",
+"sil": "wei-ter-lau-fen",
+"fam": [
+"weiter",
+"laufen"
+]
+},
+{
+"w": "Mistvieh",
+"skip": true
+},
+{
+"w": "Riesenfehler",
+"m": [
+"ein sehr großer Fehler"
+],
+"x": "Das war ein ⟦Riesenfehler⟧ in meiner Rechnung.",
+"sil": "Rie-sen-feh-ler",
+"fam": [
+"Riese",
+"Fehler"
+]
+},
+{
+"w": "symbolisch",
+"m": [
+"als Zeichen für etwas anderes"
+],
+"x": "Die Taube ist ⟦symbolisch⟧ für Frieden.",
+"sil": "sym-bo-lisch",
+"fam": [
+"Symbol"
+]
+},
+{
+"w": "schlafend",
+"m": [
+"so, dass jemand gerade schläft"
+],
+"x": "Das ⟦schlafende⟧ Baby liegt im Bett.",
+"sil": "schla-fend",
+"fam": [
+"schlafen"
+]
+},
+{
+"w": "absaugen",
+"m": [
+"mit einem Gerät etwas wegnehmen"
+],
+"x": "Mama ⟦saugt⟧ den Staub ⟦ab⟧.",
+"sil": "ab-sau-gen",
+"fam": [
+"saugen"
+]
+},
+{
+"w": "Untersuchungshaft",
+"skip": true
+},
+{
+"w": "klapsen",
+"m": [
+"leicht mit der Hand schlagen"
+],
+"x": "Papa ⟦klapst⟧ mir liebevoll auf die Schulter.",
+"sil": "klap-sen",
+"fam": [
+"Klaps"
+]
+},
+{
+"w": "Totenwache",
+"skip": true
+},
+{
+"w": "ungewiss",
+"m": [
+"so, dass man nicht weiß, was passiert"
+],
+"x": "Das Wetter morgen ist ⟦ungewiss⟧.",
+"sil": "un-ge-wiss",
+"fam": [
+"gewiss",
+"wissen"
+]
+},
+{
+"w": "Feger",
+"m": [
+"ein Kind mit viel Energie"
+],
+"x": "Unser Bruder ist ein kleiner ⟦Feger⟧.",
+"sil": "Fe-ger",
+"fam": [
+"fegen"
+]
+},
+{
+"w": "Hauptdarsteller",
+"m": [
+"der Schauspieler mit der wichtigsten Rolle"
+],
+"x": "Der ⟦Hauptdarsteller⟧ im Film heißt Tom.",
+"sil": "Haupt-dar-stel-ler",
+"fam": [
+"Hauptrolle",
+"Darsteller"
+]
+},
+{
+"w": "Ungeduld",
+"m": [
+"wenn man nicht gut warten kann"
+],
+"x": "Vor Weihnachten habe ich viel ⟦Ungeduld⟧.",
+"sil": "Un-ge-duld",
+"fam": [
+"Geduld",
+"ungeduldig"
+],
+"tip": "Am Ende ein d, denn man hört es in: duldsam.",
+"pl": ""
+},
+{
+"w": "lieblich",
+"m": [
+"süß und nett"
+],
+"x": "Das Baby hat ein ⟦liebliches⟧ Lächeln.",
+"sil": "lieb-lich",
+"fam": [
+"lieb",
+"Liebe"
+]
+},
+{
+"w": "Eilmeldung",
+"m": [
+"eine wichtige Nachricht, die gleich kommt"
+],
+"x": "Im Radio kommt eine ⟦Eilmeldung⟧.",
+"sil": "Eil-mel-dung",
+"fam": [
+"eilen",
+"melden"
+]
+},
+{
+"w": "Menschenrecht",
+"m": [
+"ein Recht, das jeder Mensch hat"
+],
+"x": "Kinder haben ein ⟦Menschenrecht⟧ auf Schule.",
+"sil": "Men-schen-recht",
+"fam": [
+"Mensch",
+"Recht"
+]
+},
+{
+"w": "Häppchen",
+"m": [
+"ein kleines Stück zum Essen"
+],
+"x": "Auf der Feier gibt es ⟦Häppchen⟧.",
+"sil": "Häpp-chen",
+"fam": [
+"Happen"
+],
+"tip": "Mit ä, denn es kommt von Happen."
+},
+{
+"w": "Dozent",
+"m": [
+"ein Mann, der an der Universität unterrichtet"
+],
+"x": "Der ⟦Dozent⟧ erklärt den Studenten Physik.",
+"sil": "Do-zent",
+"fam": []
+},
+{
+"w": "diplomatisch",
+"m": [
+"so, dass man freundlich sagt, was man denkt"
+],
+"x": "Sie sagt ⟦diplomatisch⟧, dass sie die Suppe nicht mag.",
+"sil": "di-plo-ma-tisch",
+"fam": [
+"Diplomat"
+]
+},
+{
+"w": "zunähen",
+"m": [
+"etwas mit Nadel und Faden schließen"
+],
+"x": "Mama ⟦näht⟧ das Loch in der Hose ⟦zu⟧.",
+"sil": "zu-nä-hen",
+"fam": [
+"nähen"
+]
+},
+{
+"w": "panzern",
+"m": [
+"etwas mit hartem Metall schützen"
+],
+"x": "Der Ritter ⟦panzert⟧ sein Pferd.",
+"sil": "pan-zern",
+"fam": [
+"Panzer"
+]
+},
+{
+"w": "besprühen",
+"m": [
+"etwas mit kleinen Tropfen nass machen"
+],
+"x": "Wir ⟦besprühen⟧ die Blumen mit Wasser.",
+"sil": "be-sprü-hen",
+"fam": [
+"sprühen"
+]
+},
+{
+"w": "verwesen",
+"m": [
+"faulen und langsam schlecht werden"
+],
+"x": "Das Obst im Keller ⟦verwest⟧.",
+"sil": "ver-we-sen",
+"fam": []
+},
+{
+"w": "Neurologe",
+"skip": true
+},
+{
+"w": "schwerhörig",
+"m": [
+"so, dass man nicht gut hören kann"
+],
+"x": "Opa ist ⟦schwerhörig⟧ und hört nicht alles.",
+"sil": "schwer-hö-rig",
+"fam": [
+"schwer",
+"hören"
+]
+},
+{
+"w": "Spieluhr",
+"m": [
+"eine kleine Dose, die ein Lied spielt"
+],
+"x": "Die ⟦Spieluhr⟧ spielt ein Schlaflied.",
+"sil": "Spiel-uhr",
+"fam": [
+"Spiel",
+"Uhr"
+]
+},
+{
+"w": "übereinander",
+"m": [
+"einer oben und der andere darunter"
+],
+"x": "Wir stapeln die Bücher ⟦übereinander⟧.",
+"sil": "ü-ber-ei-nan-der",
+"fam": [
+"über",
+"einander"
+]
+},
+{
+"w": "Empfehlungsschreiben",
+"m": [
+"ein Brief, in dem jemand sagt, dass eine Person gut ist"
+],
+"x": "Die Lehrerin schreibt ein ⟦Empfehlungsschreiben⟧.",
+"sil": "Emp-feh-lungs-schrei-ben",
+"fam": [
+"empfehlen",
+"schreiben"
+]
+},
+{
+"w": "verzweifelt",
+"m": [
+"traurig und ohne Hoffnung"
+],
+"x": "Das ⟦verzweifelte⟧ Kind sucht seinen Hund.",
+"sil": "ver-zwei-felt",
+"fam": [
+"Zweifel"
+]
+},
+{
+"w": "zeitig",
+"m": [
+"früh am Tag"
+],
+"x": "Wir stehen heute ⟦zeitig⟧ auf.",
+"sil": "zei-tig",
+"fam": [
+"Zeit"
+]
+},
+{
+"w": "statistisch",
+"m": [
+"mit Zahlen gezeigt"
+],
+"x": "Die ⟦statistischen⟧ Zahlen zeigen die Größe der Klasse.",
+"sil": "sta-tis-tisch",
+"fam": [
+"Statistik"
+]
+},
+{
+"w": "Schleimer",
+"skip": true
+},
+{
+"w": "Lederjacke",
+"m": [
+"eine Jacke aus der Haut von Tieren"
+],
+"x": "Papa trägt eine schwarze ⟦Lederjacke⟧.",
+"sil": "Le-der-ja-cke",
+"fam": [
+"Jacke"
+]
+},
+{
+"w": "Mittagszeit",
+"m": [
+"die Zeit um zwölf Uhr, wenn man isst"
+],
+"x": "Zur ⟦Mittagszeit⟧ ist die Kantine voll.",
+"sil": "Mit-tags-zeit",
+"fam": [
+"Mittag",
+"Zeit"
+],
+"pl": "Mittagszeiten"
+},
+{
+"w": "Lautstärke",
+"m": [
+"wie laut etwas ist"
+],
+"x": "Ich drehe die ⟦Lautstärke⟧ herunter.",
+"sil": "Laut-stär-ke",
+"fam": [
+"laut",
+"stark"
+],
+"tip": "Mit ä, denn es kommt von stark."
+},
+{
+"w": "ermüdend",
+"m": [
+"so, dass man davon müde wird"
+],
+"x": "Die lange Fahrt war ⟦ermüdend⟧.",
+"sil": "er-mü-dend",
+"fam": [
+"müde"
+]
+},
+{
+"w": "Windpocke",
+"m": [
+"eine Krankheit mit roten Punkten auf der Haut"
+],
+"x": "Mit der ⟦Windpocke⟧ juckt die ganze Haut.",
+"sil": "Wind-po-cke",
+"fam": [
+"Wind"
+]
+},
+{
+"w": "Bigfoot",
+"skip": true
+},
+{
+"w": "Chateau",
+"skip": true
+},
+{
+"w": "Postfach",
+"m": [
+"ein Fach bei der Post für Briefe"
+],
+"x": "Der Brief kommt ins ⟦Postfach⟧.",
+"sil": "Post-fach",
+"fam": [
+"Post",
+"Fach"
+]
+},
+{
+"w": "Abc",
+"m": [
+"die Buchstaben der Reihe nach"
+],
+"x": "Das ⟦Abc⟧ lernen wir in der ersten Klasse.",
+"sil": "Abc",
+"fam": []
+},
+{
+"w": "Plattenspieler",
+"m": [
+"ein Gerät, das Musik von Platten spielt"
+],
+"x": "Opa hat noch einen ⟦Plattenspieler⟧.",
+"sil": "Plat-ten-spie-ler",
+"fam": [
+"Platte",
+"spielen"
+]
+},
+{
+"w": "Tripper",
+"skip": true
+},
+{
+"w": "Staatssekretär",
+"skip": true
+},
+{
+"w": "Demenz",
+"skip": true
+},
+{
+"w": "Wartezeit",
+"m": [
+"die Zeit, in der man auf etwas wartet"
+],
+"x": "Die ⟦Wartezeit⟧ beim Arzt war lang.",
+"sil": "War-te-zeit",
+"fam": [
+"warten",
+"Zeit"
+]
+},
+{
+"w": "Psychose",
+"skip": true
+},
+{
+"w": "lallen",
+"m": [
+"nicht klar sprechen"
+],
+"x": "Das kleine Kind ⟦lallt⟧ ein Lied.",
+"sil": "lal-len",
+"fam": []
+},
+{
+"w": "Kruste",
+"m": [
+"die harte Schicht außen auf etwas Weichem"
+],
+"x": "Das Brot hat eine knusprige ⟦Kruste⟧.",
+"sil": "Krus-te",
+"fam": []
+},
+{
+"w": "Blinker",
+"m": [
+"das Licht am Auto, das zeigt, wohin man fährt"
+],
+"x": "Der ⟦Blinker⟧ blinkt links.",
+"sil": "Blin-ker",
+"fam": [
+"blinken"
+]
+},
+{
+"w": "Alk",
+"skip": true
+},
+{
+"w": "kerben",
+"m": [
+"mit dem Messer einen kleinen Schnitt machen"
+],
+"x": "Er ⟦kerbt⟧ das Holz mit dem Messer.",
+"sil": "ker-ben",
+"fam": [
+"Kerbe"
+]
+},
+{
+"w": "Sichtung",
+"m": [
+"wenn man etwas zum ersten Mal sieht"
+],
+"x": "Die ⟦Sichtung⟧ des Vogels war ein Glück.",
+"sil": "Sich-tung",
+"fam": [
+"sichten",
+"sehen"
+]
+},
+{
+"w": "Gallone",
+"m": [
+"ein Maß für Wasser oder Milch"
+],
+"x": "Eine ⟦Gallone⟧ ist ein großes Maß für Wasser.",
+"sil": "Gal-lo-ne",
+"fam": []
+},
+{
+"w": "Kniescheibe",
+"m": [
+"der runde Knochen vorne im Knie"
+],
+"x": "Ich habe mir die ⟦Kniescheibe⟧ angestoßen.",
+"sil": "Knie-schei-be",
+"fam": [
+"Knie",
+"Scheibe"
+]
+},
+{
+"w": "beilegen",
+"m": [
+"etwas dazu tun"
+],
+"x": "Ich ⟦lege⟧ dem Brief ein Foto ⟦bei⟧.",
+"sil": "bei-le-gen",
+"fam": [
+"legen"
+]
+},
+{
+"w": "rumkriegen",
+"m": [
+"jemanden überreden"
+],
+"x": "Meine Schwester ⟦kriegt⟧ mich immer ⟦rum⟧.",
+"sil": "rum-krie-gen",
+"fam": [
+"kriegen"
+]
+},
+{
+"w": "mogeln",
+"m": [
+"bei einem Spiel heimlich falsch spielen"
+],
+"x": "Du darfst beim Spiel nicht ⟦mogeln⟧.",
+"sil": "mo-geln",
+"fam": []
+},
+{
+"w": "Propeller",
+"m": [
+"das Teil, das ein Flugzeug oder Schiff vorwärts bringt"
+],
+"x": "Der ⟦Propeller⟧ dreht sich schnell.",
+"sil": "Pro-pel-ler",
+"fam": []
+},
+{
+"w": "empor",
+"m": [
+"nach oben"
+],
+"x": "Der Ballon steigt ⟦empor⟧.",
+"sil": "em-por",
+"fam": []
+},
+{
+"w": "Lebensmittelvergiftung",
+"skip": true
+},
+{
+"w": "Vizepräsidentin",
+"skip": true
+},
+{
+"w": "unterbesetzen",
+"m": [
+"zu wenige Leute zur Arbeit holen"
+],
+"x": "Der Chef will die Firma nicht ⟦unterbesetzen⟧.",
+"sil": "un-ter-be-set-zen",
+"fam": [
+"besetzen"
+]
+},
+{
+"w": "ehemals",
+"m": [
+"früher"
+],
+"x": "Das ⟦ehemals⟧ kleine Haus ist jetzt groß.",
+"sil": "e-he-mals",
+"fam": [
+"ehemalig",
+"mal"
+]
+},
+{
+"w": "cruisen",
+"skip": true
+},
+{
+"w": "Zeigefinger",
+"m": [
+"der Finger neben dem Daumen"
+],
+"x": "Ich zeige mit dem ⟦Zeigefinger⟧ auf die Karte.",
+"sil": "Zei-ge-fin-ger",
+"fam": [
+"zeigen",
+"Finger"
+]
+},
+{
+"w": "kampflos",
+"m": [
+"ohne zu kämpfen"
+],
+"x": "Die Burg wurde ⟦kampflos⟧ aufgegeben.",
+"sil": "kampf-los",
+"fam": [
+"Kampf",
+"kämpfen"
+]
+},
+{
+"w": "Genfer",
+"skip": true
+},
+{
+"w": "unzerstörbar",
+"m": [
+"so, dass man es nicht kaputt machen kann"
+],
+"x": "Die Burg ist ⟦unzerstörbar⟧.",
+"sil": "un-zer-stör-bar",
+"fam": [
+"zerstören"
+]
+},
+{
+"w": "Kinderheim",
+"m": [
+"ein Haus, in dem Kinder wohnen, die nicht bei den Eltern sind"
+],
+"x": "Die Geschwister leben im ⟦Kinderheim⟧.",
+"sil": "Kin-der-heim",
+"fam": [
+"Kind",
+"Heim"
+]
+},
+{
+"w": "schutzlos",
+"m": [
+"ohne Schutz"
+],
+"x": "Das kleine Tier war ⟦schutzlos⟧.",
+"sil": "schutz-los",
+"fam": [
+"Schutz",
+"schützen"
+]
+},
+{
+"w": "Muttertag",
+"m": [
+"der Tag im Mai, an dem man seiner Mutter dankt"
+],
+"x": "Zum ⟦Muttertag⟧ male ich ein Bild.",
+"sil": "Mut-ter-tag",
+"fam": [
+"Mutter",
+"Tag"
+]
+},
+{
+"w": "Orgelmusik",
+"m": [
+"Musik, die in der Kirche gespielt wird"
+],
+"x": "Die ⟦Orgelmusik⟧ klingt in der Kirche.",
+"sil": "Or-gel-mu-sik",
+"fam": [
+"Musik"
+]
+},
+{
+"w": "Aktionär",
+"m": [
+"ein Mensch, dem ein Teil einer Firma gehört"
+],
+"x": "Der ⟦Aktionär⟧ besitzt viele Anteile.",
+"sil": "Ak-ti-o-när",
+"fam": [
+"Aktie"
+]
+},
+{
+"w": "Minenfeld",
+"skip": true
+},
+{
+"w": "Paragraph",
+"m": [
+"ein Teil eines Textes mit einer Nummer"
+],
+"x": "Im Gesetz steht der ⟦Paragraph⟧ drei.",
+"sil": "Pa-ra-graph",
+"fam": []
+},
+{
+"w": "irrational",
+"m": [
+"so, dass es keinen Grund hat"
+],
+"x": "Das ist eine ⟦irrationale⟧ Angst.",
+"sil": "ir-ra-ti-o-nal",
+"fam": [
+"Rationalität"
+]
+},
+{
+"w": "Schulabschluss",
+"m": [
+"das Papier, das man am Ende der Schule bekommt"
+],
+"x": "Mit dem ⟦Schulabschluss⟧ kann ich arbeiten.",
+"sil": "Schul-ab-schluss",
+"fam": [
+"Schule",
+"Abschluss"
+]
+},
+{
+"w": "Fehltritt",
+"m": [
+"ein Fehler"
+],
+"x": "Der ⟦Fehltritt⟧ war ihm peinlich.",
+"sil": "Fehl-tritt",
+"fam": [
+"Fehler",
+"treten"
+]
+},
+{
+"w": "Clip",
+"skip": true
+},
+{
+"w": "blöken",
+"m": [
+"so rufen, wie ein Schaf"
+],
+"x": "Das Schaf ⟦blökt⟧ auf der Wiese.",
+"sil": "blö-ken",
+"fam": []
+},
+{
+"w": "zusammenflicken",
+"m": [
+"schnell und nicht gut reparieren"
+],
+"x": "Papa ⟦flickt⟧ den Reifen schnell ⟦zusammen⟧.",
+"sil": "zu-sam-men-fli-cken",
+"fam": [
+"flicken"
+]
+},
+{
+"w": "Schlittschuh",
+"m": [
+"ein Schuh mit Metall unten, mit dem man auf Eis fährt"
+],
+"x": "Im Winter fahren wir ⟦Schlittschuh⟧ auf dem See.",
+"sil": "Schlitt-schuh",
+"fam": [
+"Schuh",
+"Schlitten"
+]
+},
+{
+"w": "Alternativer",
+"skip": true
+},
+{
+"w": "zügig",
+"m": [
+"schnell und ohne Pause"
+],
+"x": "Wir gehen ⟦zügig⟧ zur Schule.",
+"sil": "zü-gig",
+"fam": [
+"Zug"
+]
+},
+{
+"w": "Strip",
+"skip": true
+},
+{
+"w": "Brokkoli",
+"m": [
+"ein grünes Gemüse, das wie ein kleiner Baum aussieht"
+],
+"x": "Zum Mittag gibt es ⟦Brokkoli⟧.",
+"sil": "Brok-ko-li",
+"fam": [
+"Gemüse"
+]
+},
+{
+"w": "salzig",
+"m": [
+"mit viel Gewürz, nicht süß"
+],
+"x": "Die Suppe ist zu ⟦salzig⟧.",
+"sil": "sal-zig",
+"fam": [
+"Salz"
+]
+},
+{
+"w": "Foyer",
+"skip": true
+},
+{
+"w": "Sippe",
+"m": [
+"alle Verwandten einer Familie"
+],
+"x": "Die ganze ⟦Sippe⟧ kommt zum Fest.",
+"sil": "Sip-pe",
+"fam": [
+"Verwandte"
+]
+},
+{
+"w": "unauffindbar",
+"m": [
+"so, dass man es nirgends finden kann"
+],
+"x": "Der Schlüssel ist ⟦unauffindbar⟧.",
+"sil": "un-auf-find-bar",
+"fam": [
+"finden"
+]
+},
+{
+"w": "abblitzen",
+"m": [
+"von jemandem abgelehnt werden"
+],
+"x": "Er ⟦blitzt⟧ bei ihr ⟦ab⟧.",
+"sil": "ab-blit-zen",
+"fam": [
+"Blitz"
+]
+},
+{
+"w": "Brautpaar",
+"m": [
+"die zwei Menschen, die heiraten"
+],
+"x": "Das ⟦Brautpaar⟧ küsst sich.",
+"sil": "Braut-paar",
+"fam": [
+"Braut",
+"Paar"
+]
+},
+{
+"w": "Unterredung",
+"m": [
+"ein ernstes Gespräch"
+],
+"x": "Die ⟦Unterredung⟧ mit dem Direktor war kurz.",
+"sil": "Un-ter-re-dung",
+"fam": [
+"reden"
+]
+},
+{
+"w": "Nagellack",
+"m": [
+"Farbe für die Finger und Zehen"
+],
+"x": "Mama malt sich mit ⟦Nagellack⟧ die Nägel an.",
+"sil": "Na-gel-lack",
+"fam": [
+"Lack"
+]
+},
+{
+"w": "krempeln",
+"m": [
+"den Stoff nach oben rollen"
+],
+"x": "Ich ⟦krempele⟧ die Ärmel hoch.",
+"sil": "krem-peln",
+"fam": []
+},
+{
+"w": "Frischfleisch",
+"skip": true
+},
+{
+"w": "Sternzeichen",
+"m": [
+"eines von zwölf Zeichen am Himmel"
+],
+"x": "Mein ⟦Sternzeichen⟧ ist Löwe.",
+"sil": "Stern-zei-chen",
+"fam": [
+"Stern",
+"Zeichen"
+]
+},
+{
+"w": "kugelsicher",
+"m": [
+"so, dass eine Kugel nicht durchgeht"
+],
+"x": "Die Weste ist ⟦kugelsicher⟧.",
+"sil": "ku-gel-si-cher",
+"fam": [
+"Kugel",
+"sicher"
+]
+},
+{
+"w": "Klassenkamerad",
+"m": [
+"ein Kind aus derselben Klasse"
+],
+"x": "Mein ⟦Klassenkamerad⟧ sitzt neben mir.",
+"sil": "Klas-sen-ka-me-rad",
+"fam": [
+"Klasse",
+"Kamerad"
+]
+},
+{
+"w": "farbig",
+"m": [
+"mit vielen Farben, nicht schwarz-weiß"
+],
+"x": "Ich male ein ⟦farbiges⟧ Bild.",
+"sil": "far-big",
+"fam": [
+"Farbe"
+]
+},
+{
+"w": "Kotelett",
+"m": [
+"ein Stück Fleisch mit Knochen vom Schwein"
+],
+"x": "Zum Essen gibt es ein ⟦Kotelett⟧.",
+"sil": "Kote-lett",
+"fam": [
+"Fleisch"
+]
+},
+{
+"w": "regulieren",
+"m": [
+"etwas so einstellen, dass es richtig funktioniert"
+],
+"x": "Papa ⟦reguliert⟧ die Heizung.",
+"sil": "re-gu-lie-ren",
+"fam": []
+},
+{
+"w": "Kadett",
+"skip": true
+},
+{
+"w": "Vorschau",
+"m": [
+"ein kurzer Film über etwas, das bald kommt"
+],
+"x": "Wir sehen die ⟦Vorschau⟧ für den neuen Film.",
+"sil": "Vor-schau",
+"fam": [
+"Schau"
+]
+},
+{
+"w": "zusammentreffen",
+"m": [
+"jemanden treffen"
+],
+"x": "Wir ⟦treffen⟧ uns am Bahnhof ⟦zusammen⟧.",
+"sil": "zu-sam-men-tref-fen",
+"fam": [
+"treffen",
+"zusammen"
+]
+},
+{
+"w": "dampfen",
+"m": [
+"heißen Nebel abgeben"
+],
+"x": "Die Suppe ⟦dampft⟧ im Teller.",
+"sil": "damp-fen",
+"fam": [
+"Dampf"
+]
+},
+{
+"w": "Podium",
+"m": [
+"ein erhöhter Platz, auf dem man spricht"
+],
+"x": "Die Sängerin steht auf dem ⟦Podium⟧.",
+"sil": "Po-di-um",
+"fam": []
+},
+{
+"w": "Klau",
+"skip": true
+},
+{
+"w": "Menschenseele",
+"m": [
+"ein Mensch"
+],
+"x": "Es war keine ⟦Menschenseele⟧ auf der Straße.",
+"sil": "Men-schen-see-le",
+"fam": [
+"Mensch",
+"Seele"
+],
+"pl": "Menschenseelen"
+},
+{
+"w": "nichtsdestotrotz",
+"m": [
+"trotzdem"
+],
+"x": "Es regnete, ⟦nichtsdestotrotz⟧ gingen wir raus.",
+"sil": "nichts-des-to-trotz",
+"fam": [
+"trotzdem"
+]
+},
+{
+"w": "Inventar",
+"m": [
+"alle Dinge, die zu einem Haus gehören"
+],
+"x": "Im Haus gehört der Tisch zum ⟦Inventar⟧.",
+"sil": "In-ven-tar",
+"fam": []
+},
+{
+"w": "Wegweiser",
+"m": [
+"ein Schild, das zeigt, wo man hingehen muss"
+],
+"x": "Der ⟦Wegweiser⟧ zeigt nach rechts.",
+"sil": "Weg-wei-ser",
+"fam": [
+"Weg",
+"weisen"
+]
+},
+{
+"w": "inkompetent",
+"m": [
+"so, dass jemand seine Arbeit nicht gut kann"
+],
+"x": "Der ⟦inkompetente⟧ Koch verbrennt die Suppe.",
+"sil": "in-kom-pe-tent",
+"fam": [
+"Kompetenz"
+]
+},
+{
+"w": "Anmache",
+"skip": true
+},
+{
+"w": "zwinkern",
+"m": [
+"ein Auge kurz zu- und wieder aufmachen"
+],
+"x": "Sie ⟦zwinkert⟧ mir freundlich zu.",
+"sil": "zwin-kern",
+"fam": []
+},
+{
+"w": "Fußballspiel",
+"m": [
+"ein Spiel mit zwei Mannschaften und einem Ball"
+],
+"x": "Wir sehen ein ⟦Fußballspiel⟧ im Stadion.",
+"sil": "Fuß-ball-spiel",
+"fam": [
+"Fußball",
+"Spiel"
+]
+},
+{
+"w": "Laub",
+"m": [
+"die Blätter von Bäumen"
+],
+"x": "Im Herbst liegt ⟦Laub⟧ auf dem Weg.",
+"sil": "Laub",
+"fam": [
+"Blatt"
+],
+"pl": ""
+},
+{
+"w": "spreizen",
+"m": [
+"Finger weit auseinander machen"
+],
+"x": "Ich ⟦spreize⟧ die Finger.",
+"sil": "sprei-zen",
+"fam": []
+},
+{
+"w": "verschiffen",
+"m": [
+"mit einem Schiff an einen anderen Ort bringen"
+],
+"x": "Die Firma ⟦verschifft⟧ die Autos nach Amerika.",
+"sil": "ver-schif-fen",
+"fam": [
+"Schiff"
+]
+},
+{
+"w": "Laie",
+"m": [
+"jemand, der von einem Thema nicht viel versteht"
+],
+"x": "Ich bin ein ⟦Laie⟧ im Schach.",
+"sil": "Lai-e",
+"fam": []
+},
+{
+"w": "verpetzen",
+"m": [
+"dem Lehrer sagen, was ein anderer getan hat"
+],
+"x": "Er ⟦verpetzt⟧ seinen Freund beim Lehrer.",
+"sil": "ver-pet-zen",
+"fam": [
+"petzen"
+]
+},
+{
+"w": "herausschneiden",
+"m": [
+"ein Stück mit der Schere wegnehmen"
+],
+"x": "Ich ⟦schneide⟧ das Bild aus der Zeitung ⟦heraus⟧.",
+"sil": "her-aus-schnei-den",
+"fam": [
+"schneiden",
+"heraus"
+]
+},
+{
+"w": "Fun",
+"skip": true
+},
+{
+"w": "Splitter",
+"m": [
+"ein kleines scharfes Stück von Holz oder Glas"
+],
+"x": "Ich habe einen ⟦Splitter⟧ im Finger.",
+"sil": "Split-ter",
+"fam": []
+},
+{
+"w": "Betrug",
+"m": [
+"wenn man lügt, um etwas zu bekommen"
+],
+"x": "Der ⟦Betrug⟧ wurde entdeckt.",
+"sil": "Be-trug",
+"fam": [
+"betrügen",
+"Lüge"
+],
+"tip": "Am Ende ein g, denn man hört es in: betrügen."
+},
+{
+"w": "Erhöhung",
+"m": [
+"wenn etwas mehr oder höher wird"
+],
+"x": "Die ⟦Erhöhung⟧ des Taschengeldes freut mich.",
+"sil": "Er-hö-hung",
+"fam": [
+"hoch",
+"erhöhen"
+]
+},
+{
+"w": "Boutique",
+"skip": true
+},
+{
+"w": "Mordopfer",
+"skip": true
+},
+{
+"w": "Quecksilber",
+"m": [
+"ein Metall, das wie Wasser fließt"
+],
+"x": "Im alten Thermometer war ⟦Quecksilber⟧.",
+"sil": "Queck-sil-ber",
+"fam": [
+"Silber"
+],
+"pl": ""
+},
+{
+"w": "hocherfreut",
+"m": [
+"sehr froh"
+],
+"x": "Ich bin ⟦hocherfreut⟧ über das Geschenk.",
+"sil": "hoch-er-freut",
+"fam": [
+"hoch",
+"freuen"
+]
+},
+{
+"w": "Duett",
+"m": [
+"ein Lied für zwei Stimmen"
+],
+"x": "Die zwei singen ein ⟦Duett⟧.",
+"sil": "Du-ett",
+"fam": []
+},
+{
+"w": "Hitchcock",
+"skip": true
+},
+{
+"w": "Sonnenbrand",
+"m": [
+"rote Haut mit Schmerzen von zu viel Sonne"
+],
+"x": "Nach dem Baden habe ich einen ⟦Sonnenbrand⟧.",
+"sil": "Son-nen-brand",
+"fam": [
+"Sonne",
+"brennen"
+]
+},
+{
+"w": "Sozialversicherungsnummer",
+"skip": true
+},
+{
+"w": "Gasthof",
+"m": [
+"ein Restaurant auf dem Land, wo man auch schlafen kann"
+],
+"x": "Wir übernachten im ⟦Gasthof⟧.",
+"sil": "Gast-hof",
+"fam": [
+"Gast",
+"Hof"
+]
+},
+{
+"w": "nunmehr",
+"m": [
+"jetzt"
+],
+"x": "Das Spiel ist ⟦nunmehr⟧ zu Ende.",
+"sil": "nun-mehr",
+"fam": [
+"nun"
+]
+},
+{
+"w": "Gerichtsverfahren",
+"m": [
+"der Weg vor Gericht, bis es eine Entscheidung gibt"
+],
+"x": "Das ⟦Gerichtsverfahren⟧ dauert lange.",
+"sil": "Ge-richts-ver-fah-ren",
+"fam": [
+"Gericht",
+"Verfahren"
+]
+},
+{
+"w": "Schäfchen",
+"m": [
+"ein kleines Schaf"
+],
+"x": "Das ⟦Schäfchen⟧ springt auf der Wiese.",
+"sil": "Schäf-chen",
+"fam": [
+"Schaf"
+],
+"tip": "Mit ä, denn es kommt von Schaf."
+},
+{
+"w": "bestreben",
+"m": [
+"sich Mühe geben, ein Ziel zu erreichen"
+],
+"x": "Ich ⟦bestrebe⟧ mich, schön zu schreiben.",
+"sil": "be-stre-ben",
+"fam": [
+"streben"
+]
+},
+{
+"w": "Abgesandter",
+"m": [
+"jemand, der für andere zu einem Ort geschickt wird"
+],
+"x": "Der ⟦Abgesandte⟧ bringt die Nachricht.",
+"sil": "Ab-ge-sand-ter",
+"fam": [
+"senden"
+]
+},
+{
+"w": "Fahrschein",
+"m": [
+"eine Karte, mit der man Bus oder Bahn fahren darf"
+],
+"x": "Ich zeige dem Fahrer meinen ⟦Fahrschein⟧.",
+"sil": "Fahr-schein",
+"fam": [
+"fahren",
+"Schein"
+]
+},
+{
+"w": "fungieren",
+"m": [
+"die Aufgabe von etwas haben"
+],
+"x": "Der Stein ⟦fungiert⟧ als Tisch.",
+"sil": "fun-gie-ren",
+"fam": []
+},
+{
+"w": "Relikt",
+"m": [
+"ein Rest aus alter Zeit"
+],
+"x": "Der Stein ist ein ⟦Relikt⟧ aus alter Zeit.",
+"sil": "Re-likt",
+"fam": []
+},
+{
+"w": "Gebildeter",
+"skip": true
+},
+{
+"w": "verdunkeln",
+"m": [
+"dunkel machen"
+],
+"x": "Wir ⟦verdunkeln⟧ das Zimmer mit dem Vorhang.",
+"sil": "ver-dun-keln",
+"fam": [
+"dunkel"
+]
+},
+{
+"w": "Jurist",
+"m": [
+"ein Mensch, der Recht und Gesetze gelernt hat"
+],
+"x": "Der ⟦Jurist⟧ kennt die Gesetze.",
+"sil": "Ju-rist",
+"fam": [
+"Recht"
+]
+},
+{
+"w": "ausplaudern",
+"m": [
+"ein Geheimnis anderen erzählen"
+],
+"x": "Er hat das Geheimnis ⟦ausgeplaudert⟧.",
+"sil": "aus-plau-dern",
+"fam": [
+"plaudern"
+]
+},
+{
+"w": "Tribüne",
+"m": [
+"Reihen mit Sitzen für Zuschauer"
+],
+"x": "Auf der ⟦Tribüne⟧ jubeln die Fans.",
+"sil": "Tri-bü-ne",
+"fam": []
+},
+{
+"w": "Kiosk",
+"m": [
+"ein kleiner Laden für Zeitungen und Süßes"
+],
+"x": "Am ⟦Kiosk⟧ kaufe ich Eis.",
+"sil": "Ki-osk",
+"fam": []
+},
+{
+"w": "energisch",
+"m": [
+"mit viel Kraft und festem Willen"
+],
+"x": "Sie sagt ⟦energisch⟧ Nein.",
+"sil": "e-ner-gisch",
+"fam": [
+"Energie"
+]
+},
+{
+"w": "abrupt",
+"m": [
+"plötzlich"
+],
+"x": "Das Auto bremst ⟦abrupt⟧.",
+"sil": "ab-rupt",
+"fam": []
+},
+{
+"w": "Radioaktivität",
+"skip": true
+},
+{
+"w": "Chick",
+"skip": true
+},
+{
+"w": "Südwesten",
+"m": [
+"die Richtung zwischen Süden und Westen"
+],
+"x": "Die Sonne geht im ⟦Südwesten⟧ unter.",
+"sil": "Süd-wes-ten",
+"fam": [
+"Süden",
+"Westen"
+],
+"pl": ""
+},
+{
+"w": "Beraterin",
+"m": [
+"eine Frau, die anderen mit ihrem Wissen hilft"
+],
+"x": "Die ⟦Beraterin⟧ hilft der Familie.",
+"sil": "Be-ra-te-rin",
+"fam": [
+"beraten",
+"Rat"
+]
+},
+{
+"w": "Münztelefon",
+"m": [
+"ein Telefon auf der Straße, für das man Münzen braucht"
+],
+"x": "Früher gab es das ⟦Münztelefon⟧ an der Ecke.",
+"sil": "Münz-te-le-fon",
+"fam": [
+"Münze",
+"Telefon"
+]
+},
+{
+"w": "Maklerin",
+"m": [
+"eine Frau, die Wohnungen und Häuser verkauft"
+],
+"x": "Die ⟦Maklerin⟧ zeigt uns das Haus.",
+"sil": "Mak-le-rin",
+"fam": [
+"Makler"
+]
+},
+{
+"w": "Inkompetenz",
+"m": [
+"wenn jemand nicht genug weiß oder kann"
+],
+"x": "Seine ⟦Inkompetenz⟧ war nicht zu übersehen.",
+"sil": "In-kom-pe-tenz",
+"fam": [
+"inkompetent"
+]
+},
+{
+"w": "entflohen",
+"m": [
+"von einem Ort weggelaufen"
+],
+"x": "Der ⟦entflohene⟧ Hund ist wieder da.",
+"sil": "ent-flo-hen",
+"fam": [
+"fliehen",
+"Flucht"
+]
+},
+{
+"w": "Wachdienst",
+"m": [
+"Menschen, die einen Ort bewachen"
+],
+"x": "Der ⟦Wachdienst⟧ geht abends durchs Haus.",
+"sil": "Wach-dienst",
+"fam": [
+"Wache",
+"Dienst"
+]
+},
+{
+"w": "Schießstand",
+"m": [
+"ein Ort, an dem man üben darf zu schießen"
+],
+"x": "Auf dem ⟦Schießstand⟧ übt der Sportler.",
+"sil": "Schieß-stand",
+"fam": [
+"schießen",
+"Stand"
+]
+},
+{
+"w": "Gedärm",
+"skip": true
+},
+{
+"w": "Fitness",
+"m": [
+"wenn der Körper stark ist"
+],
+"x": "Sport hält meine ⟦Fitness⟧ hoch.",
+"sil": "Fit-ness",
+"fam": [
+"fit"
+],
+"pl": ""
+},
+{
+"w": "Aschenputtel",
+"skip": true
+},
+{
+"w": "nichtig",
+"m": [
+"ohne Wert"
+],
+"x": "Der Streit ist ein ⟦nichtiger⟧ Grund.",
+"sil": "nich-tig",
+"fam": [
+"nichts"
+]
+},
+{
+"w": "Referat",
+"m": [
+"eine Rede über ein Thema"
+],
+"x": "Ich halte ein ⟦Referat⟧ über Delfine in der Klasse.",
+"sil": "Re-fe-rat",
+"fam": []
+},
+{
+"w": "Blutkörperchen",
+"m": [
+"ganz kleine Teile im Blut"
+],
+"x": "Im Blut schwimmen viele ⟦Blutkörperchen⟧.",
+"sil": "Blut-kör-per-chen",
+"fam": [
+"Blut",
+"Körper"
+]
+},
+{
+"w": "blubbern",
+"m": [
+"Geräusche machen wie Blasen in heißem Wasser"
+],
+"x": "Die Suppe ⟦blubbert⟧ im Topf.",
+"sil": "blub-bern",
+"fam": [
+"Blase"
+]
+},
+{
+"w": "produktiv",
+"m": [
+"so, dass man viel schafft"
+],
+"x": "Heute war ich sehr ⟦produktiv⟧.",
+"sil": "pro-duk-tiv",
+"fam": [
+"Produkt"
+]
+},
+{
+"w": "Klapperschlange",
+"m": [
+"eine Schlange mit Gift, die laut rasselt"
+],
+"x": "Die ⟦Klapperschlange⟧ lebt in der Wüste.",
+"sil": "Klap-per-schlan-ge",
+"fam": [
+"Schlange"
+]
+},
+{
+"w": "dirigieren",
+"m": [
+"Musiker mit den Händen leiten"
+],
+"x": "Der Lehrer ⟦dirigiert⟧ den Chor.",
+"sil": "di-ri-gie-ren",
+"fam": [
+"Dirigent"
+]
+},
+{
+"w": "Button",
+"skip": true
+},
+{
+"w": "Begebenheit",
+"m": [
+"etwas, das passiert ist und das man erzählen kann"
+],
+"x": "Opa erzählt eine alte ⟦Begebenheit⟧.",
+"sil": "Be-ge-ben-heit",
+"fam": [
+"begeben",
+"geben"
+]
+},
+{
+"w": "Fortpflanzung",
+"m": [
+"wenn Tiere neue Tiere bekommen"
+],
+"x": "Die ⟦Fortpflanzung⟧ der Fische geschieht im Wasser.",
+"sil": "Fort-pflan-zung",
+"fam": [
+"fortpflanzen",
+"Pflanze"
+],
+"pl": ""
+},
+{
+"w": "Verhörraum",
+"skip": true
+},
+{
+"w": "Rückfahrt",
+"m": [
+"die Fahrt zurück nach Hause"
+],
+"x": "Die ⟦Rückfahrt⟧ war lustig.",
+"sil": "Rück-fahrt",
+"fam": [
+"Fahrt",
+"zurück"
+]
+},
+{
+"w": "Aktivierung",
+"m": [
+"wenn man etwas startet, damit es funktioniert"
+],
+"x": "Die ⟦Aktivierung⟧ des Handys dauert kurz.",
+"sil": "Ak-ti-vie-rung",
+"fam": [
+"aktiv"
+]
+},
+{
+"w": "Wettstreit",
+"m": [
+"wenn mehrere versuchen, besser zu sein"
+],
+"x": "Es gab einen ⟦Wettstreit⟧ im Laufen.",
+"sil": "Wett-streit",
+"fam": [
+"Wette",
+"Streit"
+]
+},
+{
+"w": "Deadline",
+"skip": true
+},
+{
+"w": "Verlegung",
+"m": [
+"wenn man etwas an einen anderen Ort legt"
+],
+"x": "Die ⟦Verlegung⟧ des Spiels war nötig.",
+"sil": "Ver-le-gung",
+"fam": [
+"verlegen",
+"legen"
+]
+},
+{
+"w": "Wahrsagerin",
+"skip": true
+},
+{
+"w": "unartig",
+"m": [
+"so, dass ein Kind nicht brav ist"
+],
+"x": "Das ⟦unartige⟧ Kind hört nicht zu.",
+"sil": "un-ar-tig",
+"fam": [
+"artig",
+"Art"
+]
+},
+{
+"w": "Geburtsort",
+"m": [
+"der Ort, an dem man geboren wurde"
+],
+"x": "Mein ⟦Geburtsort⟧ ist Berlin.",
+"sil": "Ge-burts-ort",
+"fam": [
+"Geburt",
+"Ort"
+]
+},
+{
+"w": "Schwätzer",
+"m": [
+"ein Mensch, der viel redet und wenig Wichtiges sagt"
+],
+"x": "Der ⟦Schwätzer⟧ redet ohne Pause.",
+"sil": "Schwät-zer",
+"fam": [
+"schwätzen"
+]
+},
+{
+"w": "Leader",
+"skip": true
+},
+{
+"w": "Alleingang",
+"m": [
+"wenn jemand etwas allein macht"
+],
+"x": "Im ⟦Alleingang⟧ lief er aufs Tor zu.",
+"sil": "Al-lein-gang",
+"fam": [
+"allein",
+"Gang"
+]
+},
+{
+"w": "phänomenal",
+"m": [
+"so gut, dass man staunt"
+],
+"x": "Das Konzert war ⟦phänomenal⟧.",
+"sil": "phä-no-me-nal",
+"fam": [
+"Phänomen"
+]
+},
+{
+"w": "Gewinnerin",
+"m": [
+"eine Frau, die gewonnen hat"
+],
+"x": "Die ⟦Gewinnerin⟧ bekommt einen Pokal.",
+"sil": "Ge-win-ne-rin",
+"fam": [
+"gewinnen",
+"Gewinn"
+]
+},
+{
+"w": "systematisch",
+"m": [
+"mit einem festen Plan, Schritt für Schritt"
+],
+"x": "Wir suchen ⟦systematisch⟧ im ganzen Haus.",
+"sil": "sys-te-ma-tisch",
+"fam": [
+"System"
+]
+},
+{
+"w": "Absteige",
+"skip": true
+},
+{
+"w": "erörtern",
+"m": [
+"lange und genau über etwas sprechen"
+],
+"x": "Wir ⟦erörtern⟧ das Problem in der Klasse.",
+"sil": "er-ör-tern",
+"fam": [
+"Ort"
+]
+},
+{
+"w": "Schweinestall",
+"m": [
+"ein Haus für Schweine"
+],
+"x": "Die Schweine leben im ⟦Schweinestall⟧.",
+"sil": "Schwei-ne-stall",
+"fam": [
+"Schwein",
+"Stall"
+]
+},
+{
+"w": "Belegschaft",
+"m": [
+"alle Menschen, die in einer Firma arbeiten"
+],
+"x": "Die ⟦Belegschaft⟧ feiert zusammen.",
+"sil": "Be-leg-schaft",
+"fam": [
+"belegen"
+]
+},
+{
+"w": "bezwecken",
+"m": [
+"ein Ziel haben"
+],
+"x": "Was willst du damit ⟦bezwecken⟧?",
+"sil": "be-zwe-cken",
+"fam": [
+"Zweck"
+]
+},
+{
+"w": "anlaufen",
+"m": [
+"anfangen"
+],
+"x": "Der Motor ⟦läuft⟧ langsam ⟦an⟧.",
+"sil": "an-lau-fen",
+"fam": [
+"anlaufen",
+"laufen"
+]
+},
+{
+"w": "Prothese",
+"m": [
+"ein Ersatz für einen Teil des Körpers"
+],
+"x": "Der Mann hat eine ⟦Prothese⟧ am Bein.",
+"sil": "Pro-the-se",
+"fam": []
+},
+{
+"w": "nachspionieren",
+"m": [
+"jemanden heimlich beobachten"
+],
+"x": "Er ⟦spioniert⟧ seiner Schwester ⟦nach⟧.",
+"sil": "nach-spi-o-nie-ren",
+"fam": [
+"Spion"
+]
+},
+{
+"w": "Reliquie",
+"skip": true
+},
+{
+"w": "Ermordeter",
+"skip": true
+},
+{
+"w": "Ermordete",
+"skip": true
+},
+{
+"w": "flattern",
+"m": [
+"schnell mit den Flügeln schlagen"
+],
+"x": "Der Vogel ⟦flattert⟧ auf den Ast.",
+"sil": "flat-tern",
+"fam": [
+"Flügel"
+]
+},
+{
+"w": "Scharade",
+"m": [
+"ein Spiel, bei dem man ein Wort ohne Sprechen zeigt"
+],
+"x": "Heute Abend spielen wir ⟦Scharade⟧.",
+"sil": "Scha-ra-de",
+"fam": []
+},
+{
+"w": "Körpertemperatur",
+"m": [
+"wie warm der Körper ist"
+],
+"x": "Der Arzt misst die ⟦Körpertemperatur⟧.",
+"sil": "Kör-per-tem-pe-ra-tur",
+"fam": [
+"Körper",
+"Temperatur"
+]
+},
+{
+"w": "Privatbesitz",
+"m": [
+"Dinge, die einer einzelnen Person gehören"
+],
+"x": "Das ist ⟦Privatbesitz⟧, hier darf niemand rein.",
+"sil": "Pri-vat-be-sitz",
+"fam": [
+"privat",
+"Besitz"
+],
+"pl": ""
+},
+{
+"w": "Totem",
+"skip": true
+},
+{
+"w": "Untertreibung",
+"m": [
+"wenn man sagt, dass etwas kleiner ist, als es ist"
+],
+"x": "Das ist eine ⟦Untertreibung⟧.",
+"sil": "Un-ter-trei-bung",
+"fam": [
+"untertreiben"
+]
+},
+{
+"w": "Lungenkrebs",
+"skip": true
+},
+{
+"w": "Leim",
+"m": [
+"damit klebt man Holz zusammen"
+],
+"x": "Ich klebe das Papier mit ⟦Leim⟧.",
+"sil": "Leim",
+"fam": [
+"kleben"
+]
+},
+{
+"w": "Mesa",
+"skip": true
+},
+{
+"w": "Regenmantel",
+"m": [
+"ein langer Mantel für schlechtes Wetter"
+],
+"x": "Bei Regen trage ich einen ⟦Regenmantel⟧.",
+"sil": "Re-gen-man-tel",
+"fam": [
+"Regen",
+"Mantel"
+]
+},
+{
+"w": "Vorkommnis",
+"m": [
+"etwas, das passiert und unangenehm ist"
+],
+"x": "Das ⟦Vorkommnis⟧ in der Schule war schlimm.",
+"sil": "Vor-komm-nis",
+"fam": [
+"vorkommen"
+]
+},
+{
+"w": "Jazzmusik",
+"m": [
+"eine Musik mit viel freiem Spielen"
+],
+"x": "Wir hören ⟦Jazzmusik⟧ im Radio.",
+"sil": "Jazz-mu-sik",
+"fam": [
+"Musik"
+],
+"pl": ""
+},
+{
+"w": "Apostel",
+"skip": true
+},
+{
+"w": "Unendlichkeit",
+"m": [
+"etwas, das nie zu Ende ist"
+],
+"x": "Der Weltraum ist die ⟦Unendlichkeit⟧.",
+"sil": "Un-end-lich-keit",
+"fam": [
+"unendlich",
+"Ende"
+]
+},
+{
+"w": "Geldgeber",
+"m": [
+"jemand, der Geld für ein Projekt gibt"
+],
+"x": "Die ⟦Geldgeber⟧ unterstützen das Haus.",
+"sil": "Geld-ge-ber",
+"fam": [
+"Geld",
+"geben"
+]
+},
+{
+"w": "Kelvin",
+"skip": true
+},
+{
+"w": "Synagoge",
+"skip": true
+},
+{
+"w": "Entzündung",
+"m": [
+"wenn eine Stelle im Körper rot und heiß ist"
+],
+"x": "Der Arzt behandelt die ⟦Entzündung⟧.",
+"sil": "Ent-zün-dung",
+"fam": [
+"entzünden"
+]
+},
+{
+"w": "Erforschung",
+"m": [
+"wenn man etwas genau untersucht"
+],
+"x": "Die ⟦Erforschung⟧ des Weltalls ist spannend.",
+"sil": "Er-for-schung",
+"fam": [
+"forschen",
+"Forscher"
+]
+},
+{
+"w": "fehlschlagen",
+"m": [
+"nicht klappen"
+],
+"x": "Der Versuch ⟦schlägt⟧ ⟦fehl⟧.",
+"sil": "fehl-schla-gen",
+"fam": [
+"schlagen",
+"fehl"
+]
+},
+{
+"w": "Hundesohn",
+"skip": true
+},
+{
+"w": "hierauf",
+"m": [
+"auf diese Sache"
+],
+"x": "⟦Hierauf⟧ weiß ich keine Antwort.",
+"sil": "hier-auf",
+"fam": [
+"hier"
+]
+},
+{
+"w": "kinderleicht",
+"m": [
+"so einfach, dass es ein Kind kann"
+],
+"x": "Die Aufgabe ist ⟦kinderleicht⟧.",
+"sil": "kin-der-leicht",
+"fam": [
+"Kind",
+"leicht"
+]
+},
+{
+"w": "Dickschädel",
+"m": [
+"ein Mensch, der immer seinen Willen will"
+],
+"x": "Mein Bruder ist ein ⟦Dickschädel⟧.",
+"sil": "Dick-schä-del",
+"fam": [
+"dick",
+"Schädel"
+]
+},
+{
+"w": "zudrücken",
+"m": [
+"etwas mit Druck schließen"
+],
+"x": "Ich ⟦drücke⟧ den Deckel ⟦zu⟧.",
+"sil": "zu-drü-cken",
+"fam": [
+"drücken"
+]
+},
+{
+"w": "darlegen",
+"m": [
+"anderen etwas genau erklären"
+],
+"x": "Er ⟦legt⟧ seinen Plan ⟦dar⟧.",
+"sil": "dar-le-gen",
+"fam": [
+"legen"
+]
+},
+{
+"w": "verkleinern",
+"m": [
+"etwas kleiner machen"
+],
+"x": "Wir ⟦verkleinern⟧ das Bild im Computer.",
+"sil": "ver-klei-nern",
+"fam": [
+"klein"
+]
+},
+{
+"w": "Tischdecke",
+"m": [
+"eine Decke, die auf dem Tisch liegt"
+],
+"x": "Mama legt die ⟦Tischdecke⟧ auf.",
+"sil": "Tisch-de-cke",
+"fam": [
+"Tisch",
+"Decke"
+]
+},
+{
+"w": "zuwerfen",
+"m": [
+"jemandem etwas mit der Hand schicken, indem man es wirft"
+],
+"x": "Ich ⟦werfe⟧ dir den Ball ⟦zu⟧.",
+"sil": "zu-wer-fen",
+"fam": [
+"werfen"
+]
+},
+{
+"w": "Baumarkt",
+"m": [
+"ein großes Geschäft für Werkzeug und Material"
+],
+"x": "Papa kauft im ⟦Baumarkt⟧ Schrauben.",
+"sil": "Bau-markt",
+"fam": [
+"bauen",
+"Markt"
+]
+},
+{
+"w": "Blindheit",
+"m": [
+"wenn man nicht sehen kann"
+],
+"x": "Die ⟦Blindheit⟧ macht das Leben schwer.",
+"sil": "Blind-heit",
+"fam": [
+"blind"
+],
+"pl": ""
+},
+{
+"w": "Heiligtum",
+"skip": true
+},
+{
+"w": "Samariter",
+"skip": true
+},
+{
+"w": "unantastbar",
+"m": [
+"so, dass man es nicht verletzen darf"
+],
+"x": "Das Leben ist ⟦unantastbar⟧.",
+"sil": "un-an-tast-bar",
+"fam": [
+"antasten",
+"tasten"
+]
+},
+{
+"w": "Jüngling",
+"skip": true
+},
+{
+"w": "Vorstrafenregister",
+"skip": true
+},
+{
+"w": "Geschäftsfrau",
+"m": [
+"eine Frau, die ein Geschäft hat"
+],
+"x": "Die ⟦Geschäftsfrau⟧ eröffnet einen Laden.",
+"sil": "Ge-schäfts-frau",
+"fam": [
+"Geschäft",
+"Frau"
+]
+},
+{
+"w": "freimachen",
+"m": [
+"eine Marke auf den Brief machen"
+],
+"x": "Mama ⟦macht⟧ den Brief ⟦frei⟧.",
+"sil": "frei-ma-chen",
+"fam": [
+"frei",
+"machen"
+]
+},
+{
+"w": "Zahnstocher",
+"m": [
+"ein kleines dünnes Holz für die Zähne"
+],
+"x": "Opa nimmt einen ⟦Zahnstocher⟧.",
+"sil": "Zahn-sto-cher",
+"fam": [
+"Zahn",
+"stochern"
+]
+},
+{
+"w": "Swing",
+"skip": true
+},
+{
+"w": "Stadtteil",
+"m": [
+"ein Teil einer großen Stadt"
+],
+"x": "Wir wohnen in einem ruhigen ⟦Stadtteil⟧.",
+"sil": "Stadt-teil",
+"fam": [
+"Stadt",
+"Teil"
+]
+},
+{
+"w": "Betonung",
+"m": [
+"wenn man ein Wort laut sagt, damit es auffällt"
+],
+"x": "Beim Sprechen achten wir auf die ⟦Betonung⟧.",
+"sil": "Be-to-nung",
+"fam": [
+"betonen",
+"Ton"
+]
+},
+{
+"w": "Sporthalle",
+"m": [
+"ein großes Haus für den Sport drinnen"
+],
+"x": "In der ⟦Sporthalle⟧ spielen wir Fußball.",
+"sil": "Sport-hal-le",
+"fam": [
+"Sport",
+"Halle"
+]
+},
+{
+"w": "Kopierer",
+"m": [
+"ein Gerät, das von einem Blatt eine Kopie macht"
+],
+"x": "Der ⟦Kopierer⟧ steht im Büro.",
+"sil": "Ko-pie-rer",
+"fam": [
+"Kopie",
+"kopieren"
+]
+},
+{
+"w": "aufschnappen",
+"m": [
+"etwas zufällig hören"
+],
+"x": "Ich ⟦schnappe⟧ ein Wort ⟦auf⟧.",
+"sil": "auf-schnap-pen",
+"fam": [
+"schnappen"
+]
+},
+{
+"w": "Wendepunkt",
+"m": [
+"der Moment, in dem sich etwas stark ändert"
+],
+"x": "Das Tor war der ⟦Wendepunkt⟧ im Spiel.",
+"sil": "Wen-de-punkt",
+"fam": [
+"wenden",
+"Punkt"
+]
+}
+]
