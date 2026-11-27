@@ -1,0 +1,2447 @@
+[
+{
+"w": "früh",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zeitlich am Anfang liegend, zum Beginn",
+"zu einem Zeitpunkt, der vor dem erwarteten liegt"
+]
+},
+{
+"w": "Frühstück",
+"pos": "n",
+"art": "das",
+"pl": "Frühstücke",
+"wiktionary": [
+"Mahlzeit, die man am Morgen oder Vormittag zu sich nimmt"
+]
+},
+{
+"w": "fühlen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"per Tastsinn beziehungsweise allgemein über die Haut wahrnehmen oder erkunden",
+"sich selbst in einem bestimmten Zustand wahrnehmen"
+]
+},
+{
+"w": "füttern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einem Tier Nahrung geben",
+"jemandem, der nicht selbstständig essen kann, die mundgerechte Nahrung zuführen"
+]
+},
+{
+"w": "Fußball",
+"pos": "n",
+"art": "der",
+"pl": "Fußbälle",
+"wiktionary": [
+"eine beliebte Mannschaftssportart, welche mit 22 Spielern und einem Ball gespielt wird",
+"Ball zur Ausübung des Sportes [1]; Spielgerät"
+]
+},
+{
+"w": "ganz",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht zerbrochen, unversehrt",
+"alles davon, nicht nur ein Teil"
+]
+},
+{
+"w": "Gebäude",
+"pos": "n",
+"art": "das",
+"pl": "Gebäude",
+"wiktionary": [
+"ein vom Menschen errichtetes, meist oberirdisches, ortsfestes Konstrukt/Bauwerk, das einen oder mehrere Räume enthält"
+]
+},
+{
+"w": "Geburt",
+"pos": "n",
+"art": "die",
+"pl": "Geburten",
+"wiktionary": [
+"Zeitpunkt nach der Entbindung",
+"Gebären eines Kindes"
+]
+},
+{
+"w": "Geburtstag",
+"pos": "n",
+"art": "der",
+"pl": "Geburtstage",
+"wiktionary": [
+"dem Kalender entsprechende Angabe des Tages (nebst Monat und Jahr), an dem eine Person geboren wird; Tag von jemandes Geburt",
+"Jahrestag von jemandes Geburt"
+]
+},
+{
+"w": "gefährlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Gefahr, Risiko verbunden"
+]
+},
+{
+"w": "gefallen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemandem angenehm sein",
+"sich (selbstverliebt) geben als"
+]
+},
+{
+"w": "gegen",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"dagegen, entgegen",
+"im Austausch für"
+]
+},
+{
+"w": "Geheimnis",
+"pos": "n",
+"art": "das",
+"pl": "Geheimnisse",
+"wiktionary": [
+"verborgene Handlung oder Information"
+]
+},
+{
+"w": "gehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich schreitend, schrittweise fortbewegen",
+"in eine veränderte Lebenssituation eintreten"
+]
+},
+{
+"w": "gelb",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Farbe Gelb betreffend; in der Farbe Gelb"
+]
+},
+{
+"w": "Geld",
+"pos": "n",
+"art": "das",
+"pl": "Gelder",
+"wiktionary": [
+"Zahlungsmittel zur Wertaufbewahrung und zum Tauschen gegen Waren, Leistungen, Berechtigungen und Anderes"
+]
+},
+{
+"w": "gestern",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"am Tag unmittelbar vor dem heutigen Tag",
+"vor (nicht allzu) langer Zeit"
+]
+},
+{
+"w": "gesund",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"frei von Krankheiten, sich wohlbefindend",
+"gut für die Gesundheit, etwas (beispielsweise Nahrung, Getränke, Licht) ist gesund für jemanden oder etwas"
+]
+},
+{
+"w": "Gesundheit",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"als geistig ausgeglichen und emotional harmonisch empfundener, in körperlicher und vor allem praktischer Hinsicht als ausreichend kraftvoll erlebter Allgemeinzustand voller Arbeits- oder Leistungsfähigkeit und damit uneingeschränkter Handlungsfähigkeit"
+]
+},
+{
+"w": "gewinnen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen Wettkampf, einen Wettstreit, ein Streitgespräch oder Ähnliches zu seinem Vorteil und Nutzen entscheiden",
+"in einem Kampf, Wettstreit oder Ähnlichem als Sieger beziehungsweise Siegerin hervorgehen"
+]
+},
+{
+"w": "glatt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Rauigkeiten und Unebenheiten",
+"rutschig (aber nicht schmierig), zum Beispiel durch Eis"
+]
+},
+{
+"w": "Glück",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"sich positiv auswirkender Zufall",
+"das personifizierte [1] Glück"
+]
+},
+{
+"w": "glücklich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(Zufalls-)Glück oder Erfolg habend",
+"von großer Freude, Zufriedenheit, vom (Wohlfühl-)Glück erfüllt"
+]
+},
+{
+"w": "groß",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von beträchtlichem Ausmaß",
+"mehr als der Durchschnitt"
+]
+},
+{
+"w": "Gruß",
+"pos": "n",
+"art": "der",
+"pl": "Grüße",
+"wiktionary": [
+"das Ansprechen einer Person bei Ankunft, Abschied, zu bestimmten Tageszeiten oder Anlässen als Zeichen freundlicher Gesinnung",
+"freundliche Wünsche, die eine Person einer anderen ausrichten soll, dies als Zeichen der Verbundenheit"
+]
+},
+{
+"w": "Haar",
+"pos": "n",
+"art": "das",
+"pl": "Haare",
+"wiktionary": [
+"Hornfäden, die auf dem Körper von Menschen und Säugetieren wachsen",
+"Gesamtheit der Kopfhaare"
+]
+},
+{
+"w": "Hai",
+"pos": "n",
+"art": "der",
+"pl": "Haie",
+"wiktionary": [
+"im Meer lebender Raubfisch (Überordnung Selachii) aus der Klasse der Knorpelfische",
+"ein von Gewinnsucht beziehungsweise Profitgier getriebener Mensch"
+]
+},
+{
+"w": "Hals",
+"pos": "n",
+"art": "der",
+"pl": "Hälse",
+"wiktionary": [
+"Körperteil, Verbindung von Kopf und Rumpf",
+"gegenüber anderen Bestandteilen oder Bereichen eines Objekts dünnerer Teil"
+]
+},
+{
+"w": "halten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas durch Kraftausübung in Ruhe belassen oder bringen",
+"einen Status quo bewahren"
+]
+},
+{
+"w": "Hand",
+"pos": "n",
+"art": "die",
+"pl": "Hände",
+"wiktionary": [
+"Greiforgan bei Menschen und Affen",
+"Handschrift"
+]
+},
+{
+"w": "Haut",
+"pos": "n",
+"art": "die",
+"pl": "Häute",
+"wiktionary": [
+"größtes Sinnesorgan bei Menschen und Tieren, das gleichzeitig als Schutz des darunterliegenden Gewebes, Atmung, Wärmeregulierung und anderem dient",
+"Rohmaterial für Leder"
+]
+},
+{
+"w": "heimlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"im Verborgenen, ohne das Wissen anderer"
+]
+},
+{
+"w": "heiß",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von sehr hoher Temperatur, wärmer als warm",
+"in aufregender/entscheidender Phase befindlich"
+]
+},
+{
+"w": "heißen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"genannt werden, den Namen haben",
+"jemanden als etwas bezeichnen"
+]
+},
+{
+"w": "Heizung",
+"pos": "n",
+"art": "die",
+"pl": "Heizungen",
+"wiktionary": [
+"Anlage, Einrichtung, Gerät zur Erwärmung",
+"Tätigkeit, Vorgang, Prozess des Heizens"
+]
+},
+{
+"w": "hell",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit viel Licht erfüllt und damit leuchtend oder gut ausgeleuchtet",
+"schnell denkend und von guter Auffassungsgabe"
+]
+},
+{
+"w": "Herr",
+"pos": "n",
+"art": "der",
+"pl": "Herren",
+"wiktionary": [
+"höfliche Bezeichnung für einen Mann",
+"Anrede für einen Mann"
+]
+},
+{
+"w": "herzlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"freundlich gesinnt",
+"ziemlich, sehr"
+]
+},
+{
+"w": "Hobby",
+"pos": "n",
+"art": "das",
+"pl": "Hobbys",
+"wiktionary": [
+"Betätigung, Steckenpferd, Interessengebiet; etwas, das man freiwillig und gerne tut"
+]
+},
+{
+"w": "höflich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"formell respektvoll"
+]
+},
+{
+"w": "Höhle",
+"pos": "n",
+"art": "die",
+"pl": "Höhlen",
+"wiktionary": [
+"durch natürliche Prozesse entstandener, für Menschen zugänglicher hohler Raum in der Erdkruste, der relativ nah an der Oberfläche ist und teilweise oder ganz von Gestein umgeben ist",
+"Erdloch oder -tunnel, meist als Behausung für Tiere, Wohnung"
+]
+},
+{
+"w": "hoffen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zuversichtlich erwarten, in die Zukunft vertrauen"
+]
+},
+{
+"w": "hoffentlich",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in der Hoffnung, dass; hoffend dass; erhoffend"
+]
+},
+{
+"w": "Hoffnung",
+"pos": "n",
+"art": "die",
+"pl": "Hoffnungen",
+"wiktionary": [
+"Glaube beziehungsweise Erwartung eines erwünschten Ereignisses in der Zukunft, ohne dass Gewissheit darüber besteht, ob es auch wirklich eintreten wird",
+"Mensch, Gegenstand oder Handlung, der oder die zu solchem Glauben Anlass gibt"
+]
+},
+{
+"w": "hübsch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ebenmäßig, schön",
+"angenehm, nett"
+]
+},
+{
+"w": "Huhn",
+"pos": "n",
+"art": "das",
+"pl": "Hühner",
+"wiktionary": [
+"das Haushuhn (wissenschaftlich:Gallus gallus gallus)",
+"weibliches Haushuhn"
+]
+},
+{
+"w": "hundert",
+"pos": "z",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Kardinalzahl zwischen 99 und 101; zehn hoch zwei (10²)",
+"unbestimmte, große Menge; viel"
+]
+},
+{
+"w": "hungrig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Gefühl des Hungers verspürend, Hunger habend",
+"Lust auf ein bestimmtes Lebensmittel verspürend"
+]
+},
+{
+"w": "Igel",
+"pos": "n",
+"art": "der",
+"pl": "Igel",
+"wiktionary": [
+"stachelhäutiges Säugetier aus der Familie Erinaceidae",
+"Gerät zur Bearbeitung der Zwischenräume der Saatreihen"
+]
+},
+{
+"w": "ihm",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Personalpronomen 3. Person Maskulinum Singular Dativ",
+"Personalpronomen 3. Person Neutrum Singular Dativ"
+]
+},
+{
+"w": "ihn",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Personalpronomen 3. Person Maskulinum Singular Akkusativ"
+]
+},
+{
+"w": "ihr",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu der genannten, grammatisch weiblichen Person oder Sache gehörig, dieser Person/Sache gehörend, eigen, zugeordnet, für sie charakteristisch, von dieser Person/Sache verantwortet, geschaffen, sie betreffend",
+"zu den genannten, grammatisch weiblichen Personen oder Sachen gehörig, diesen Personen/Sachen gehörend, eigen, zugeordnet, für sie charakteristisch, von diesen Personen/Sachen verantwortet, geschaffen, sie betreffend"
+]
+},
+{
+"w": "Impfung",
+"pos": "n",
+"art": "die",
+"pl": "Impfungen",
+"wiktionary": [
+"Verabreichung eines biologisch oder gentechnisch hergestellten Antigens, meist bestehend aus Protein- oder Erbgutbruchstücken oder abgetöteten beziehungsweise abgeschwächten Erregern zur Erzeugung einer Immunität gegen eine Infektionskrankheit durch die Bildung von Antikörpern und spezialisierten T-Helferzellen",
+"das Einbringen/Aufbringen von Bakterien in/auf einen Untergrund/Nährboden/Boden"
+]
+},
+{
+"w": "Jahr",
+"pos": "n",
+"art": "das",
+"pl": "Jahre",
+"wiktionary": [
+"periodischer wiederkehrender Zeitraum, etwa ein Umlauf der Erde um die Sonne, 12 Monate, 365 beziehungsweise 366 Tage",
+"erreichtes Lebensalter, Lebensjahr, durch Zusätze punktuell qualifiziertes Jahr^([1])"
+]
+},
+{
+"w": "jedoch",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"entgegensetzende Konjunktion, das Entgegenstehende einschränkend"
+]
+},
+{
+"w": "jemand",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine oder mehrere unbestimmte Person(en)"
+]
+},
+{
+"w": "jetzt",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nun, in diesem Moment, zum Zeitpunkt des Sprechens oder Schreibens dieses Wortes",
+"heute, heutzutage"
+]
+},
+{
+"w": "Käfer",
+"pos": "n",
+"art": "der",
+"pl": "Käfer",
+"wiktionary": [
+"Insekt mit harten Vorderflügeln, mit Larven- und Puppenstadium (Ordnung Coleoptera)",
+"Umgangssprache der 1950er Jahre für ein hübsches Mädchen"
+]
+},
+{
+"w": "Käfig",
+"pos": "n",
+"art": "der",
+"pl": "Käfige",
+"wiktionary": [
+"Behälter oder Einrichtung, um Lebewesen gefangen zu halten, häufig mit einem Gitter versehen"
+]
+},
+{
+"w": "Kälte",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"niedrige Temperatur",
+"Unfreundlichkeit, Gefühlskälte"
+]
+},
+{
+"w": "kämmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mithilfe eines Kammes die Haare richten",
+"Fasern oder Tierhaare in eine bestimmte Richtung bürsten und dabei auch unerwünschte Verunreinigungen entfernen"
+]
+},
+{
+"w": "kämpfen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"verbale oder physische Auseinandersetzung zwischen Gegnern",
+"ein Ausharren oder Durchhalten in einer schwierigen Situation"
+]
+},
+{
+"w": "Kaiser",
+"pos": "n",
+"art": "der",
+"pl": "Kaiser",
+"wiktionary": [
+"Titel des höchsten weltlichen Herrschers in bestimmten Monarchien",
+"Inhaber des Titels"
+]
+},
+{
+"w": "kaputt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in einem schadhaften oder funktionslosen Zustand",
+"körperlich oder seelisch erschöpft"
+]
+},
+{
+"w": "kein",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"null, nichts, Null",
+"null, nichts, Null / Verneinung eines Substantivs mit unbestimmtem Artikel oder ohne Artikel"
+]
+},
+{
+"w": "Kino",
+"pos": "n",
+"art": "das",
+"pl": "Kinos",
+"wiktionary": [
+"Gebäude oder Raum, in dem Filme auf einer Leinwand vorgeführt werden",
+"Filmvorführung auf einer Leinwand"
+]
+},
+{
+"w": "Kleidung",
+"pos": "n",
+"art": "die",
+"pl": "Kleidungen",
+"wiktionary": [
+"Gesamtheit der Kleider, der Kleidungsstücke"
+]
+},
+{
+"w": "klettern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu einem höher gelegenen Ort hinaufsteigen oder von solch einem Ort heruntersteigen",
+"einen Berg oder Fels, eine künstliche Anlage nach bestimmten sportlichen Regeln besteigen und gegebenenfalls wieder absteigen"
+]
+},
+{
+"w": "klug",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit scharfem Verstand und logischem Denkvermögen ausgestattet; mit gut entwickelter Denkfähigkeit",
+"gut durchdacht"
+]
+},
+{
+"w": "kräftig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Kraft ausgestattet, von Kraft geprägt, zeugend",
+"sehr, in hohem Maße; intensiv"
+]
+},
+{
+"w": "krank",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"körperlich und/oder psychisch gesundheitlich eingeschränkt",
+"unsinnig, absurd"
+]
+},
+{
+"w": "Krankheit",
+"pos": "n",
+"art": "die",
+"pl": "Krankheiten",
+"wiktionary": [
+"die Störung oder Einschränkung der normalen körperlichen oder seelischen Funktionen",
+"das Kranksein"
+]
+},
+{
+"w": "kratzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich mit den Fingernägeln, Krallen oder ähnlichen spitzen, scharfen Dingen, die dazu geeignet sind, einen Abrieb zu verursachen, schaben",
+"mit einem spitzen, scharfen Gegenstand kleine Partikel von etwas entfernen"
+]
+},
+{
+"w": "Kreuzung",
+"pos": "n",
+"art": "die",
+"pl": "Kreuzungen",
+"wiktionary": [
+"Stelle, wo sich zwei oder mehrere Straßen treffen",
+"das Kreuzen, Paaren bei Pflanzen oder Tieren"
+]
+},
+{
+"w": "kriechen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich mit dem Bauch am Boden/in Bodennähe fortbewegen",
+"sich sehr langsam bewegen"
+]
+},
+{
+"w": "krumm",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht gerade, sondern mit einer oder mehreren bogenförmigen Abweichungen",
+"gegen das Gesetz verstoßend"
+]
+},
+{
+"w": "kühl",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von geringer, meist gefühlter Temperatur",
+"gefühlsarm, unbeteiligt, gelassen, sexuell wenig oder nicht erregbar"
+]
+},
+{
+"w": "küssen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit den Lippen eine andere Person oder einen Gegenstand berühren, zum Zeichen der Liebe oder Verehrung; einen Kuss geben"
+]
+},
+{
+"w": "Kuh",
+"pos": "n",
+"art": "die",
+"pl": "Kühe",
+"wiktionary": [
+"Muttertier des Hausrinds",
+"weibliches Rind"
+]
+},
+{
+"w": "Länge",
+"pos": "n",
+"art": "die",
+"pl": "Längen",
+"wiktionary": [
+"eine horizontale Ausdehnung, Dimension",
+"als Gegenstück zur Breite, Höhe oder Tiefe eine messbare Strecke an zweidimensionalen oder dreidimensionalen, rechtwinkligen Objekten (Flächen und Körper)"
+]
+},
+{
+"w": "Lärm",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"subjektiv als unangenehm empfundener Schall, der unerwünschte Auswirkungen auf den Menschen hat (etwa das Gehör schädigt, krank machen kann, stört oder belästigt)"
+]
+},
+{
+"w": "Land",
+"pos": "n",
+"art": "das",
+"pl": "Länder",
+"wiktionary": [
+"die nicht von Meer bedeckte Erdoberfläche",
+"unabhängiges politisches Gebilde"
+]
+},
+{
+"w": "leihen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Sache einer anderen Person für begrenzte Zeit zur Verfügung stellen",
+"jemandem etwas jemandem etwas gewähren (gehoben)"
+]
+},
+{
+"w": "Lexikon",
+"pos": "n",
+"art": "das",
+"pl": "Lexika",
+"wiktionary": [
+"alphabetisch geordnetes Nachschlagewerk",
+"Nachschlagewerk für sprachliche Informationen"
+]
+},
+{
+"w": "links",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"seitlich auf jener Seite, wo die meisten Menschen ihr Herz haben und schlagen spüren können",
+"zum politisch linken Spektrum gehörend, welches von der Gleichheit der Menschen ausgeht"
+]
+},
+{
+"w": "Lob",
+"pos": "n",
+"art": "der",
+"pl": "Lobs",
+"wiktionary": [
+"Ball, der hoch über einen Gegenspieler, der nahe am Netz ist, gespielt wird",
+"Schmetterball, der nur angetäuscht ist"
+]
+},
+{
+"w": "lustig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Komik, Witz besitzend; amüsant",
+"gut gelaunt oder gute Laune erzeugend"
+]
+},
+{
+"w": "Mädchen",
+"pos": "n",
+"art": "das",
+"pl": "Mädchen",
+"wiktionary": [
+"weibliches Kind",
+"junge Frau"
+]
+},
+{
+"w": "Märchen",
+"pos": "n",
+"art": "das",
+"pl": "Märchen",
+"wiktionary": [
+"auf mündlicher Überlieferung beruhende, kurze Erzählung, oft mit fantastischen und wunderbaren Begebenheiten",
+"unwahre, erfundene Geschichte"
+]
+},
+{
+"w": "Mais",
+"pos": "n",
+"art": "der",
+"pl": "Maise",
+"wiktionary": [
+"einjähriges sehr hohes Gras mit weiblichen Blütenständen als Kolben, männlichen als Rispen mit zweiblütigen Ährchen",
+"eine Art der Familie Süßgräser"
+]
+},
+{
+"w": "manch",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine in Zahl unbestimmte Menge",
+"eine in Zahl unbestimmte Menge"
+]
+},
+{
+"w": "manchmal",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu einem oder mehreren unbestimmten Zeitpunkten („manches Mal“)"
+]
+},
+{
+"w": "Mandarine",
+"pos": "n",
+"art": "die",
+"pl": "Mandarinen",
+"wiktionary": [
+"die Pflanze Citrus reticulata aus der Familie der Rautengewächse",
+"orangefarbene, essbare Frucht von [1]"
+]
+},
+{
+"w": "Mann",
+"pos": "n",
+"art": "der",
+"pl": "Männer",
+"wiktionary": [
+"erwachsener, männlicher Mensch",
+"verheiratete, männliche Person in Beziehung zu der anderen Ehepartei"
+]
+},
+{
+"w": "Mannschaft",
+"pos": "n",
+"art": "die",
+"pl": "Mannschaften",
+"wiktionary": [
+"Besatzung eines Schiffes",
+"Soldaten einer militärischen Einheit"
+]
+},
+{
+"w": "Maschine",
+"pos": "n",
+"art": "die",
+"pl": "Maschinen",
+"wiktionary": [
+"mechanisches Arbeits- beziehungsweise Produktionsmittel, das durch eine Energiequelle angetrieben wird",
+"Computer, als ganzes System"
+]
+},
+{
+"w": "Meer",
+"pos": "n",
+"art": "das",
+"pl": "Meere",
+"wiktionary": [
+"großes, salziges Gewässer, die Gesamtheit des zusammenhängenden Gewässers, welches die Landmassen der Erde umgibt, ein bestimmter, geographisch abgegrenzter Teil dieses Gewässers",
+"große Menge"
+]
+},
+{
+"w": "mehr",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"über viel hinausgehend; eine bestimmte Anzahl/Menge übersteigend"
+]
+},
+{
+"w": "mein",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zeigt den Besitz, das Eigentum oder die Zugehörigkeit einer Person bzw. Sache zu sich selbst an"
+]
+},
+{
+"w": "Meinung",
+"pos": "n",
+"art": "die",
+"pl": "Meinungen",
+"wiktionary": [
+"der selbst gebildete Standpunkt eines Menschen",
+"die persönliche Bewertung einer Sache oder Person, auch die Bewertung durch eine Gruppe"
+]
+},
+{
+"w": "Mittag",
+"pos": "n",
+"art": "der",
+"pl": "Mittage",
+"wiktionary": [
+"Tageszeit um den Sonnenhöchststand (in der Regel ab circa 12.00 bis 14.00 Uhr), Mitte des Tages, Mitte der Zeit mit Tageslicht; dem Mittag geht der Vormittag voran und ihm folgt der Nachmittag",
+"die Himmelsrichtung Süden, da die Sonne um 12 Uhr im Süden steht"
+]
+},
+{
+"w": "Mittagessen",
+"pos": "n",
+"art": "das",
+"pl": "Mittagessen",
+"wiktionary": [
+"Mahlzeit, die zur Mittagszeit eingenommen wird"
+]
+},
+{
+"w": "Mitte",
+"pos": "n",
+"art": "die",
+"pl": "Mitten",
+"wiktionary": [
+"Mittelpunkt, Zentrum",
+"nähere Umgebung von ^([1])"
+]
+},
+{
+"w": "Mond",
+"pos": "n",
+"art": "der",
+"pl": "Monde",
+"wiktionary": [
+"Himmelskörper, der einen Planeten umkreist",
+"der die Erde umkreisende Mond, der Erdmond, natürlicher Satellit, Trabant der Erde"
+]
+},
+{
+"w": "Moos",
+"pos": "n",
+"art": "das",
+"pl": "Moose",
+"wiktionary": [
+"wurzellose Sporenpflanze mit Generationswechsel, die in ihrem Aufbau simpel und kaum gegliedert ist",
+"immergrüne, polsterbildende Moospflanzen, die hauptsächlich an feuchten, schattigen Stellen den Boden, Baumstämme, Steine oder Ähnliches überziehen"
+]
+},
+{
+"w": "Mühe",
+"pos": "n",
+"art": "die",
+"pl": "Mühen",
+"wiktionary": [
+"körperliche oder geistige Anstrengung"
+]
+},
+{
+"w": "Müll",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"gemischte Abfälle, wertlose Abfallmischung",
+"Unsinn"
+]
+},
+{
+"w": "Mund",
+"pos": "n",
+"art": "der",
+"pl": "Münder",
+"wiktionary": [
+"Öffnung im unteren Teil des (hauptsächlich menschlichen) Gesichtes, hauptsächlich zur Nahrungsaufnahme und zur Lautbildung genutzt",
+"Äußerungen einer Person oder diese Person selbst"
+]
+},
+{
+"w": "mutig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"voller Mut, Mut aufbringend"
+]
+},
+{
+"w": "nach",
+"pos": "p",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in Richtung",
+"Hervorhebung des Ziels einer im Satz ausgedrückten Tätigkeit;"
+]
+},
+{
+"w": "nachdem",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu einem späteren (als)",
+"weil das so ist"
+]
+},
+{
+"w": "Nachmittag",
+"pos": "n",
+"art": "der",
+"pl": "Nachmittage",
+"wiktionary": [
+"die Zeit vom Mittag bis zum Abend"
+]
+},
+{
+"w": "nämlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"der-, die-, dasselbe"
+]
+},
+{
+"w": "Nahrung",
+"pos": "n",
+"art": "die",
+"pl": "Nahrungen",
+"wiktionary": [
+"ess- oder trinkbare Stoffe, die Lebewesen zu sich nehmen, um den Organismus aufzubauen und gesund zu halten"
+]
+},
+{
+"w": "nass",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit anhaftender Flüssigkeit, mit Flüssigkeit durchsetzt, von Flüssigkeit bedeckt",
+"noch nicht getrocknet"
+]
+},
+{
+"w": "neben",
+"pos": "p",
+"art": "",
+"pl": "",
+"wiktionary": [
+"räumlich angrenzend, in unmittelbarer Nähe",
+"zusätzlich zu"
+]
+},
+{
+"w": "nehmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Sache greifen",
+"etwas von einem Ort entfernen und in seinen Besitz bringen"
+]
+},
+{
+"w": "nett",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"lieb, liebenswürdig, angenehm"
+]
+},
+{
+"w": "nicht",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Partikel, die die Verneinung, die Negierung beziehungsweise die Negation ausdrückt",
+"Negation, Negator"
+]
+},
+{
+"w": "nichts",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Abwesenheit von allem"
+]
+},
+{
+"w": "nicken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(zur Bejahung, Zustimmung, als Geste des Verstehens, als Gruß oder dergleichen) den Kopf kurz hintereinander senken und heben",
+"etwas durch die unter [1] beschriebene Kopfbewegung ausdrücken"
+]
+},
+{
+"w": "niemand",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"keiner, kein Mensch"
+]
+},
+{
+"w": "niemals",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu keiner Zeit"
+]
+},
+{
+"w": "noch",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"und auch nicht",
+"und auch nicht / in „weder … noch“"
+]
+},
+{
+"w": "Nuss",
+"pos": "n",
+"art": "die",
+"pl": "Nüsse",
+"wiktionary": [
+"essbarer, ölhaltiger Same mit harter Schale",
+"einfächerige, oft einsamige Schließfrucht mit verholztem Perikarp"
+]
+},
+{
+"w": "Obst",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"roh essbare, meist saftige Früchte, die von Bäumen, Sträuchern und mehrjährigen Stauden stammen, mit überwiegend süßlichem oder säuerlichem, „fruchtigem“ Geschmack"
+]
+},
+{
+"w": "öffnen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas aufmachen; offen machen",
+"aufgehen; offen werden"
+]
+},
+{
+"w": "offen",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht geschlossen, zum Beispiel als Zustandsbeschreibung einer Eingangsmöglichkeit",
+"nicht versperrt, weil nichts im Wege ist, zum Beispiel weder ein körperliches Hindernis noch ein Verbot"
+]
+},
+{
+"w": "ohne",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"leitet einen Nebensatz ein, der einen weiteren angeführten Umstand in Frage stellt"
+]
+},
+{
+"w": "Ohr",
+"pos": "n",
+"art": "das",
+"pl": "Ohren",
+"wiktionary": [
+"Sinnesorgan zur Wahrnehmung von akustischen Signalen (Gehör)",
+"der von außen sichtbare Teil des Sinnesorgans (Ohrmuschel)"
+]
+},
+{
+"w": "Ordnung",
+"pos": "n",
+"art": "die",
+"pl": "Ordnungen",
+"wiktionary": [
+"Synonym für Organisation",
+"Zusammenfassung mehrerer eng verwandter Familien, wobei eine oder mehrere Ordnungen eine Klasse bilden"
+]
+},
+{
+"w": "Ostern",
+"pos": "n",
+"art": "das",
+"pl": "Ostern",
+"wiktionary": [
+"Fest der Auferstehung Jesu Christi, beginnend zum Sonntag nach dem ersten Frühlingsvollmond",
+"„zu Ostern“ oder „an Ostern“"
+]
+},
+{
+"w": "Paar",
+"pos": "n",
+"art": "das",
+"pl": "Paare",
+"wiktionary": [
+"zwei durch eine (wie auch immer geartete) Beziehung miteinander verbundene Menschen (Lebewesen); zwei Menschen in einer engen, persönlichen (intimen) Verbindung",
+"Zahlklassifikator für zwei gleiche, zusammengeführte, zusammengefügte, zusammengehörige, zusammengestellte, gruppierte Dinge"
+]
+},
+{
+"w": "paar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zweifach vorkommend"
+]
+},
+{
+"w": "Päckchen",
+"pos": "n",
+"art": "das",
+"pl": "Päckchen",
+"wiktionary": [
+"verpackte kleine Menge einer Ware",
+"von der Post oder anderen Dienstleistern zu beförderndes kleineres Paket"
+]
+},
+{
+"w": "Party",
+"pos": "n",
+"art": "die",
+"pl": "Partys",
+"wiktionary": [
+"(privates oder öffentliches) geselliges, meist abendliches Treffen, (private oder öffentliche) zwanglose Feier"
+]
+},
+{
+"w": "passen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"angemessen sein, sich eignen, harmonieren; gute Passform haben",
+"Konstruktion: jemandem passen recht sein, gefallen"
+]
+},
+{
+"w": "Pferd",
+"pos": "n",
+"art": "das",
+"pl": "Pferde",
+"wiktionary": [
+"ein Haustier, Nutztier und Reittier, das Hauspferd",
+"Tier aus der Familie (Equidae) beziehungsweise der Gattung der Pferde (Equus)"
+]
+},
+{
+"w": "Pflanze",
+"pos": "n",
+"art": "die",
+"pl": "Pflanzen",
+"wiktionary": [
+"eukaryotischer Organismus, der meist in der Lage ist, Photosynthese zu betreiben",
+"eigenartiger, ungeratener Mensch"
+]
+},
+{
+"w": "pflücken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit den Fingern abrupfen oder abbrechen"
+]
+},
+{
+"w": "Pfütze",
+"pos": "n",
+"art": "die",
+"pl": "Pfützen",
+"wiktionary": [
+"kleine Flüssigkeitsansammlung, insbesondere von Regenwasser"
+]
+},
+{
+"w": "Pizza",
+"pos": "n",
+"art": "die",
+"pl": "Pizzas",
+"wiktionary": [
+"ein Gericht der italienischen Küche, welches aus einem Fladenbrot aus Hefeteig, das vor dem Backen mit Tomatensauce bestrichen und mit weiteren Zutaten wie zum Beispiel Mozzarella belegt wird, besteht"
+]
+},
+{
+"w": "Platz",
+"pos": "n",
+"art": "der",
+"pl": "Plätze",
+"wiktionary": [
+"weitläufige, offene Fläche, die als Betätigungs-, Erholungs- Veranstaltungs- oder Versammlungsort dient",
+"ein bestimmter Ort oder eine bestimmte Stelle"
+]
+},
+{
+"w": "plötzlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"unerwartet, überraschend, auf einen Schlag"
+]
+},
+{
+"w": "Preis",
+"pos": "n",
+"art": "der",
+"pl": "Preise",
+"wiktionary": [
+"beim Erwerb einer Ware oder Dienstleistung zu zahlender Geldbetrag",
+"ehrende Auszeichnung für besondere Verdienste"
+]
+},
+{
+"w": "proben",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für eine Darbietung üben",
+"etwas [Bestimmtes] für eine spätere Aufführung oder Darbietung einüben"
+]
+},
+{
+"w": "prüfen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"feststellen, inwiefern einer Bedingung genügt wird",
+"jemandem eine Prüfung abnehmen"
+]
+},
+{
+"w": "pünktlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zur vereinbarten Zeit",
+"genau befolgend"
+]
+},
+{
+"w": "Punkt",
+"pos": "n",
+"art": "der",
+"pl": "Punkte",
+"wiktionary": [
+"etwas in jeder Richtung sehr Kleines, das fast keinen Platz einnimmt",
+"kleine, ungefähre Kreisform: ein kleiner Fleck, Kreis, Tupfen"
+]
+},
+{
+"w": "Pyramide",
+"pos": "n",
+"art": "die",
+"pl": "Pyramiden",
+"wiktionary": [
+"geometrischer Körper, der von einem Vieleck als Grundfläche und von sich in einer Spitze treffenden Dreiecken begrenzt wird",
+"Grab- oder Tempelbau in Form einer Pyramide^([1]) mit rechteckiger Grundfläche"
+]
+},
+{
+"w": "Quader",
+"pos": "n",
+"art": "der",
+"pl": "Quader",
+"wiktionary": [
+"spezieller, von ebenen Flächen begrenzter Raumkörper mit 8 rechtwinkligen Ecken, 6 rechteckigen Seiten und 12 Kanten, von denen jeweils vier gleichlang und parallel zueinander sind",
+"behauener Steinblock"
+]
+},
+{
+"w": "Quadrat",
+"pos": "n",
+"art": "das",
+"pl": "Quadrate",
+"wiktionary": [
+"Viereck mit einheitlicher Kantenlänge und rechten Winkeln; ein Parallelogramm mit vier rechten Winkeln und vier gleichlangen Seiten",
+"die zweite Potenz (·²)"
+]
+},
+{
+"w": "Quatsch",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"unkluge, ungereimte Aussage oder Aussagen",
+"Torheit; falsche, unüberlegte, unkluge Handlung"
+]
+},
+{
+"w": "Quelle",
+"pos": "n",
+"art": "die",
+"pl": "Quellen",
+"wiktionary": [
+"Ursprung eines Flusses, fließenden Gewässers; Ort des augenscheinlichen oberirdischen Austritts von Gewässern",
+"Ursprung von etwas Bestimmten"
+]
+},
+{
+"w": "quer",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"schräg, von der einen zur anderen Seite",
+"querformatig, liegend, waagerecht, horizontal"
+]
+},
+{
+"w": "Rad",
+"pos": "n",
+"art": "das",
+"pl": "Räder",
+"wiktionary": [
+"rundes Bauteil, das um seine Achse rotiert",
+"Fahrrad"
+]
+},
+{
+"w": "Rätsel",
+"pos": "n",
+"art": "das",
+"pl": "Rätsel",
+"wiktionary": [
+"Aufgabe, in Form einer Frage oder auch in graphischer Form, die durch Raten und Nachdenken zu lösen ist",
+"ungelöste Fragestellung, ein Mysterium"
+]
+},
+{
+"w": "Räuber",
+"pos": "n",
+"art": "der",
+"pl": "Räuber",
+"wiktionary": [
+"Person, die einer anderen Person rechtswidrig und unter Androhung oder auch Anwendung von Gewalt etwas wegnimmt",
+"spaßhaft (zu einem Kind) für Schelm, Schlingel"
+]
+},
+{
+"w": "Rechnung",
+"pos": "n",
+"art": "die",
+"pl": "Rechnungen",
+"wiktionary": [
+"Kostenforderung für die Bewirtung in einem Restaurant oder einem Hotel",
+"schriftliche Kostenforderung für erhaltene Waren oder Dienstleistungen"
+]
+},
+{
+"w": "rechts",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"seitlich im Gegenteil zu links",
+"zum politisch rechten Spektrum gehörend, welches insbesondere Kommunismus und Sozialismus ablehnt"
+]
+},
+{
+"w": "Reh",
+"pos": "n",
+"art": "das",
+"pl": "Rehe",
+"wiktionary": [
+"im Wald lebender Wiederkäuer aus der Familie der Hirsche oder Cervidae"
+]
+},
+{
+"w": "Reihe",
+"pos": "n",
+"art": "die",
+"pl": "Reihen",
+"wiktionary": [
+"etwas geradlinig Angeordnetes",
+"eine bestimmte Abfolge, Anzahl, Reihenfolge"
+]
+},
+{
+"w": "retten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden oder etwas aus einer bedrohlichen Lage befreien, erlösen, in Sicherheit bringen",
+"etwas vor drohendem Verlust bewahren, erhalten"
+]
+},
+{
+"w": "Richtung",
+"pos": "n",
+"art": "die",
+"pl": "Richtungen",
+"wiktionary": [
+"Position, Wirkungs- oder Bewegungsziel eines Gegenstandes",
+"Ausrichtung eines Bereichs des Denkens, Handelns oder der Kultur"
+]
+},
+{
+"w": "riesig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"überdimensional groß",
+"im Sinne von großartig"
+]
+},
+{
+"w": "Rock",
+"pos": "n",
+"art": "der",
+"pl": "Röcke",
+"wiktionary": [
+"unten offenes Kleidungsstück, das den Unterleib und (wenigstens teilweise) die Beine bedeckt (meist für Frauen)",
+"langes Jackett"
+]
+},
+{
+"w": "Rücken",
+"pos": "n",
+"art": "der",
+"pl": "Rücken",
+"wiktionary": [
+"hintere Fläche des Oberkörpers",
+"Rückenschwimmen"
+]
+},
+{
+"w": "Ruhe",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"Abwesenheit von Ablenkung, Störung, Geräusch und Bewegung; (fast völlige) Stille und Bewegungslosigkeit",
+"Zustand von Menschen und Tieren in beschaulicher Untätigkeit oder Entspannung"
+]
+},
+{
+"w": "ruhig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von der Arbeit rastend und damit frei von jeder Mühe und Beschäftigung",
+"frei von Bewegung"
+]
+},
+{
+"w": "rund",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"kreisförmig (eben)",
+"kugelförmig (räumlich), ohne Ecken"
+]
+},
+{
+"w": "Saal",
+"pos": "n",
+"art": "der",
+"pl": "Säle",
+"wiktionary": [
+"großer, beheizbarer, nicht durch Säulen unterteilter Raum innerhalb eines Gebäudes, im Gegensatz zur unbeheizten (Säulen-)Halle",
+"großer Innenraum in Höhlen, häufig mit Eigennamen versehen"
+]
+},
+{
+"w": "sammeln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"systematisch suchen, erhalten und aufbewahren einer abgegrenzten Art beziehungsweise Kategorie bestimmter Gegenstände oder Informationen",
+"unsystematisch suchen, erhalten und darauf folgend benutzen oder verbrauchen"
+]
+},
+{
+"w": "satt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht mehr hungrig; keinen Hunger mehr habend",
+"etwas nicht mehr ertragen könnend"
+]
+},
+{
+"w": "Satz",
+"pos": "n",
+"art": "der",
+"pl": "Sätze",
+"wiktionary": [
+"abgeschlossener, nach grammatischen Regeln aufgebauter, sprachlich geäußerter Gedanke; grammatikalische Einheit, bestehend aus einem finiten Verb und allen von diesem Verb verlangten Satzgliedern",
+"aus bestimmten Einzelelementen (nach Anzahl) zusammengesetzte Einheit, etwas Zusammengehöriges, etwas Zusammengesetztes"
+]
+},
+{
+"w": "schaffen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas zu Ende bringen, erreichen; bestehen, eine Aufgabe bewältigen, etwas leisten",
+"etwas zu einem bestimmten Zeitpunkt erreichen"
+]
+},
+{
+"w": "scharf",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"fähig, etwas zu (zer)schneiden oder zu stechen",
+"spitz, mit spitzem Winkel"
+]
+},
+{
+"w": "Schatz",
+"pos": "n",
+"art": "der",
+"pl": "Schätze",
+"wiktionary": [
+"verborgene Sammlung von Gegenständen aus Edelmetall oder Edelsteinen",
+"gesammelte wertvolle Dinge des privaten Vermögens"
+]
+},
+{
+"w": "Schiff",
+"pos": "n",
+"art": "das",
+"pl": "Schiffe",
+"wiktionary": [
+"großes Wasserfahrzeug (in der Regel mit über 10 m Rumpflänge, sonst ist es ein Boot)",
+"lang gestreckter Raum einer Kirche oder Kathedrale"
+]
+},
+{
+"w": "schlagen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"heftige, starke Bewegung, mit dem Ziel etwas oder jemanden zu treffen",
+"gegen eine Person in einer Disziplin oder Tätigkeit gewinnen"
+]
+},
+{
+"w": "schließen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Öffnung oder den Verschluss einer solchen zumachen",
+"zugehen, zumachbar sein, geschlossen werden"
+]
+},
+{
+"w": "schlimm",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sehr negativ; nicht gut",
+"gegen anerkannte Werte verstoßend"
+]
+},
+{
+"w": "Schloss",
+"pos": "n",
+"art": "das",
+"pl": "Schlösser",
+"wiktionary": [
+"an einen Zugang montierte Schließvorrichtung",
+"prunkvolles und repräsentatives Wohngebäude"
+]
+},
+{
+"w": "Schluss",
+"pos": "n",
+"art": "der",
+"pl": "Schlüsse",
+"wiktionary": [
+"Ende oder Handlung des Beendens (siehe auch beenden)",
+"Schließen, Handlung des Zumachens (siehe auch zumachen)"
+]
+},
+{
+"w": "schmutzig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht sauber, mit Schmutz behaftet",
+"moralisch nicht einwandfrei, ohne Anstand"
+]
+},
+{
+"w": "Schnee",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"Niederschlag in Form von Eiskristallen",
+"Kokain"
+]
+},
+{
+"w": "Schneemann",
+"pos": "n",
+"art": "der",
+"pl": "Schneemänner",
+"wiktionary": [
+"aus Schnee (oft aus größeren Schneebällen) geformte, menschenähnliche Figur, traditionellerweise mit einer Mohrrübe oder einem gebrochenen Zweig als Nase sowie Kohlestücke, Kieselsteine, gebrochene Zweige als Augen und Mund",
+"kraft- und schwunglose männliche Person, die vom Leid anderer Personen schnell berührt ist"
+]
+},
+{
+"w": "schneien",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in Form von Schneeflocken vom Himmel fallen",
+"irgendwo plötzlich unangekündigt auftauchen"
+]
+},
+{
+"w": "schnell",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine hohe Geschwindigkeit habend, das Gegenteil von langsam",
+"nur vergleichsweise wenig Zeit beanspruchend, das Gegenteil von langwierig"
+]
+},
+{
+"w": "Schreck",
+"pos": "n",
+"art": "der",
+"pl": "Schrecke",
+"wiktionary": [
+"heftige Emotion, die durch die Wahrnehmung von etwas Unerwartetem oder Bedrohlichem ausgelöst wird"
+]
+},
+{
+"w": "Schreibtisch",
+"pos": "n",
+"art": "der",
+"pl": "Schreibtische",
+"wiktionary": [
+"Tisch zum Schreiben, meist mit Schubfächern/Schubladen zur Aufbewahrung von Schreibmaterialien und Akten"
+]
+},
+{
+"w": "schreien",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen plötzlichen, lauten Ruf ausstoßen (zum Beispiel Schmerzschrei) oder auch längere Zeit unartikulierte, laute Geräusche von sich geben",
+"mit lauter Stimme äußern"
+]
+},
+{
+"w": "Schuh",
+"pos": "n",
+"art": "der",
+"pl": "Schuhe",
+"wiktionary": [
+"äußere Fußbekleidung"
+]
+},
+{
+"w": "schwierig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Herausforderung darstellend, nicht einfach"
+]
+},
+{
+"w": "Schwierigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Schwierigkeiten",
+"wiktionary": [
+"Aufgabe, Eigenschaft, Lage oder Situation, die Ärger machen oder ein Problem darstellen"
+]
+},
+{
+"w": "Schwimmbad",
+"pos": "n",
+"art": "das",
+"pl": "Schwimmbäder",
+"wiktionary": [
+"öffentliche Anlage, deren Schwimmbecken mit Wasser gefüllt wird und zum Baden/Schwimmen zur Verfügung steht"
+]
+},
+{
+"w": "schwimmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich im Wasser aus eigener Kraft (durch Bewegung der Extremitäten) fortbewegen",
+"sich zum Vergnügen, zur sportlichen Betätigung oder dergleichen im Wasser fortbewegen"
+]
+},
+{
+"w": "schwitzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zur Kühlung des Körpers Schweiß absondern",
+"arbeiten"
+]
+},
+{
+"w": "See",
+"pos": "n",
+"art": "die",
+"pl": "Seen",
+"wiktionary": [
+"Sammelbegriff für alle sehr großen, zusammenhängenden, nicht fließenden Gewässer, Meere und Randmeere",
+"Bewegung der Oberfläche eines Meeres oder Sees"
+]
+},
+{
+"w": "sehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"aktiv und passiv wahrnehmen über das Sinnesorgan Auge",
+"erkennen"
+]
+},
+{
+"w": "sehr",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in hohem Maße, besonders",
+"Steigerung eines Verbs"
+]
+},
+{
+"w": "seit",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"seitdem …"
+]
+},
+{
+"w": "Silvester",
+"pos": "n",
+"art": "der",
+"pl": "Silvester",
+"wiktionary": [
+"der letzte Tag des Jahres und des Kalenderjahres, der 31. Dezember"
+]
+},
+{
+"w": "sogar",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"bis hin zu einem beachtlichen Grad; damit eine Schwelle überschreitend",
+"beachtlicherweise auch noch (zum Einschluss weiterer Elemente)"
+]
+},
+{
+"w": "Sohn",
+"pos": "n",
+"art": "der",
+"pl": "Söhne",
+"wiktionary": [
+"männlicher, direkter Nachkomme"
+]
+},
+{
+"w": "solch",
+"pos": "r",
+"art": "",
+"pl": "",
+"wiktionary": [
+"so geartet, so beschaffen",
+"so groß, so stark"
+]
+},
+{
+"w": "sondern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"trennen"
+]
+},
+{
+"w": "spät",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zeitlich fortgeschritten, kurz vor Schluss, gegen Ende",
+"zeitlich weiter hinten liegend, zu einem weiter hinten liegenden Zeitpunkt als erwartet"
+]
+},
+{
+"w": "Spatz",
+"pos": "n",
+"art": "der",
+"pl": "Spatzen",
+"wiktionary": [
+"der Sperling (Passer), ein körnerfressender Singvogel, speziell der Haussperling",
+"Kosewort für einen geliebten Menschen"
+]
+},
+{
+"w": "sportlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Sport betreffend, zum Sport gehörend",
+"im Sport begabt seiend"
+]
+},
+{
+"w": "Sprache",
+"pos": "n",
+"art": "die",
+"pl": "Sprachen",
+"wiktionary": [
+"das Vermögen, die allgemeine Fähigkeit zu sprechen, sich zu verständigen; der Informationsträger mündlicher oder schriftlicher Kommunikation (= langage, Sprachvermögen/Sprachfähigkeit)",
+"ein System von Einheiten und Regeln, das den Mitgliedern einer Sprachgemeinschaft als Mittel der Verständigung dient (= Langue, Einzelsprache)"
+]
+},
+{
+"w": "sprechen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mündliche Äußerungen in Form von Lauten, Wörtern und/oder Sätzen von sich geben",
+"etwas nonverbal andeuten; indirekt erkennbar machen, zum Ausdruck bringen"
+]
+},
+{
+"w": "springen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"hochschnellen und sich ein kurzes Stück durch die Luft bewegen",
+"sich plötzlich ins Blickfeld bewegen"
+]
+},
+{
+"w": "spritzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Flüssigkeit durch die Luft schleudern",
+"etwas verteilt sich mit feinen Tropfen, etwas erzeugt Spritzer"
+]
+},
+{
+"w": "Sprung",
+"pos": "n",
+"art": "der",
+"pl": "Sprünge",
+"wiktionary": [
+"feiner Riss in einem festen Material",
+"Bewegung eines Lebewesens durch die Luft durch Abspringen mit dem Bein/den Beinen"
+]
+},
+{
+"w": "Stadt",
+"pos": "n",
+"art": "die",
+"pl": "Städte",
+"wiktionary": [
+"meist größere, zivile, zentralisierte, abgegrenzte, häufig und oft historisch mit Stadtrechten ausgestattete Siedlung",
+"die Bevölkerung einer Stadt^([1])"
+]
+},
+{
+"w": "Stärke",
+"pos": "n",
+"art": "die",
+"pl": "Stärken",
+"wiktionary": [
+"Kraft, Macht, Potenz, Vermögen, insbesondere",
+"Kraft, Macht, Potenz, Vermögen, insbesondere / (besonders ausgeprägte) Fähigkeit oder Fertigkeit"
+]
+},
+{
+"w": "Stamm",
+"pos": "n",
+"art": "der",
+"pl": "Stämme",
+"wiktionary": [
+"Teil des Baumes zwischen Wurzel und Krone",
+"größere Gruppe von Menschen mit ethnischen Gemeinsamkeiten"
+]
+},
+{
+"w": "stark",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Kraft ausgestattet, von Kraft geprägt, zeugend",
+"hohe Leistung erbringend; sehr leistungsfähig"
+]
+},
+{
+"w": "stehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich auf den Beinen ohne Ortsveränderung aufhalten",
+"sich irgendwo befinden"
+]
+},
+{
+"w": "stehlen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas aus dem Besitz eines anderen ohne dessen Einverständnis wegnehmen; einen Diebstahl begehen",
+"unbemerkt weggehen"
+]
+},
+{
+"w": "stellen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"senkrecht, mit den Füßen den Boden, einen bestimmten Platz oder Gegenstand berührend, in eine bestimmte oder übliche Position bringen",
+"einstellen, etwas justieren"
+]
+},
+{
+"w": "still",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"im Zustand der Bewegungslosigkeit, der Unbewegtheit und der Ruhe",
+"im Zustand der Lautlosigkeit, des Innehaltens, des Schweigens"
+]
+},
+{
+"w": "stimmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Tonlage (Stimmlage) eines Instrumentes verändern",
+"an einer Wahl oder einer Abstimmung aktiv teilnehmen (sie beeinflussen)"
+]
+},
+{
+"w": "Stoff",
+"pos": "n",
+"art": "der",
+"pl": "Stoffe",
+"wiktionary": [
+"das Material, die Materie",
+"eine Textilie"
+]
+},
+{
+"w": "Strafe",
+"pos": "n",
+"art": "die",
+"pl": "Strafen",
+"wiktionary": [
+"Sanktion, wegen Fehlverhalten erhaltene Reaktion",
+"Geldstrafe"
+]
+},
+{
+"w": "Strand",
+"pos": "n",
+"art": "der",
+"pl": "Strände",
+"wiktionary": [
+"in ein Gewässer hineinragender, langgestreckter, flacher, sandiger oder kiesiger Streifen Land, besonders der bespülte Saum des Meeres"
+]
+},
+{
+"w": "Straße",
+"pos": "n",
+"art": "die",
+"pl": "Straßen",
+"wiktionary": [
+"ein landgebundenes Verkehrsbauwerk, das dem Bewegen von Fahrzeugen und Fußgängern zwischen zwei Orten und/oder Positionen dient",
+"eine Straße ^([1]), inklusive der dort befindlichen Gehwege und Gebäude"
+]
+},
+{
+"w": "streicheln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas/jemanden streicheln; (meist mit der flachen Hand bzw. mit den Fingern) sanft über das Äußere eines Tieres, Menschen oder selten auch Gegenstandes fahren",
+"etwas/jemanden streicheln; (meist mit der flachen Hand bzw. mit den Fingern) sanft über das Äußere eines Tieres, Menschen oder selten auch Gegenstandes fahren / in engeren Sinne: jemanden streicheln; seinen Partner im Liebesleben zärtlich streicheln^([1]); ihn dadurch liebkosen"
+]
+},
+{
+"w": "streichen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Farbe mit einem Pinsel auf einen Untergrund auftragen",
+"mit der Hand oder einem Gegenstand über die Oberfläche eines anderen Gegenstandes gleiten"
+]
+},
+{
+"w": "Streifen",
+"pos": "n",
+"art": "der",
+"pl": "Streifen",
+"wiktionary": [
+"ein langer, schmaler, farblich abgehobener Abschnitt von einer Fläche",
+"ein langes, schmales Stück Land"
+]
+},
+{
+"w": "streiten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wütend eine Auseinandersetzung haben",
+"einen aggressiven Kampf führen, um etwas zu erlangen"
+]
+},
+{
+"w": "streng",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf genaue Einhaltung der Regeln wertlegend",
+"mit negativen Aspekten und Entbehrungen verbunden"
+]
+},
+{
+"w": "Strom",
+"pos": "n",
+"art": "der",
+"pl": "Ströme",
+"wiktionary": [
+"allgemein eine Menge (Informationen, Menschen, Teilchen, Wasser), die sich fließend in eine bestimmte Richtung bewegt",
+"großes, fließendes Gewässer in Form eines Flusses"
+]
+},
+{
+"w": "Stück",
+"pos": "n",
+"art": "das",
+"pl": "Stücke",
+"wiktionary": [
+"Teil eines Ganzen",
+"eine einzelne, oft kostbare Sache von Dingen gleicher Art und Beschaffenheit"
+]
+},
+{
+"w": "Stuhl",
+"pos": "n",
+"art": "der",
+"pl": "Stühle",
+"wiktionary": [
+"Sitzmöbelstück, meist mit vier hohen Beinen, Rückenlehne und eventuell Armlehnen",
+"Gerüst oder Gestell, meist ortsfest (im Gegensatz zu Möbeln), meist aus Holz"
+]
+},
+{
+"w": "stumm",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"keine Laute von sich geben könnend",
+"nicht sprechend"
+]
+},
+{
+"w": "Sturm",
+"pos": "n",
+"art": "der",
+"pl": "Stürme",
+"wiktionary": [
+"sehr starker Wind",
+"noch nicht vollständig vergorener unfiltrierter Traubenmost"
+]
+},
+{
+"w": "süß",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von zucker- oder honigartigem Geschmack seiend",
+"niedlich"
+]
+},
+{
+"w": "Süßigkeit",
+"pos": "n",
+"art": "die",
+"pl": "Süßigkeiten",
+"wiktionary": [
+"Lebensmittel, das süß ist und als Naschzeug verwendet wird",
+"der Zustand, süß zu sein, eine angenehme (liebliche) Empfindung hervorrufend"
+]
+},
+{
+"w": "täglich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jeden Tag wiederkehrend"
+]
+},
+{
+"w": "Teddy",
+"pos": "n",
+"art": "der",
+"pl": "Teddys",
+"wiktionary": [
+"vor allem als Kuschel- und Schlaftier verwendetes Stofftier für Kinder, dessen Form und Aussehen einem Bären nachgebildet ist",
+"(vor allem in einer Gruppe Gleichgesinnter auftretender) Jugendlicher, der sich im Aussehen und Lebensstil an die 1950er Jahre orientiert"
+]
+},
+{
+"w": "Tee",
+"pos": "n",
+"art": "der",
+"pl": "Tees",
+"wiktionary": [
+"Teedroge oder der fertige Teeaufguss aus den getrockneten oder mehr oder weniger fermentierten getrockneten Laubblättern des Teestrauchs",
+"Teeaufguss aus unterschiedlichen Teedrogen (unterschiedlichen Pflanzenarten, -sorten oder -teilen)"
+]
+},
+{
+"w": "Text",
+"pos": "n",
+"art": "der",
+"pl": "Texte",
+"wiktionary": [
+"mündliche oder schriftliche Folge von Sätzen, die miteinander syntaktisch und semantisch verbunden sind (Kohärenz, Kohäsion), eine abgeschlossene Einheit bilden (Kompletion) und eine bestimmte kommunikative Funktion (Textfunktion) erfüllen",
+"Sprachinformation"
+]
+},
+{
+"w": "Theater",
+"pos": "n",
+"art": "das",
+"pl": "Theater",
+"wiktionary": [
+"eine Schauspielstätte",
+"ein aufgeführtes Stück, Schauspiel, Spektakel"
+]
+},
+{
+"w": "Thema",
+"pos": "n",
+"art": "das",
+"pl": "Themen",
+"wiktionary": [
+"gedanklicher Mittelpunkt",
+"gemeinsamer Fokus einer Gesprächsgruppe"
+]
+},
+{
+"w": "Thermometer",
+"pos": "n",
+"art": "das",
+"pl": "Thermometer",
+"wiktionary": [
+"Gerät, mit dem man Temperaturen bestimmt"
+]
+},
+{
+"w": "Tiger",
+"pos": "n",
+"art": "der",
+"pl": "Tiger",
+"wiktionary": [
+"(in Asien beheimatetes, zu den Großkatzen zählendes) sehr kräftiges, solitär lebendes Raubtier , dessen charakteristisches Fell, je nach Unterart, blass rötlich gelb bis rotbraun (Kopf- und Rumpfunterseite sowie Beininnenseite jedoch weiß) gefärbt ist und schwarzbraune bis schwarze Querstreifen aufweist",
+"Katze, deren Fellmusterung an die der unter [1] beschriebenen Großkatze erinnert"
+]
+},
+{
+"w": "toll",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einfältig bis verrückt",
+"an Tollwut erkrankt, tollwütig"
+]
+},
+{
+"w": "Träne",
+"pos": "n",
+"art": "die",
+"pl": "Tränen",
+"wiktionary": [
+"salziger Tropfen, den das Auge beim Weinen vergießt"
+]
+},
+{
+"w": "traurig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"betrübt, niedergeschlagen",
+"erbarmungswürdig, beklagenswert"
+]
+}
+]

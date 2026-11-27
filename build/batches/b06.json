@@ -1,0 +1,2436 @@
+[
+{
+"w": "Waffe",
+"pos": "n",
+"art": "die",
+"pl": "Waffen",
+"wiktionary": [
+"ein technisches Hilfsmittel für die Jagd und den Kampf",
+"nur Plural in der Jägersprache:"
+]
+},
+{
+"w": "Tod",
+"pos": "n",
+"art": "der",
+"pl": "Tode",
+"wiktionary": [
+"das Ende des Sterbevorgangs",
+"Figur mit einer Sense; personifizierter Tod"
+]
+},
+{
+"w": "natürlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich auf die Natur beziehend, naturgemäß, in der Natur vorkommend",
+"nicht entfremdet, der Natur von etwas entsprechend, sich auf diese beziehend"
+]
+},
+{
+"w": "weit",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"(flächenhaft) ausgedehnt",
+"entfernt"
+]
+},
+{
+"w": "Ahnung",
+"pos": "n",
+"art": "die",
+"pl": "Ahnungen",
+"wiktionary": [
+"unbestimmtes, undeutliches Vorgefühl",
+"Wissen oder Vorstellung von etwas"
+]
+},
+{
+"w": "gar",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"gegart, gut gekocht, durchgebraten, durchgebacken",
+"zu Ende, aufgebraucht"
+]
+},
+{
+"w": "Polizei",
+"pos": "n",
+"art": "die",
+"pl": "Polizeien",
+"wiktionary": [
+"für die öffentliche Sicherheit und Ordnung zuständige Behörde"
+]
+},
+{
+"w": "gerne",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"freiwillig, mit Vergnügen",
+"so, dass etwas passiert oder passieren kann; leicht, gewöhnlich"
+]
+},
+{
+"w": "kümmern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"reflexiv, mit „um“: für jemanden sorgen",
+"sich um eine Angelegenheit Gedanken machen"
+]
+},
+{
+"w": "tragen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas mit den Armen oder auf dem Rücken von einem Ort zu einem anderen Ort transportieren",
+"etwas mit den Armen oder auf dem Rücken von einem Ort zu einem anderen Ort transportieren / sich fortbewegen und dabei etwas mit sich transportieren"
+]
+},
+{
+"w": "scheinen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Licht aussenden",
+"in einer bestimmten Art und Weise wirken oder aussehen; einen Eindruck erwecken"
+]
+},
+{
+"w": "fast",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht ganz"
+]
+},
+{
+"w": "recht",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu der Seite gehörig, auf der die meisten Menschen das Herz nicht haben",
+"passend, richtig; den Erwartungen und der Moral entsprechend"
+]
+},
+{
+"w": "runter",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"herunter; nach unten"
+]
+},
+{
+"w": "ruhen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich erholen, eine Pause machen",
+"Position einnehmen"
+]
+},
+{
+"w": "Geschichte",
+"pos": "n",
+"art": "die",
+"pl": "Geschichten",
+"wiktionary": [
+"Vergangenheit der Gesellschaft als Entwicklung und Anpassung gesellschaftlich organisierter Lebewesen an ihre Umwelt",
+"die wissenschaftliche Lehre von der Vergangenheit und ihrer Auswirkungen auf die Gegenwart"
+]
+},
+{
+"w": "Job",
+"pos": "n",
+"art": "der",
+"pl": "Jobs",
+"wiktionary": [
+"Arbeitsplatz, Stellung (Anstellung) für eine (vorübergehende) einträgliche Beschäftigung zum Zweck des Gelderwerbs",
+"Arbeit oder berufliche Tätigkeit"
+]
+},
+{
+"w": "Alte",
+"pos": "n",
+"art": "die",
+"pl": "Alte",
+"wiktionary": [
+"alte Frau",
+"Mutter"
+]
+},
+{
+"w": "führen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in eine Richtung geleiten, zum Beispiel, indem man nahe neben jemandem geht oder ihn sogar dabei berührt und ihm hilft einen Weg zu finden, den er sonst schwer hätte zu finden",
+"das Handeln von jemandem oder etwas bestimmen, indem eine Führungsrolle übernommen wird"
+]
+},
+{
+"w": "Ding",
+"pos": "n",
+"art": "das",
+"pl": "Dinge",
+"wiktionary": [
+"Gegenstand, dessen Eigenschaften nicht näher bezeichnet sind",
+"Gegenstand, dessen Eigenschaften nicht näher bezeichnet sind / ein Gegenstand, dessen Name nicht angegeben werden kann, weil er unbekannt ist oder weil es um mehrere verschiedene Dinge geht"
+]
+},
+{
+"w": "kurz",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wenig Länge habend",
+"wenig Worte benötigend"
+]
+},
+{
+"w": "darum",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"aus d(ies)em Grund",
+"um die(se) Sache"
+]
+},
+{
+"w": "hausen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wohnen",
+"wohnen / unter schlechten Bedingungen wohnen"
+]
+},
+{
+"w": "Kerl",
+"pos": "n",
+"art": "der",
+"pl": "Kerle",
+"wiktionary": [
+"eine (meistens männliche) Person (Dieser Begriff kann sowohl eine positive als auch eine negative Konnotation tragen je nach Eigenschaft der Männlichkeit, die angesprochen wird.)"
+]
+},
+{
+"w": "klingen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen glockenartigen Ton von sich geben",
+"eine bestimmte akustische Qualität (Klang) haben"
+]
+},
+{
+"w": "Teufel",
+"pos": "n",
+"art": "der",
+"pl": "Teufel",
+"wiktionary": [
+"böses Geisterwesen",
+"Gegenspieler Gottes"
+]
+},
+{
+"w": "woher",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"leitet eine Frage nach der Herkunft ein",
+"aus der genannten Richtung, vom genannten Ausgangspunkt her"
+]
+},
+{
+"w": "wagen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich trauen, etwas zu tun"
+]
+},
+{
+"w": "versprechen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas verbindlich zusagen",
+"versehentlich etwas falsch aussprechen oder Wörter verwechseln"
+]
+},
+{
+"w": "Mama",
+"pos": "n",
+"art": "die",
+"pl": "Mamas",
+"wiktionary": [
+"Kindersprache, Familiensprache: der weibliche Elternteil"
+]
+},
+{
+"w": "überhaupt",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht nur im Speziellen, sondern auch im Allgemeinen geltend",
+"ganz und gar (nicht)"
+]
+},
+{
+"w": "Grund",
+"pos": "n",
+"art": "der",
+"pl": "Gründe",
+"wiktionary": [
+"Ereignis, welches ein Darauffolgendes hervorgerufen hat",
+"ein Stück Land"
+]
+},
+{
+"w": "schlecht",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht den Anforderungen oder Erwartungen entsprechend, weil mit Mängeln behaftet",
+"nicht hinreichend gut, wenn man es mit dem Zustand vergleicht, der ausreichend oder sogar gut ist"
+]
+},
+{
+"w": "Neues",
+"pos": "n",
+"art": "das",
+"pl": "",
+"wiktionary": [
+"etwas, das neu ist"
+]
+},
+{
+"w": "erwarten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf jemanden oder etwas warten, dem Eintreffen von etwas entgegensehen; denken, dass etwas kommen oder passieren wird",
+"voraussichtlich bald bekommen"
+]
+},
+{
+"w": "Art",
+"pos": "n",
+"art": "die",
+"pl": "Arten",
+"wiktionary": [
+"eine Gruppe aus einer Gesamtheit, die sich durch besondere Merkmale auszeichnet",
+"Eigenschaft, Eigenart"
+]
+},
+{
+"w": "Miss",
+"pos": "n",
+"art": "die",
+"pl": "Misses",
+"wiktionary": [
+"in einem Wettbewerb, in dem es auf Aussehen oder Auftreten ankommt, als Siegerin hervorgegangene Frau"
+]
+},
+{
+"w": "anrufen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf sich aufmerksam machen, indem man ruft; jemanden namentlich rufen",
+"jemanden bitten, sich als Helfer, Vermittler oder dergleichen entscheidend in etwas einzuschalten/auf etwas Einfluss zu nehmen"
+]
+},
+{
+"w": "Chance",
+"pos": "n",
+"art": "die",
+"pl": "Chancen",
+"wiktionary": [
+"eine Situation, die jemandem etwas ermöglicht, eine Möglichkeit, eine Aussicht auf etwas",
+"die Angabe, wie wahrscheinlich oder unwahrscheinlich etwas ist"
+]
+},
+{
+"w": "Freundin",
+"pos": "n",
+"art": "die",
+"pl": "Freundinnen",
+"wiktionary": [
+"ein sehr nahestehender, weiblicher Mensch, für den man freund- und kameradschaftliche Gefühle entwickelt hat",
+"Kurzform für feste Freundin; Geliebte"
+]
+},
+{
+"w": "rein",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ganz unverschmutzt",
+"ohne schlechte Gedanken (besonders sexueller Art)"
+]
+},
+{
+"w": "tagen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Tag werden",
+"Eine Versammlung abhalten, sich beratschlagen (Einen Tag abhalten)"
+]
+},
+{
+"w": "Wahrheit",
+"pos": "n",
+"art": "die",
+"pl": "Wahrheiten",
+"wiktionary": [
+"was wahr ist, was Bestand hat; was wirklich der Fall ist, was zutrifft; von Sätzen: Gültigkeit, Korrektheit; von Aussagen: Unverfälschtheit, umfassende Natur; man unterscheidet absolute Wahrheit (zeitlos wahr) und relative Wahrheit (temporär wahr)"
+]
+},
+{
+"w": "folgen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemandem oder etwas hinterhergehen oder auch hinterherfahren",
+"jemandem oder etwas hinterherblicken"
+]
+},
+{
+"w": "Neue",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"frisch gefallener Schnee"
+]
+},
+{
+"w": "heiraten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Bund der Ehe eingehen",
+"jemanden zum Ehepartner nehmen"
+]
+},
+{
+"w": "lügen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"vorsätzlich nicht die Wahrheit sagen"
+]
+},
+{
+"w": "schau",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Modewort, jugendsprachlich, veraltet, berlinisch (vor allem Ostberlin): chic, toll, außerordentlich; positive Bewertung ausdrückend"
+]
+},
+{
+"w": "stecken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas in etwas anderes hineindrücken oder einfügen",
+"in etwas hineingedrückt oder eingefügt sein, festgeklemmt sein"
+]
+},
+{
+"w": "bezahlen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemandem für etwas einen bestimmten Geldbetrag geben",
+"jemandem für geleistete Arbeit Geld geben"
+]
+},
+{
+"w": "Krieg",
+"pos": "n",
+"art": "der",
+"pl": "Kriege",
+"wiktionary": [
+"bewaffneter Konflikt zwischen mindestens zwei Parteien wie Staaten, ethnischen oder sozialen Gruppen",
+"Auseinandersetzungen und Streit zwischen Parteien/Partnern"
+]
+},
+{
+"w": "Spaß",
+"pos": "n",
+"art": "der",
+"pl": "Späße",
+"wiktionary": [
+"Freude; Vergnügen",
+"witzige Aussage oder Handlung"
+]
+},
+{
+"w": "schuld",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Schuld tragend"
+]
+},
+{
+"w": "ernst",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ohne Spaß, ohne Scherz, ohne Humor, ohne Ironie",
+"über einen Zustand, der schlimme Konsequenzen haben kann; bedrohlich"
+]
+},
+{
+"w": "hassen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"feindselige Gefühle gegen jemanden, etwas hegen",
+"sich gegen einen (vermeintlichen) Feind (zum Beispiel Raubvogel) zusammenrotten"
+]
+},
+{
+"w": "Ort",
+"pos": "n",
+"art": "der",
+"pl": "Orte",
+"wiktionary": [
+"lokalisierbarer, begrenzter Platz, definierte Stelle (punktförmig oder ausgedehnt) auf einer Fläche oder im Raum",
+"geografisch definierte Siedlung"
+]
+},
+{
+"w": "Beste",
+"pos": "n",
+"art": "die",
+"pl": "Beste",
+"wiktionary": [
+"weibliche Person, die im Vergleich gewinnt"
+]
+},
+{
+"w": "umbringen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden töten, jemanden ums Leben bringen",
+"sich selbst töten"
+]
+},
+{
+"w": "schauen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mehr aktiv als passiv mit den Augen wahrnehmen (also oft willentlich, aus eigenem Bestreben heraus/ durch eigenes Zutun herbeigeführt)",
+"einen bestimmten Gesichtsausdruck haben (siehe auch dreinschauen, dreinblicken)"
+]
+},
+{
+"w": "fällen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Axt, Säge oder anderem Hilfsmittel roden",
+"etwas verbindlich festlegen"
+]
+},
+{
+"w": "schulen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden in einer Sache unterrichten, trainieren",
+"etwas verbessern"
+]
+},
+{
+"w": "legen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas in horizontale Lage bringen oder in horizontaler Lage in eine Position bringen",
+"Eier hervorbringen"
+]
+},
+{
+"w": "Richtiger",
+"pos": "n",
+"art": "der",
+"pl": "Richtige",
+"wiktionary": [
+"richtige Person, für etwas geeigneter Mensch"
+]
+},
+{
+"w": "Großer",
+"pos": "n",
+"art": "der",
+"pl": "Große",
+"wiktionary": [
+"ein großer Junge, ältester Sohn",
+"ältere, oft erwachsene Person"
+]
+},
+{
+"w": "benutzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"verwenden, ausnutzen, zum Vorteil anwenden, brauchen, gebrauchen, nutzbar machen"
+]
+},
+{
+"w": "verdienen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Geld für eine Tätigkeit erhalten",
+"den angemessenen Gegenwert für etwas liefern, die Voraussetzungen für etwas erfüllen"
+]
+},
+{
+"w": "schönen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"trübe Flüssigkeiten, etwa Wein, Traubensaft oder Ähnliches künstlich klären",
+"Farben heller, leuchtender erscheinen lassen"
+]
+},
+{
+"w": "Gefühl",
+"pos": "n",
+"art": "das",
+"pl": "Gefühle",
+"wiktionary": [
+"das subjektive Erleben von Erregung und hirnchemischer Aktivität",
+"gefühlsmäßiger Zustand"
+]
+},
+{
+"w": "Monat",
+"pos": "n",
+"art": "der",
+"pl": "Monate",
+"wiktionary": [
+"Maß zur Festlegung einer Zeitspanne; der zwölfte Teil eines Jahres, der nach dem gregorianischen Kalender 28 bis 31 Tage betragen kann"
+]
+},
+{
+"w": "Typ",
+"pos": "n",
+"art": "der",
+"pl": "Typen",
+"wiktionary": [
+"Menge von Gegenständen mit spezifischen Eigenschaften",
+"Person mit prägenden, von anderen Personen(gruppen) abgrenzenden Eigenschaften"
+]
+},
+{
+"w": "Nachricht",
+"pos": "n",
+"art": "die",
+"pl": "Nachrichten",
+"wiktionary": [
+"Mitteilung über den Sachverhalt von wichtigen Neuigkeiten",
+"eine schriftliche oder hinterlassene Mitteilung von Informationen"
+]
+},
+{
+"w": "funktionieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"vorschriftsmäßig arbeiten"
+]
+},
+{
+"w": "frei",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"unabhängig, nicht gefangen, nicht versklavt",
+"ungehindert"
+]
+},
+{
+"w": "teilhaben",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"an einer Sache beteiligt sein; bei einem Ereignis teilnehmen"
+]
+},
+{
+"w": "beweisen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Vermutung oder Theorie mit Fakten begründen",
+"einen anschaulichen, nachvollziehbaren Beleg (Beweis) liefern, der eine Eigenschaft glaubwürdig macht"
+]
+},
+{
+"w": "falls",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für den Fall, dass …; unter der Bedingung, dass …"
+]
+},
+{
+"w": "geschehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich ereignen; zutragen",
+"widerfahren"
+]
+},
+{
+"w": "verlassen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"weggehen, sich entfernen",
+"die Beziehung beenden; jemanden alleine lassen"
+]
+},
+{
+"w": "halt",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Gewohnheit und Beständigkeit betreffend",
+"Ausdruck, der einer Aufforderung oder einem Ratschlag Nachdruck verleiht"
+]
+},
+{
+"w": "blutt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nackt, bloß",
+"nackt, bloß / unbekleidet, nackt, ohne Kleidung"
+]
+},
+{
+"w": "wiedersehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden nach längerer oder kürzerer Abwesenheit wieder treffen; etwas wieder aufsuchen"
+]
+},
+{
+"w": "möglich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"machbar, wenn man es versucht, geht es zu verwirklichen oder zu erreichen",
+"vorstellbar, es ist eine denkbare Alternative, die aber nicht gesichert ist"
+]
+},
+{
+"w": "drauf",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf etwas",
+"umgangssprachlich in Wendungen, in denen nicht darauf stehen kann"
+]
+},
+{
+"w": "schießen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen Schuss abgeben",
+"mit einem Schuss treffen"
+]
+},
+{
+"w": "irgendwie",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf eine unbestimmte oder und unbestimmbare Art und Weise"
+]
+},
+{
+"w": "kaum",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nur zu einem sehr geringen Grad; so gut wie gar nicht",
+"nur mit Anstrengung möglich"
+]
+},
+{
+"w": "Arsch",
+"pos": "n",
+"art": "der",
+"pl": "Ärsche",
+"wiktionary": [
+"für Hinterteil eines Tieres oder Menschen, Po, Gesäß",
+"Mensch, dessen Verhalten stark missbilligt wird, niederträchtige Person"
+]
+},
+{
+"w": "König",
+"pos": "n",
+"art": "der",
+"pl": "Könige",
+"wiktionary": [
+"höchster oder historisch hoher (nach dem Kaiser) monarchischer Würdenträger eines Staates, eines Königreiches; Namensbestandteil von Titelbezeichnungen",
+"wichtigste Figur im Schachspiel"
+]
+},
+{
+"w": "falsch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"unrichtig (durch Irrtum oder Unwissenheit), tatsächlich anders",
+"gelogen, nicht den Tatsachen entsprechend"
+]
+},
+{
+"w": "Fall",
+"pos": "n",
+"art": "der",
+"pl": "die Fälle",
+"wiktionary": [
+"Abwärtsbewegung aufgrund der Schwerkraft; das Fallen",
+"das Eintreten eines Zustandes"
+]
+},
+{
+"w": "Nummer",
+"pos": "n",
+"art": "die",
+"pl": "Nummern",
+"wiktionary": [
+"einem (nummerierten) Gegenstand oder einer (nummerierten) Person zugeordnete Zahl, die die Position in einer Reihenfolge ausdrückt (logisch eine Ordnungszahl, sprachlich aber eine Kardinalzahl)",
+"meist als Abkürzung „Nr.“ vorangestelltes Vorsatzwort, um eine Kardinalzahl als Ordinalzahl zu verwenden"
+]
+},
+{
+"w": "Telefon",
+"pos": "n",
+"art": "das",
+"pl": "Telefone",
+"wiktionary": [
+"Gerät zur Übermittlung akustischer Signale über große Entfernungen",
+"Anschluss an das Telefonnetz"
+]
+},
+{
+"w": "erledigen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas fertig machen; zu Ende bringen; eine Arbeit tun, die noch aussteht",
+"gegen jemanden so vorgehen, dass er dadurch Macht und Einfluss verliert oder wehrlos wird"
+]
+},
+{
+"w": "wohin",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu welchem Ziel, in welche Richtung",
+"zu dem genannten Ziel, in die genannte Richtung"
+]
+},
+{
+"w": "nah",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"räumlich wenig entfernt",
+"zeitlich wenig entfernt"
+]
+},
+{
+"w": "entscheiden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Auswahl treffen, sich bestimmen",
+"einen Entschluss fassen, sich entschließen"
+]
+},
+{
+"w": "interessieren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"transitiv, unpersönlich:",
+"jemandes Interesse/Anteilnahme (an etwas) erregen; in jemandem. den Wunsch erzeugen, sich näher mit etwas zu befassen oder für etwas einzusetzen"
+]
+},
+{
+"w": "egal",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"gleichgültig",
+"bündig, eben"
+]
+},
+{
+"w": "aufhören",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit einer Handlung oder Handlungsweise nicht weitermachen",
+"stoppen, enden einer Sache"
+]
+},
+{
+"w": "Auto",
+"pos": "n",
+"art": "das",
+"pl": "Autos",
+"wiktionary": [
+"Automobil meist Personenkraftwagen; selbst angetriebenes Straßenfahrzeug oder auch Geländefahrzeug",
+"Spielzeug oder kleines Fahrzeug für Kinder, in Form und Funktionalität ^([1]) nachempfunden"
+]
+},
+{
+"w": "dauern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"über bestimmten Zeitraum erstrecken, für eine bestimmt Zeitspanne anhalten, währen",
+"bestehen bleiben, beständig sein"
+]
+},
+{
+"w": "Erster",
+"pos": "n",
+"art": "der",
+"pl": "Erste",
+"wiktionary": [
+"Person, die eine Rang- oder Reihenfolge anführt",
+"Tag, mit dem ein Monat beginnt"
+]
+},
+{
+"w": "Dollar",
+"pos": "n",
+"art": "der",
+"pl": "Dollar",
+"wiktionary": [
+"Währungseinheit in verschiedenen Staaten"
+]
+},
+{
+"w": "eigentlich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"der Wirklichkeit entsprechend",
+"eine besondere Eigenschaft einer stetigen Abbildung"
+]
+},
+{
+"w": "Menge",
+"pos": "n",
+"art": "die",
+"pl": "Mengen",
+"wiktionary": [
+"eine bestimmte Anzahl von Einheiten",
+"eine Vielzahl (nur mit unbestimmtem Artikel, meist im Singular benutzt)"
+]
+},
+{
+"w": "plan",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"völlig eben und glatt"
+]
+},
+{
+"w": "hierher",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nach hier"
+]
+},
+{
+"w": "Büro",
+"pos": "n",
+"art": "das",
+"pl": "Büros",
+"wiktionary": [
+"Dienststelle oder Geschäftsräume, wo schriftliche oder verwaltende Arbeiten erledigt werden",
+"Gesamtheit der Angestellten eines Büros ^([1])"
+]
+},
+{
+"w": "Alter",
+"pos": "n",
+"art": "der",
+"pl": "Alte",
+"wiktionary": [
+"alter Mann",
+"alte Person unbestimmten Geschlechts"
+]
+},
+{
+"w": "klappen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Teil von etwas in eine bestimmte Richtung oder Stellung wenden, biegen",
+"bei etwas Erfolg haben; etwas gelingt, funktioniert"
+]
+},
+{
+"w": "anfangen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas beginnen",
+"beginnen, seinen Ausgangszeitpunkt haben"
+]
+},
+{
+"w": "bereits",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen relativ frühen Zeitpunkt betreffend, früher als erwartet",
+"einen relativ späten Zeitpunkt betreffend, mehr als erwartet"
+]
+},
+{
+"w": "hi",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Verweis des Sprechenden auf einen von seinem Standpunkt aus entfernten Ort, auf ein entferntes Ziel oder auf eine entfernte Person"
+]
+},
+{
+"w": "Letzter",
+"pos": "n",
+"art": "der",
+"pl": "Letzte",
+"wiktionary": [
+"in einer zeitlichen, räumlichen oder rangmäßigen Abfolge am Ende Stehender",
+"in einer zeitlichen Abfolge, der Vorherige"
+]
+},
+{
+"w": "später",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Steigerung von „spät“",
+"zukünftig aus heutiger Perspektive"
+]
+},
+{
+"w": "zahlen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Geld für eine Ware oder Leistung geben",
+"eine Gegenleistung für Erhaltenes abliefern, um einen Ausgleich herzustellen"
+]
+},
+{
+"w": "erkennen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas oder jemanden so deutlich wahrnehmen, dass man weiß, was oder wer es ist (im Sinne von etwas wiedererkennen)",
+"identifizieren; auf Grund bestimmter Anzeichen feststellen, um was oder um wen es sich handelt; mit geschultem, sachverständigen Blick erfassen"
+]
+},
+{
+"w": "Ruf",
+"pos": "n",
+"art": "der",
+"pl": "Rufe",
+"wiktionary": [
+"ein Laut, der an jemanden adressiert ist",
+"das Ansehen, das jemand bei anderen hat"
+]
+},
+{
+"w": "milliardstel",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"aus einem von einer Milliarde gleich großen Teilen bestehend"
+]
+},
+{
+"w": "’n",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Partikel in Fragesätzen, die die Anteilnahme des Sprechers ausdrückt",
+"Partikel in Fragesätzen, die Dringlichkeit der Frage ausdrückt"
+]
+},
+{
+"w": "leider",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Ausdruck des Bedauerns"
+]
+},
+{
+"w": "Doktor",
+"pos": "n",
+"art": "der",
+"pl": "Doktoren",
+"wiktionary": [
+"Person mit medizinischer Ausbildung",
+"akademischer Grad, den man nach erfolgreicher Promotion und erfolgter Verleihung durch eine Hochschule führen darf"
+]
+},
+{
+"w": "Million",
+"pos": "n",
+"art": "die",
+"pl": "Millionen",
+"wiktionary": [
+"1.000.000, eintausend mal eintausend, 10⁶",
+"eine sehr große unbestimmte Anzahl"
+]
+},
+{
+"w": "Scheiß",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"Sache, Ding, unangenehme Verhaltensweise oder Situation (meist: über die man sich gerade aufregt)"
+]
+},
+{
+"w": "Hölle",
+"pos": "n",
+"art": "die",
+"pl": "Höllen",
+"wiktionary": [
+"in vielen Religionen der Ort, an dem Menschen nach dem Tod ewig für ihre Sünden büßen müssen",
+"Ort oder Zustand, der mit Angst, Schrecken und Qualen verbunden ist"
+]
+},
+{
+"w": "Letztes",
+"pos": "n",
+"art": "das",
+"pl": "Letzte",
+"wiktionary": [
+"Sache/Ding, hinter dem nichts Weiteres mehr folgt",
+"das Schlechteste, etwas Unwahres, Niederträchtiges"
+]
+},
+{
+"w": "Kumpel",
+"pos": "n",
+"art": "der",
+"pl": "Kumpel",
+"wiktionary": [
+"Mensch, den man mag, mit dem man einiges (zum Beispiel Interessen oder Meinungen) teilt",
+"Bergmann"
+]
+},
+{
+"w": "direkt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in gerader Richtung, ohne Umwege, ohne Umschweife, ohne Verzögerung"
+]
+},
+{
+"w": "Geschäft",
+"pos": "n",
+"art": "das",
+"pl": "Geschäfte",
+"wiktionary": [
+"gewinnorientierte Unternehmung; kaufmännische Transaktion; Austausch von Gütern und Dienstleistungen",
+"Gesamtmenge der Transaktionen im Handel"
+]
+},
+{
+"w": "tja",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"drückt eine, häufig negativ gefärbte Zusammenfassung, ein Zwischenergebnis eines Gespräches, das Eintreten einer vorher gemachten Aussage aus; regt eine, häufig auch skeptisch gemeinte Gedankenpause an"
+]
+},
+{
+"w": "Idiot",
+"pos": "n",
+"art": "der",
+"pl": "Idioten",
+"wiktionary": [
+"ein vermeintlich dummer, wenig intelligenter, unwissender Mensch",
+"ein an Idiotie leidenden Mensch"
+]
+},
+{
+"w": "gleichen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"wenige oder keine Unterschiede zu einer anderen Sache aufweisen"
+]
+},
+{
+"w": "fehlen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht vorhanden sein",
+"falsch handeln, sich irren"
+]
+},
+{
+"w": "reisen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich von einem Ort zum nächsten bewegen; eine Reise unternehmen"
+]
+},
+{
+"w": "Bild",
+"pos": "n",
+"art": "das",
+"pl": "Bilder",
+"wiktionary": [
+"(künstlerische) zweidimensionale Darstellung und Wiedergabe in Form eines Gemäldes, einer Zeichnung oder Grafik",
+"Abbildung von etwas (zum Beispiel Fotografie)"
+]
+},
+{
+"w": "völlig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"gänzlich, vollständig, im höchst möglichen Maß, Grad"
+]
+},
+{
+"w": "nahe",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"räumlich nahe, wenig entfernt",
+"zeitlich nahe, baldig"
+]
+},
+{
+"w": "deswegen",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"rückbezügliches Adverb, das eine Schlussfolgerung aus einem vorgenannten Sachverhalt bezeichnet"
+]
+},
+{
+"w": "vorstellen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas nach vorne stellen",
+"etwas vor etwas anderes stellen"
+]
+},
+{
+"w": "hm",
+"pos": "t",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Der bekannte Kehllaut mit geschlossenen Lippen kann je nach Intonation Unterschiedliches ausdrücken",
+"[ansteigend] Wohlgeschmack"
+]
+},
+{
+"w": "alleine",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht dekliniert, allein; für sich, ohne weitere Person"
+]
+},
+{
+"w": "besorgen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas beschaffen",
+"ausführen, erledigen"
+]
+},
+{
+"w": "ehren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden hoch schätzen; Hochachtung zeigen",
+"etwas gereicht jemandem zur Ehre"
+]
+},
+{
+"w": "behalten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"im Besitz einer Sache bleiben",
+"eine Eigenschaft bewahren"
+]
+},
+{
+"w": "zerstören",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas sehr stark beschädigen und (damit meist) unbrauchbar machen",
+"zunichtemachen, zugrunde richten, zerrütten"
+]
+},
+{
+"w": "Kaffee",
+"pos": "n",
+"art": "der",
+"pl": "Kaffees",
+"wiktionary": [
+"anregendes schwarzes Aufgussgetränk",
+"der Kaffeestrauch"
+]
+},
+{
+"w": "melden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Ereignis (beispielsweise einem Vorgesetzten oder einer offiziellen Stelle) berichten",
+"ein Ereignis (beispielsweise einem Vorgesetzten oder einer offiziellen Stelle) berichten / jemanden aktiv zu kontaktieren, Kontakt aufnehmen, von sich hören lassen, (mal) anrufen"
+]
+},
+{
+"w": "brechen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas zerkleinern, durch Kraft in mehrere Stücke zerlegen",
+"äußerer Belastung nicht mehr standhalten können"
+]
+},
+{
+"w": "Person",
+"pos": "n",
+"art": "die",
+"pl": "Personen",
+"wiktionary": [
+"ein Mensch",
+"ein Rechts- oder Wirtschaftssubjekt"
+]
+},
+{
+"w": "licht",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"leuchtend",
+"dünn bewachsen"
+]
+},
+{
+"w": "erden",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von einem elektrischen Gerät eine leitende Verbindung zum Untergrund/Erdreich (Erde) herstellen",
+"auf den Boden der Tatsachen zurückkommen, sich an die Fakten des realen Lebens halten"
+]
+},
+{
+"w": "zwar",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Gegensätzliches einräumend (zwar – aber)",
+"genauere Beschreibung (und zwar)"
+]
+},
+{
+"w": "dran",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in einem bestimmten Zustand sein",
+"(vermutlich) wahr sein"
+]
+},
+{
+"w": "Wert",
+"pos": "n",
+"art": "der",
+"pl": "Werte",
+"wiktionary": [
+"meist in Geld ausgedrücktes materielles Äquivalent einer Sache, einer Dienstleistung oder einer Information",
+"in der Gesellschaft anerkannte, wünschenswerte, ideelle Vorstellung, der die positiven Eigenschaften einer Sache zu Grunde liegen"
+]
+},
+{
+"w": "bauen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas errichten, herstellen (Gebäude, Straßen und Ähnliches)",
+"ein Gerät, einen Gegenstand herstellen"
+]
+},
+{
+"w": "Wahl",
+"pos": "n",
+"art": "die",
+"pl": "Wahlen",
+"wiktionary": [
+"Entscheidung zwischen zwei oder mehreren Möglichkeiten",
+"das Abstimmen darüber, wer bestimmte Ämter oder Gremien besetzen beziehungsweise ausüben darf, auch über einzelne Sachthemen"
+]
+},
+{
+"w": "froh",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"voller Freude sein",
+"Freude auslösend: erleichtert"
+]
+},
+{
+"w": "cool",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich einer ruhigen, beherrschten Aktion oder Art entsprechend verhaltend",
+"sehr positiv, gut, der Idealvorstellung entsprechend"
+]
+},
+{
+"w": "hinter",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich hinter etwas befindend, hinten liegend"
+]
+},
+{
+"w": "Opfer",
+"pos": "n",
+"art": "das",
+"pl": "Opfer",
+"wiktionary": [
+"meist rituelle Gabe an einen Gott",
+"etwas, das man abgibt oder spendet, so dass man selbst darauf verzichten muss"
+]
+},
+{
+"w": "super",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"außergewöhnlich, sehr gut"
+]
+},
+{
+"w": "Falscher",
+"pos": "n",
+"art": "der",
+"pl": "Falsche",
+"wiktionary": [
+"falsche Person, nicht für etwas bestimmter Mensch"
+]
+},
+{
+"w": "Leiche",
+"pos": "n",
+"art": "die",
+"pl": "Leichen",
+"wiktionary": [
+"der tote Körper eines Menschen, eines Tieres, dabei vor allem eines Wirbeltieres",
+"Sätze oder Wörter, die vom Setzer vergessen worden sind"
+]
+},
+{
+"w": "total",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"völlig, vollständig"
+]
+},
+{
+"w": "drin",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"eine Ortsangabe ‚innerhalb von etwas‘ verstärkend",
+"in einem Raum oder Gebäude"
+]
+},
+{
+"w": "hoch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"weit oben befindlich",
+"groß in der Ausdehnung nach oben; eine bestimmte Höhe aufweisend"
+]
+},
+{
+"w": "erreichen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu jemandem oder zu etwas hingelangen",
+"zu einem Ziel gelangen; seine Wünsche durchsetzen"
+]
+},
+{
+"w": "träumen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"im Schlaf einen Traum haben",
+"einen tiefen Wunsch (Traum) haben und intensiv daran denken; sich etwas wünschen"
+]
+},
+{
+"w": "damals",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"referenziert einen zurückliegenden Zeitpunkt oder eine zurückliegende Zeitspanne"
+]
+},
+{
+"w": "tanzen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich rhythmisch bewegen, meist zu Musik",
+"einen Tanz (beispielsweise einen Gesellschaftstanz) ausführen"
+]
+},
+{
+"w": "typen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Art der Ausfertigung/Spezifizierung (den Typ) bestimmen"
+]
+},
+{
+"w": "möchten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Wunsch nach etwas hegen"
+]
+},
+{
+"w": "irgendwo",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"an einem unbestimmten oder und unbestimmbaren Ort"
+]
+},
+{
+"w": "genauso",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf die gleiche Weise, im gleichen Ausmaß"
+]
+},
+{
+"w": "übernehmen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich etwas von jemandem nehmen, zu eigen machen; jemandem etwas wegnehmen",
+"sich zu viel zumuten, sich selbst überlasten"
+]
+},
+{
+"w": "erschießen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden durch einen Schuss aus einer Schusswaffe töten",
+"jemanden durch einen Schuss aus einer Schusswaffe hinrichten"
+]
+},
+{
+"w": "großartig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"deutlich besser als der Durchschnitt, sehr gut"
+]
+},
+{
+"w": "Mord",
+"pos": "n",
+"art": "der",
+"pl": "Morde",
+"wiktionary": [
+"vorsätzliche Tötung einer Person unter qualifizierten Umständen; in Deutschland, wenn sie aus Mordlust, zur Befriedigung des Geschlechtstriebs, aus Habgier oder sonst aus niedrigen Beweggründen, heimtückisch oder grausam oder mit gemeingefährlichen Mitteln oder um eine andere Straftat zu ermöglichen oder zu verdecken, geschieht",
+"allgemein Töten, Tötung eines Menschen"
+]
+},
+{
+"w": "Gefängnis",
+"pos": "n",
+"art": "das",
+"pl": "Gefängnisse",
+"wiktionary": [
+"Gebäude oder Anlage, in dem Personen, die vom Gericht zu einer unbedingten Haftstrafe verurteilt wurden, unter Verschluss gehalten werden",
+"zeitliche Strafe, die in ^([1]) verbracht werden muss"
+]
+},
+{
+"w": "drüben",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf der anderen Seite"
+]
+},
+{
+"w": "Krankenhaus",
+"pos": "n",
+"art": "das",
+"pl": "Krankenhäuser",
+"wiktionary": [
+"größeres Gebäude oder Gebäudekomplex mit einer medizinischen Einrichtung, in dem Krankheiten, Leiden oder körperliche Schäden bei Menschen festgestellt und jene durch stationäre oder ambulante Behandlung geheilt oder gelindert sowie Geburtshilfe und Sterbebegleitung geleistet werden"
+]
+},
+{
+"w": "Dame",
+"pos": "n",
+"art": "die",
+"pl": "Damen",
+"wiktionary": [
+"Frau",
+"Spielkarte in verschiedenen Kartenspielen"
+]
+},
+{
+"w": "eher",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zu einem früheren Zeitpunkt",
+"Einleitung einer bevorzugten Alternative in emotional negativ besetzten Kontexten"
+]
+},
+{
+"w": "teilen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ein Ganzes in Bestandteile zerlegen",
+"anderen einen Teil von etwas geben, anderen etwas mitteilen, eine Information vielen zugänglich machen"
+]
+},
+{
+"w": "Entscheidung",
+"pos": "n",
+"art": "die",
+"pl": "Entscheidungen",
+"wiktionary": [
+"Resultat einer Wahl zwischen mehreren Alternativen",
+"Vorgang des Sichentscheidens; eine Wahl zwischen mehreren Alternativen"
+]
+},
+{
+"w": "treten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit der Fußsohle berühren, wobei meist das Körpergewicht darauf lastet",
+"ein Pedalfahrzeug mit den Füßen antreiben"
+]
+},
+{
+"w": "hauen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"einen oder mehrere Schläge mit der Faust / den Fäusten versetzen",
+"mit einem scharfen Werkzeug (Axt, Beil, Meißel o. Ä.) schneidend schlagen; hacken, fällen oder bearbeiten"
+]
+},
+{
+"w": "außerdem",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"dient dazu, etwas Weiteres anzufügen"
+]
+},
+{
+"w": "Daddy",
+"pos": "n",
+"art": "der",
+"pl": "Daddys",
+"wiktionary": [
+"männlicher Elternteil",
+"Mann höheren Alters; Mann, der älter als mindestens 40 Jahre ist"
+]
+},
+{
+"w": "fürchten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas fürchten: vor etwas Angst (Furcht) haben",
+"etwas Unangenehmes erwarten"
+]
+},
+{
+"w": "etwa",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"ungefähr",
+"wie etwa, zum Beispiel"
+]
+},
+{
+"w": "wovon",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von welcher Sache/Angelegenheit",
+"von dieser Sache/Angelegenheit (die gerade aktuell ist, von der wir sprechen)"
+]
+},
+{
+"w": "sobald",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in dem Moment, wenn"
+]
+},
+{
+"w": "Sex",
+"pos": "n",
+"art": "der",
+"pl": "",
+"wiktionary": [
+"Sexualität, Gesamtheit der mit dem Geschlechtsleben verbundenen Einstellungen und Praktiken",
+"erotische Ausstrahlung einer Person"
+]
+},
+{
+"w": "stolz",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"seiner Fähigkeiten und Leistungen bewusst und erfreut darüber, im Selbstgefühl gestärkt",
+"eingebildet, hochnäsig, viel Selbstbewusstsein besitzend, auf hohem Ross"
+]
+},
+{
+"w": "klasse",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sehr gut"
+]
+},
+{
+"w": "karten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"mit Spielkarten spielen",
+"gestalten, seine Karten spielen"
+]
+},
+{
+"w": "Gedanke",
+"pos": "n",
+"art": "der",
+"pl": "Gedanken",
+"wiktionary": [
+"Vorgang des Denkens",
+"eine Erkenntnis"
+]
+},
+{
+"w": "nähen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Textilteile mit einem Faden verbinden",
+"Textilwaren oder bestimmte Teile davon nach der Technik [1] herstellen oder ausbessern"
+]
+},
+{
+"w": "ansehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Blick bewusst auf etwas oder jemanden richten",
+"etwas oder jemanden betrachten, um es oder ihn kennenzulernen und beurteilen zu können"
+]
+},
+{
+"w": "wenigstens",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"als wenigstes, mindestens"
+]
+},
+{
+"w": "Arme",
+"pos": "n",
+"art": "die",
+"pl": "Arme",
+"wiktionary": [
+"weibliche Person, die nicht im Besitz eines Vermögens ist"
+]
+},
+{
+"w": "besuchen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden aufsuchen, um mit ihm eine Weile zusammen sein zu können",
+"zu einem Ort gehen, um dort jemanden zu treffen oder etwas zu erledigen"
+]
+},
+{
+"w": "bestimmt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"vorher definiert, für den Informierten klar umrissen",
+"mit Nachdruck, entschieden, entschlossen"
+]
+},
+{
+"w": "merken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas mit den Sinnen wahrnehmen, sich einer Sache bewusst werden",
+"etwas im Gedächtnis speichern"
+]
+},
+{
+"w": "Boden",
+"pos": "n",
+"art": "der",
+"pl": "Böden",
+"wiktionary": [
+"die Erdoberfläche",
+"die oberste Schicht der Erdkruste"
+]
+},
+{
+"w": "besonders",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für sich alleine, gesondert, separat",
+"mit Nachdruck zum Ausdruck gebracht; ausdrücklich, entschieden"
+]
+},
+{
+"w": "regeln",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"anordnen oder vereinbaren, wie etwas auszuführen sei, um einen gewünschten Zustand zu erreichen",
+"etwas in einen gewünschten Zustand bringen, zum Beispiel ein Gerät"
+]
+},
+{
+"w": "bestehen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"erfolgreich absolvieren",
+"mit aus oder in und Dativ: zusammengesetzt sein, ausschließlich enthalten"
+]
+},
+{
+"w": "solange",
+"pos": "k",
+"art": "",
+"pl": "",
+"wiktionary": [
+"für die Dauer"
+]
+},
+{
+"w": "Sicherheit",
+"pos": "n",
+"art": "die",
+"pl": "Sicherheiten",
+"wiktionary": [
+"Zustand, in dem man vor Gefahr geschützt ist",
+"größtmögliche Abwesenheit von Gefahr"
+]
+},
+{
+"w": "Boss",
+"pos": "n",
+"art": "der",
+"pl": "Bosse",
+"wiktionary": [
+"eine Person in einer hohen Position, die anderen Mitarbeitern Anweisungen gibt: Vorgesetzter",
+"eine Person mit viel Macht"
+]
+},
+{
+"w": "beruhigen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"zur Ruhe bringen; ruhig machen",
+"beschwichtigen, die Sorge nehmen"
+]
+},
+{
+"w": "General",
+"pos": "n",
+"art": "der",
+"pl": "Generale",
+"wiktionary": [
+"Offiziersdienstgrad",
+"Offiziersdienstgrad / (1a) über dem Generalleutnant und somit der höchste Dienstgrad"
+]
+},
+{
+"w": "Mörder",
+"pos": "n",
+"art": "der",
+"pl": "Mörder",
+"wiktionary": [
+"Mensch, der mindestens eine Person vorsätzlich getötet und mindestens ein Mordmerkmal verwirklicht hat"
+]
+},
+{
+"w": "verändern",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas in seiner Art oder Beschaffenheit ändern",
+"in seiner Art oder Erscheinung anders werden"
+]
+},
+{
+"w": "Ma",
+"pos": "n",
+"art": "die",
+"pl": "Mas",
+"wiktionary": [
+"Kurzform für Mama"
+]
+},
+{
+"w": "Information",
+"pos": "n",
+"art": "die",
+"pl": "Informationen",
+"wiktionary": [
+"kurze informierende Mitteilung",
+"die Beseitigung von Unbestimmtheit, das Informieren"
+]
+},
+{
+"w": "überleben",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in einer gefährlichen Situation am Leben bleiben",
+"länger als jemand anderer leben"
+]
+},
+{
+"w": "unglaublich",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nicht zu glauben, unwahrscheinlich",
+"von außergewöhnlicher Größe, Intensität, Zahl"
+]
+},
+{
+"w": "rollen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"während einer Vor- oder Rückwärtsbewegung sich selbst um die eigene Achse drehen; die Bewegung eines Rades",
+"etwas wie [1] bewegen"
+]
+},
+{
+"w": "beschützen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf etwas aufpassen; etwas bewachen"
+]
+},
+{
+"w": "Arschloch",
+"pos": "n",
+"art": "das",
+"pl": "Arschlöcher",
+"wiktionary": [
+"After",
+"Schimpfwort"
+]
+},
+{
+"w": "perfekt",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sehr gelungen, nicht verbesserbar",
+"zum Abschluss gebracht, geschehen"
+]
+},
+{
+"w": "Zeug",
+"pos": "n",
+"art": "das",
+"pl": "Zeuge",
+"wiktionary": [
+"Gegenstände aller Art, Material, Gerät",
+"Gewebe für Kleider"
+]
+},
+{
+"w": "vermissen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"feststellen, wahrnehmen, dass jemand oder etwas fehlt",
+"bedauern, darunter leiden, dass jemand oder etwas fehlt"
+]
+},
+{
+"w": "okklusal",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"auf die Kaufläche eines oder mehrerer Zähne bezogen (jedoch nur für Zähne, die eine Kaufläche aufweisen, wie die Molaren und Prämolaren; für Frontzähne siehe inzisal)"
+]
+},
+{
+"w": "erwischen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"jemanden oder etwas in die Hände, in die Gewalt, zu fassen bekommen, festhalten",
+"jemanden überraschend bei einer verbotenen, heimlichen Handlung antreffen"
+]
+},
+{
+"w": "wetten",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"Geld/Wert auf den Ausgang eines zukünftigen Ereignisses setzen; eine Wette abschließen",
+"zum Ausdruck bringen, dass man sich einer Sache ganz sicher ist, dass ma auf etwas wetten würde"
+]
+},
+{
+"w": "Hotel",
+"pos": "n",
+"art": "das",
+"pl": "Hotels",
+"wiktionary": [
+"Beherbergungsbetrieb, der neben Räumen zur Unterbringung, Verpflegung und Aufenthalt von Gästen auch über eine Rezeption verfügt"
+]
+},
+{
+"w": "tollen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"sich beim Spiel in ausgelassener Weise oder wild bewegen, umherlaufen (bei Kindern, jungen Tieren)"
+]
+},
+{
+"w": "steigen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"in die Höhe gehen, sich nach oben bewegen",
+"zu Fuß (oft mit Hilfe der Hände) einen Höhenunterschied überwinden"
+]
+},
+{
+"w": "verbringen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"fortbringen, hinwegschaffen",
+"heimlich, diebisch wegschaffen"
+]
+},
+{
+"w": "frank",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"frei, ungebunden, offen"
+]
+},
+{
+"w": "Anwalt",
+"pos": "n",
+"art": "der",
+"pl": "Anwälte",
+"wiktionary": [
+"bevollmächtigter Rechtsvertreter",
+"Person, die sich für etwas/jemanden nachhaltig einsetzt"
+]
+},
+{
+"w": "Verzeihung",
+"pos": "n",
+"art": "die",
+"pl": "",
+"wiktionary": [
+"das Vergeben eines Fehlverhaltens, die Annahme einer Entschuldigung"
+]
+},
+{
+"w": "verlangen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"etwas von jemandem fordern, etwas haben wollen",
+"etwas notwendig machen, erfordern"
+]
+},
+{
+"w": "erfahren",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"durch eigenes Erleben kennen lernen",
+"zur Kenntnis bekommen, von etwas Kenntnis erhalten, etwas mitgeteilt bekommen"
+]
+},
+{
+"w": "tief",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"räumlich weit nach unten ausgedehnt",
+"nahe am Zentrum, Innersten"
+]
+},
+{
+"w": "Anruf",
+"pos": "n",
+"art": "der",
+"pl": "Anrufe",
+"wiktionary": [
+"das Kontaktieren (beziehungsweise auch der Versuch dessen) per Telefon",
+"laute Äußerung, mit der man sich an jemanden wendet"
+]
+},
+{
+"w": "Liebling",
+"pos": "n",
+"art": "der",
+"pl": "Lieblinge",
+"wiktionary": [
+"Kosename und Anrede für einen geliebten Menschen, aber auch für ein bestimmtes, besonders geliebtes Tier",
+"eine geschätzte, beliebte Person"
+]
+},
+{
+"w": "schützen",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"verteidigen; vor negativen Veränderungen bewahren"
+]
+},
+{
+"w": "nötig",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"dringend erforderlich, nicht entbehrlich"
+]
+},
+{
+"w": "hinten",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"den Ort, die Richtung betreffend auf der abgewandten, nicht einsehbaren Seite, rückwärtig, rückseitig; der Ort, die Richtung, die die Gegenseite des Gesichts, den Hinterkopf beim menschlichen Körper angibt",
+"weitab, fern, in der Ferne"
+]
+},
+{
+"w": "komisch",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"nach Art einer Komödie",
+"zum Lachen anregend (witzig); erheiternd, spaßig, lustig"
+]
+},
+{
+"w": "Soldat",
+"pos": "n",
+"art": "der",
+"pl": "Soldaten",
+"wiktionary": [
+"Angehöriger des militärischen Personals von Streitkräften eines Landes",
+"erster, niedrigster, unterster Dienstgrad bei den Teilstreitkräften des Heeres"
+]
+},
+{
+"w": "gedenken",
+"pos": "v",
+"art": "",
+"pl": "",
+"wiktionary": [
+"die Erinnerung an jemand oder etwas pflegen, wachhalten",
+"etwas beabsichtigen, planen"
+]
+},
+{
+"w": "trillionstel",
+"pos": "a",
+"art": "",
+"pl": "",
+"wiktionary": [
+"aus einem von einer Trillion gleich großen Teilen bestehend"
+]
+},
+{
+"w": "zutage",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"offenkundig, sichtbar, frei"
+]
+},
+{
+"w": "heraus",
+"pos": "d",
+"art": "",
+"pl": "",
+"wiktionary": [
+"von dort drinnen nach hier außen",
+"weg, entfernt"
+]
+}
+]

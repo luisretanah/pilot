@@ -1,0 +1,2665 @@
+[
+ {
+  "w": "Norden",
+  "m": [
+   "die Richtung nach oben auf der Landkarte"
+  ],
+  "x": "Im ⟦Norden⟧ ist es oft kälter als im Süden.",
+  "sil": "Nor-den",
+  "fam": [
+   "Nordpol"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Süden",
+  "m": [
+   "die Richtung nach unten auf der Landkarte"
+  ],
+  "x": "Die Vögel fliegen im Herbst in den ⟦Süden⟧.",
+  "sil": "Sü-den",
+  "fam": [
+   "Südpol"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Osten",
+  "m": [
+   "dort kommt morgens die Sonne hoch"
+  ],
+  "x": "Die Sonne geht im ⟦Osten⟧ auf.",
+  "sil": "Os-ten",
+  "fam": [],
+  "pl": ""
+ },
+ {
+  "w": "Westen",
+  "m": [
+   "dort verschwindet abends die Sonne"
+  ],
+  "x": "Abends geht die Sonne im ⟦Westen⟧ unter.",
+  "sil": "Wes-ten",
+  "fam": [],
+  "pl": ""
+ },
+ {
+  "w": "Himmelsrichtung",
+  "m": [
+   "Norden, Süden, Osten oder Westen"
+  ],
+  "x": "Welche ⟦Himmelsrichtung⟧ zeigt der Kompass an?",
+  "sil": "Him-mels-rich-tung",
+  "fam": [
+   "Himmel",
+   "Richtung"
+  ]
+ },
+ {
+  "w": "Plan",
+  "m": [
+   "eine Idee, was man machen will und wie"
+  ],
+  "x": "Wir haben einen ⟦Plan⟧ für das Wochenende.",
+  "sil": "Plan",
+  "fam": [
+   "planen",
+   "Stundenplan"
+  ]
+ },
+ {
+  "w": "Verkehr",
+  "m": [
+   "alle Autos und Fahrräder auf der Straße"
+  ],
+  "x": "Auf der Straße ist viel ⟦Verkehr⟧.",
+  "sil": "Ver-kehr",
+  "fam": [
+   "Straßenverkehr"
+  ]
+ },
+ {
+  "w": "Helm",
+  "m": [
+   "damit schützt man den Kopf"
+  ],
+  "x": "Beim Radfahren trage ich immer einen ⟦Helm⟧.",
+  "sil": "Helm",
+  "fam": [
+   "Fahrradhelm"
+  ]
+ },
+ {
+  "w": "Zebrastreifen",
+  "m": [
+   "weiße Streifen auf der Straße, wo man gehen darf"
+  ],
+  "x": "Am ⟦Zebrastreifen⟧ bleiben die Autos stehen.",
+  "sil": "Ze-bra-strei-fen",
+  "fam": [
+   "Zebra",
+   "Streifen"
+  ]
+ },
+ {
+  "w": "Dorf",
+  "m": [
+   "ein kleiner Ort mit wenigen Häusern"
+  ],
+  "x": "Meine Oma wohnt in einem kleinen ⟦Dorf⟧.",
+  "sil": "Dorf",
+  "fam": [],
+  "tip": "Am Ende ein f, denn man hört es in: die Dörfer."
+ },
+ {
+  "w": "Hauptstadt",
+  "m": [
+   "die wichtigste Stadt eines Landes"
+  ],
+  "x": "Berlin ist die ⟦Hauptstadt⟧ von Deutschland.",
+  "sil": "Haupt-stadt",
+  "fam": [
+   "Haupt",
+   "Stadt"
+  ]
+ },
+ {
+  "w": "Familie",
+  "m": [
+   "Eltern und Kinder, die zusammen wohnen"
+  ],
+  "x": "Meine ⟦Familie⟧ isst abends zusammen.",
+  "sil": "Fa-mi-li-e",
+  "fam": []
+ },
+ {
+  "w": "Gemeinde",
+  "m": [
+   "ein Ort mit allen Menschen, die dort wohnen"
+  ],
+  "x": "Unsere ⟦Gemeinde⟧ hat einen schönen Spielplatz.",
+  "sil": "Ge-mein-de",
+  "fam": [
+   "gemeinsam"
+  ]
+ },
+ {
+  "w": "Regel",
+  "m": [
+   "etwas, das man tun oder lassen soll"
+  ],
+  "x": "Es gibt eine ⟦Regel⟧: Nicht auf dem Flur rennen.",
+  "sil": "Re-gel",
+  "fam": [
+   "Spielregel"
+  ]
+ },
+ {
+  "w": "Recycling",
+  "m": [
+   "Müll sammeln, damit man daraus Neues machen kann"
+  ],
+  "x": "Beim ⟦Recycling⟧ sammeln wir Papier und Plastik getrennt.",
+  "sil": "Re-cy-cling",
+  "fam": []
+ },
+ {
+  "w": "Umwelt",
+  "m": [
+   "die Natur um uns herum"
+  ],
+  "x": "Wir schützen die ⟦Umwelt⟧, wenn wir keinen Müll wegwerfen.",
+  "sil": "Um-welt",
+  "fam": [
+   "Umweltschutz",
+   "Welt"
+  ]
+ },
+ {
+  "w": "Energie",
+  "m": [
+   "Kraft, mit der etwas läuft oder sich bewegt"
+  ],
+  "x": "Die Sonne gibt uns ⟦Energie⟧ und Wärme.",
+  "sil": "E-ner-gie",
+  "fam": [
+   "Energiesparen"
+  ]
+ },
+ {
+  "w": "früher",
+  "m": [
+   "vor langer Zeit"
+  ],
+  "x": "⟦Früher⟧ gab es noch keine Handys.",
+  "sil": "frü-her",
+  "fam": [
+   "früh"
+  ]
+ },
+ {
+  "w": "heute",
+  "m": [
+   "an diesem Tag"
+  ],
+  "x": "⟦Heute⟧ haben wir Sport in der Schule.",
+  "sil": "heu-te",
+  "fam": []
+ },
+ {
+  "w": "Steinzeit",
+  "m": [
+   "die sehr alte Zeit, als Menschen Werkzeug aus Stein machten"
+  ],
+  "x": "In der ⟦Steinzeit⟧ lebten die Menschen in Höhlen.",
+  "sil": "Stein-zeit",
+  "fam": [
+   "Stein",
+   "Zeit"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Ritter",
+  "m": [
+   "ein Kämpfer von früher mit Schwert und Pferd"
+  ],
+  "x": "Der ⟦Ritter⟧ reitet zur Burg.",
+  "sil": "Rit-ter",
+  "fam": []
+ },
+ {
+  "w": "kreisen",
+  "m": [
+   "sich rund um etwas bewegen"
+  ],
+  "x": "Der Vogel ⟦kreist⟧ über dem Feld.",
+  "sil": "krei-sen",
+  "fam": [
+   "Kreis"
+  ]
+ },
+ {
+  "w": "einkreisen",
+  "m": [
+   "einen Kreis um etwas malen"
+  ],
+  "x": "⟦Kreise⟧ das richtige Wort ein.",
+  "sil": "ein-krei-sen",
+  "fam": [
+   "Kreis",
+   "kreisen"
+  ]
+ },
+ {
+  "w": "unterstreichen",
+  "m": [
+   "einen Strich unter ein Wort machen"
+  ],
+  "x": "⟦Unterstreiche⟧ die Namen mit einem roten Stift.",
+  "sil": "un-ter-strei-chen",
+  "fam": [
+   "Strich",
+   "Unterstreichung"
+  ]
+ },
+ {
+  "w": "markieren",
+  "m": [
+   "mit einem Strich oder einer Farbe zeigen, was wichtig ist"
+  ],
+  "x": "Ich ⟦markiere⟧ die wichtigen Wörter gelb.",
+  "sil": "mar-kie-ren",
+  "fam": [
+   "Marker"
+  ]
+ },
+ {
+  "w": "verbinden",
+  "m": [
+   "zwei Dinge zusammenbringen, oder einen Verband um eine Wunde machen"
+  ],
+  "x": "⟦Verbinde⟧ die Bilder mit den passenden Wörtern.",
+  "sil": "ver-bin-den",
+  "fam": [
+   "Verband"
+  ]
+ },
+ {
+  "w": "ergänzen",
+  "m": [
+   "schreiben, was noch fehlt"
+  ],
+  "x": "⟦Ergänze⟧ den Satz mit dem richtigen Wort.",
+  "sil": "er-gän-zen",
+  "fam": [
+   "ganz"
+  ],
+  "tip": "Mit ä, denn es kommt von ganz."
+ },
+ {
+  "w": "einsetzen",
+  "m": [
+   "ein Wort in eine Lücke schreiben"
+  ],
+  "x": "⟦Setze⟧ die fehlenden Wörter in den Text ein.",
+  "sil": "ein-set-zen",
+  "fam": [
+   "setzen",
+   "Einsatz"
+  ]
+ },
+ {
+  "w": "ankreuzen",
+  "m": [
+   "ein Kreuz an die richtige Stelle machen"
+  ],
+  "x": "Du musst die richtige Antwort ⟦ankreuzen⟧.",
+  "sil": "an-kreu-zen",
+  "fam": [
+   "Kreuz"
+  ]
+ },
+ {
+  "w": "ausmalen",
+  "m": [
+   "ein Bild mit Farben füllen"
+  ],
+  "x": "Ich ⟦male⟧ das Bild mit bunten Stiften aus.",
+  "sil": "aus-ma-len",
+  "fam": [
+   "malen",
+   "Maler"
+  ]
+ },
+ {
+  "w": "anmalen",
+  "m": [
+   "etwas mit Farbe bunt machen"
+  ],
+  "x": "Wir ⟦malen⟧ die Kiste blau ⟦an⟧.",
+  "sil": "an-ma-len",
+  "fam": [
+   "malen",
+   "Farbe"
+  ]
+ },
+ {
+  "w": "abschreiben",
+  "m": [
+   "einen Text genau noch einmal aufschreiben"
+  ],
+  "x": "Ich ⟦schreibe⟧ den Satz von der Tafel ⟦ab⟧.",
+  "sil": "ab-schrei-ben",
+  "fam": [
+   "schreiben",
+   "Abschrift"
+  ]
+ },
+ {
+  "w": "aufschreiben",
+  "m": [
+   "mit einem Stift schreiben, damit man es nicht vergisst"
+  ],
+  "x": "Ich ⟦schreibe⟧ meine Hausaufgaben ⟦auf⟧.",
+  "sil": "auf-schrei-ben",
+  "fam": [
+   "schreiben"
+  ]
+ },
+ {
+  "w": "ordnen",
+  "m": [
+   "Dinge in die richtige Folge legen"
+  ],
+  "x": "Wir ⟦ordnen⟧ die Zahlen von klein nach groß.",
+  "sil": "ord-nen",
+  "fam": [
+   "Ordnung",
+   "ordentlich"
+  ]
+ },
+ {
+  "w": "zuordnen",
+  "m": [
+   "etwas zu dem Passenden legen"
+  ],
+  "x": "⟦Ordne⟧ jedem Tier sein Bild zu.",
+  "sil": "zu-ord-nen",
+  "fam": [
+   "ordnen",
+   "Zuordnung"
+  ]
+ },
+ {
+  "w": "sortieren",
+  "m": [
+   "Dinge nach Farbe, Größe oder Art in Gruppen legen"
+  ],
+  "x": "Wir ⟦sortieren⟧ die Stifte nach Farben.",
+  "sil": "sor-tie-ren",
+  "fam": [
+   "Sortierung"
+  ]
+ },
+ {
+  "w": "nummerieren",
+  "m": [
+   "Zahlen zu Dingen schreiben, eins, zwei, drei"
+  ],
+  "x": "Wir ⟦nummerieren⟧ die Seiten im Heft.",
+  "sil": "num-me-rie-ren",
+  "fam": [
+   "Nummer"
+  ]
+ },
+ {
+  "w": "begründen",
+  "m": [
+   "sagen, warum etwas so ist"
+  ],
+  "x": "⟦Begründe⟧ deine Antwort mit einem Satz.",
+  "sil": "be-grün-den",
+  "fam": [
+   "Grund"
+  ]
+ },
+ {
+  "w": "beschreiben",
+  "m": [
+   "mit Worten sagen, wie etwas aussieht"
+  ],
+  "x": "Kannst du dein Zimmer ⟦beschreiben⟧?",
+  "sil": "be-schrei-ben",
+  "fam": [
+   "schreiben",
+   "Beschreibung"
+  ]
+ },
+ {
+  "w": "beschriften",
+  "m": [
+   "etwas mit Wörtern oder Namen versehen"
+  ],
+  "x": "Wir ⟦beschriften⟧ die Bilder mit den Namen.",
+  "sil": "be-schrif-ten",
+  "fam": [
+   "Schrift",
+   "schreiben"
+  ]
+ },
+ {
+  "w": "zeichnen",
+  "m": [
+   "mit einem Stift ein Bild machen"
+  ],
+  "x": "Ich ⟦zeichne⟧ gern Tiere.",
+  "sil": "zeich-nen",
+  "fam": [
+   "Zeichnung",
+   "Zeichner"
+  ]
+ },
+ {
+  "w": "ausschneiden",
+  "m": [
+   "mit der Schere eine Form aus Papier machen"
+  ],
+  "x": "Ich ⟦schneide⟧ das Bild sorgfältig ⟦aus⟧.",
+  "sil": "aus-schnei-den",
+  "fam": [
+   "schneiden",
+   "Schere"
+  ]
+ },
+ {
+  "w": "aufkleben",
+  "m": [
+   "etwas mit Klebstoff auf Papier machen, damit es hält"
+  ],
+  "x": "Ich ⟦klebe⟧ das Foto ins Heft ⟦auf⟧.",
+  "sil": "auf-kle-ben",
+  "fam": [
+   "kleben",
+   "Kleber"
+  ]
+ },
+ {
+  "w": "falten",
+  "m": [
+   "Papier so umlegen, dass es doppelt liegt"
+  ],
+  "x": "Wir ⟦falten⟧ ein Papierschiff.",
+  "sil": "fal-ten",
+  "fam": [
+   "Falte"
+  ]
+ },
+ {
+  "w": "nachlesen",
+  "m": [
+   "noch einmal lesen, um etwas zu finden"
+  ],
+  "x": "Du kannst die Antwort im Text ⟦nachlesen⟧.",
+  "sil": "nach-le-sen",
+  "fam": [
+   "lesen"
+  ]
+ },
+ {
+  "w": "nachschlagen",
+  "m": [
+   "in einem Buch suchen, was ein Wort heißt"
+  ],
+  "x": "Ich ⟦schlage⟧ das Wort im Wörterbuch ⟦nach⟧.",
+  "sil": "nach-schla-gen",
+  "fam": [
+   "schlagen",
+   "Nachschlagewerk"
+  ]
+ },
+ {
+  "w": "überprüfen",
+  "m": [
+   "noch einmal ansehen, ob alles stimmt"
+  ],
+  "x": "Ich ⟦überprüfe⟧ meine Rechnung noch einmal.",
+  "sil": "ü-ber-prü-fen",
+  "fam": [
+   "prüfen",
+   "Prüfung"
+  ]
+ },
+ {
+  "w": "kontrollieren",
+  "m": [
+   "nachsehen, ob alles richtig ist"
+  ],
+  "x": "Die Lehrerin ⟦kontrolliert⟧ unsere Hausaufgaben.",
+  "sil": "kon-trol-lie-ren",
+  "fam": [
+   "Kontrolle"
+  ]
+ },
+ {
+  "w": "korrigieren",
+  "m": [
+   "einen Fehler besser machen"
+  ],
+  "x": "Ich ⟦korrigiere⟧ meine Fehler mit dem Stift.",
+  "sil": "kor-ri-gie-ren",
+  "fam": [
+   "Korrektur"
+  ]
+ },
+ {
+  "w": "besprechen",
+  "m": [
+   "zusammen über etwas reden"
+  ],
+  "x": "Wir ⟦besprechen⟧ die Aufgabe in der Gruppe.",
+  "sil": "be-spre-chen",
+  "fam": [
+   "sprechen",
+   "Besprechung"
+  ]
+ },
+ {
+  "w": "notieren",
+  "m": [
+   "kurz aufschreiben"
+  ],
+  "x": "Ich ⟦notiere⟧ mir die Hausaufgaben.",
+  "sil": "no-tie-ren",
+  "fam": [
+   "Notiz"
+  ]
+ },
+ {
+  "w": "berechnen",
+  "m": [
+   "mit Zahlen die Antwort finden"
+  ],
+  "x": "Wir ⟦berechnen⟧ die Summe der Zahlen.",
+  "sil": "be-rech-nen",
+  "fam": [
+   "rechnen"
+  ]
+ },
+ {
+  "w": "lösen",
+  "m": [
+   "die Antwort auf eine Aufgabe finden"
+  ],
+  "x": "Ich kann die Aufgabe allein ⟦lösen⟧.",
+  "sil": "lö-sen",
+  "fam": [
+   "Lösung",
+   "auflösen"
+  ]
+ },
+ {
+  "w": "übertragen",
+  "m": [
+   "etwas von einem Ort an einen anderen schreiben oder bringen"
+  ],
+  "x": "Ich ⟦übertrage⟧ die Zahlen ins Heft.",
+  "sil": "ü-ber-tra-gen",
+  "fam": [
+   "tragen",
+   "Übertragung"
+  ]
+ },
+ {
+  "w": "fortsetzen",
+  "m": [
+   "weitermachen, wo man aufgehört hat"
+  ],
+  "x": "Nach der Pause ⟦setzen⟧ wir die Arbeit ⟦fort⟧.",
+  "sil": "fort-set-zen",
+  "fam": [
+   "Fortsetzung",
+   "setzen"
+  ]
+ },
+ {
+  "w": "Arbeitsblatt",
+  "m": [
+   "ein Blatt Papier mit Aufgaben"
+  ],
+  "x": "Wir bekommen ein ⟦Arbeitsblatt⟧ in Mathe.",
+  "sil": "Ar-beits-blatt",
+  "fam": [
+   "Arbeit",
+   "Blatt"
+  ]
+ },
+ {
+  "w": "Heft",
+  "m": [
+   "ein dünnes Buch mit leeren Seiten zum Schreiben"
+  ],
+  "x": "Ich schreibe die Wörter in mein ⟦Heft⟧.",
+  "sil": "Heft",
+  "fam": [
+   "Schulheft"
+  ]
+ },
+ {
+  "w": "Mappe",
+  "m": [
+   "ein Umschlag für Blätter"
+  ],
+  "x": "Die Blätter kommen in die ⟦Mappe⟧.",
+  "sil": "Map-pe",
+  "fam": [
+   "Federmappe"
+  ]
+ },
+ {
+  "w": "Zeile",
+  "m": [
+   "eine Reihe von Wörtern in einem Text"
+  ],
+  "x": "Lies die erste ⟦Zeile⟧ vor.",
+  "sil": "Zei-le",
+  "fam": []
+ },
+ {
+  "w": "Spalte",
+  "m": [
+   "ein Streifen von oben nach unten in einer Tabelle"
+  ],
+  "x": "Schreibe die Zahl in die zweite ⟦Spalte⟧.",
+  "sil": "Spal-te",
+  "fam": []
+ },
+ {
+  "w": "Lücke",
+  "m": [
+   "eine Stelle, an der etwas fehlt"
+  ],
+  "x": "Im Text ist eine ⟦Lücke⟧.",
+  "sil": "Lü-cke",
+  "fam": []
+ },
+ {
+  "w": "Silbe",
+  "m": [
+   "ein Stück von einem Wort, bei dem man einmal klatscht"
+  ],
+  "x": "Das Wort Ba-na-ne hat drei ⟦Silben⟧.",
+  "sil": "Sil-be",
+  "fam": []
+ },
+ {
+  "w": "Buchstabe",
+  "m": [
+   "ein Zeichen, aus dem man Wörter schreibt"
+  ],
+  "x": "Das Wort Hund hat vier ⟦Buchstaben⟧.",
+  "sil": "Buch-sta-be",
+  "fam": [
+   "Buch",
+   "buchstabieren"
+  ]
+ },
+ {
+  "w": "Vokal",
+  "m": [
+   "ein Buchstabe wie a, e, i, o oder u"
+  ],
+  "x": "Das A ist ein ⟦Vokal⟧.",
+  "sil": "Vo-kal",
+  "fam": []
+ },
+ {
+  "w": "Konsonant",
+  "m": [
+   "ein Buchstabe, der kein Vokal ist"
+  ],
+  "x": "Das B ist ein ⟦Konsonant⟧.",
+  "sil": "Kon-so-nant",
+  "fam": []
+ },
+ {
+  "w": "Nomen",
+  "m": [
+   "ein Wort für Menschen, Tiere, Dinge"
+  ],
+  "x": "Hund ist ein ⟦Nomen⟧, man schreibt es groß.",
+  "sil": "No-men",
+  "fam": []
+ },
+ {
+  "w": "Verb",
+  "m": [
+   "ein Wort, das sagt, was jemand tut"
+  ],
+  "x": "Laufen ist ein ⟦Verb⟧.",
+  "sil": "Verb",
+  "fam": []
+ },
+ {
+  "w": "Adjektiv",
+  "m": [
+   "ein Wort, das sagt, wie etwas ist"
+  ],
+  "x": "Groß ist ein ⟦Adjektiv⟧.",
+  "sil": "Ad-jek-tiv",
+  "fam": []
+ },
+ {
+  "w": "Artikel",
+  "m": [
+   "das kleine Wort vor einem Nomen: der, die oder das"
+  ],
+  "x": "Vor dem Nomen steht der ⟦Artikel⟧.",
+  "sil": "Ar-ti-kel",
+  "fam": []
+ },
+ {
+  "w": "Einzahl",
+  "m": [
+   "ein Wort, wenn es nur eines von etwas gibt"
+  ],
+  "x": "Der Hund ist die ⟦Einzahl⟧, die Hunde ist die Mehrzahl.",
+  "sil": "Ein-zahl",
+  "fam": [
+   "Ein",
+   "Zahl"
+  ]
+ },
+ {
+  "w": "Mehrzahl",
+  "m": [
+   "ein Wort, wenn es mehr als eines gibt"
+  ],
+  "x": "Die ⟦Mehrzahl⟧ von Kind ist Kinder.",
+  "sil": "Mehr-zahl",
+  "fam": [
+   "mehr",
+   "Zahl"
+  ]
+ },
+ {
+  "w": "Satzzeichen",
+  "m": [
+   "ein Zeichen am Ende oder im Satz, zum Beispiel Punkt"
+  ],
+  "x": "Ein Punkt ist ein ⟦Satzzeichen⟧.",
+  "sil": "Satz-zei-chen",
+  "fam": [
+   "Satz",
+   "Zeichen"
+  ]
+ },
+ {
+  "w": "Komma",
+  "m": [
+   "ein kleiner Strich im Satz, der eine kurze Pause zeigt"
+  ],
+  "x": "Vor „aber“ steht ein ⟦Komma⟧.",
+  "sil": "Kom-ma",
+  "fam": []
+ },
+ {
+  "w": "Fragezeichen",
+  "m": [
+   "das Zeichen am Ende einer Frage"
+  ],
+  "x": "Nach einer Frage steht ein ⟦Fragezeichen⟧.",
+  "sil": "Fra-ge-zei-chen",
+  "fam": [
+   "Frage",
+   "Zeichen"
+  ]
+ },
+ {
+  "w": "Ausrufezeichen",
+  "m": [
+   "das Zeichen nach einem Ruf oder Befehl"
+  ],
+  "x": "Nach „Achtung“ steht ein ⟦Ausrufezeichen⟧.",
+  "sil": "Aus-ru-fe-zei-chen",
+  "fam": [
+   "rufen",
+   "Zeichen"
+  ]
+ },
+ {
+  "w": "Wörterbuch",
+  "m": [
+   "ein Buch, in dem man Wörter suchen kann"
+  ],
+  "x": "Im ⟦Wörterbuch⟧ steht, wie man ein Wort schreibt.",
+  "sil": "Wör-ter-buch",
+  "fam": [
+   "Wort",
+   "Buch"
+  ]
+ },
+ {
+  "w": "Partner",
+  "m": [
+   "jemand, mit dem man zusammen etwas macht"
+  ],
+  "x": "Mein ⟦Partner⟧ und ich lesen den Text zusammen.",
+  "sil": "Part-ner",
+  "fam": [
+   "Partnerin"
+  ]
+ },
+ {
+  "w": "Partnerin",
+  "m": [
+   "ein Mädchen oder eine Frau, mit der man zusammen etwas macht"
+  ],
+  "x": "Meine ⟦Partnerin⟧ hilft mir bei der Aufgabe.",
+  "sil": "Part-ne-rin",
+  "fam": [
+   "Partner"
+  ]
+ },
+ {
+  "w": "Gruppe",
+  "m": [
+   "mehrere Leute oder Dinge, die zusammen sind"
+  ],
+  "x": "Wir arbeiten in einer ⟦Gruppe⟧.",
+  "sil": "Grup-pe",
+  "fam": []
+ },
+ {
+  "w": "Pause",
+  "m": [
+   "Zeit, in der man nicht arbeitet"
+  ],
+  "x": "In der ⟦Pause⟧ spielen wir Fußball.",
+  "sil": "Pau-se",
+  "fam": [
+   "Hofpause",
+   "pausieren"
+  ]
+ },
+ {
+  "w": "Hausaufgabe",
+  "m": [
+   "eine Aufgabe, die man zu Hause macht"
+  ],
+  "x": "Ich mache zuerst meine ⟦Hausaufgabe⟧.",
+  "sil": "Haus-auf-ga-be",
+  "fam": [
+   "Haus",
+   "Aufgabe"
+  ]
+ },
+ {
+  "w": "Federmappe",
+  "m": [
+   "darin sind Stifte und Radiergummi"
+  ],
+  "x": "Meine Stifte sind in der ⟦Federmappe⟧.",
+  "sil": "Fe-der-map-pe",
+  "fam": [
+   "Feder",
+   "Mappe"
+  ]
+ },
+ {
+  "w": "Radiergummi",
+  "m": [
+   "damit macht man Fehler im Heft weg"
+  ],
+  "x": "Ich nehme den ⟦Radiergummi⟧ und radiere den Fehler aus.",
+  "sil": "Ra-dier-gum-mi",
+  "fam": [
+   "radieren",
+   "Gummi"
+  ]
+ },
+ {
+  "w": "Spitzer",
+  "m": [
+   "damit wird der Bleistift wieder scharf"
+  ],
+  "x": "Mein Bleistift ist stumpf, ich brauche den ⟦Spitzer⟧.",
+  "sil": "Spit-zer",
+  "fam": [
+   "spitz"
+  ]
+ },
+ {
+  "w": "Bleistift",
+  "m": [
+   "ein Stift aus Holz zum Schreiben und Zeichnen"
+  ],
+  "x": "Ich schreibe mit dem ⟦Bleistift⟧.",
+  "sil": "Blei-stift",
+  "fam": [
+   "Blei",
+   "Stift"
+  ]
+ },
+ {
+  "w": "Kleber",
+  "m": [
+   "etwas, das Papier zusammenhält"
+  ],
+  "x": "Ich brauche ⟦Kleber⟧ für mein Bild.",
+  "sil": "Kle-ber",
+  "fam": [
+   "kleben",
+   "aufkleben"
+  ]
+ },
+ {
+  "w": "Ranzen",
+  "m": [
+   "die Tasche für die Schule, die man auf dem Rücken trägt"
+  ],
+  "x": "Meine Bücher sind im ⟦Ranzen⟧.",
+  "sil": "Ran-zen",
+  "fam": [
+   "Schulranzen"
+  ]
+ },
+ {
+  "w": "Lehrer",
+  "m": [
+   "ein Mann, der Kinder in der Schule unterrichtet"
+  ],
+  "x": "Unser ⟦Lehrer⟧ liest uns eine Geschichte vor.",
+  "sil": "Leh-rer",
+  "fam": [
+   "Lehrerin",
+   "lehren"
+  ]
+ },
+ {
+  "w": "Lehrerin",
+  "m": [
+   "eine Frau, die Kinder in der Schule unterrichtet"
+  ],
+  "x": "Unsere ⟦Lehrerin⟧ erklärt die Aufgabe.",
+  "sil": "Leh-re-rin",
+  "fam": [
+   "Lehrer",
+   "lehren"
+  ]
+ },
+ {
+  "w": "Rennwagen",
+  "m": [
+   "ein sehr schnelles Auto für Rennen"
+  ],
+  "x": "Der ⟦Rennwagen⟧ fährt über die Ziellinie.",
+  "sil": "Renn-wa-gen",
+  "fam": [
+   "Rennen",
+   "Wagen"
+  ]
+ },
+ {
+  "w": "Rennen",
+  "m": [
+   "ein Wettlauf, bei dem man am schnellsten sein will"
+  ],
+  "x": "Wer gewinnt das ⟦Rennen⟧?",
+  "sil": "Ren-nen",
+  "fam": [
+   "rennen",
+   "Rennwagen"
+  ]
+ },
+ {
+  "w": "Rennstrecke",
+  "m": [
+   "die Bahn, auf der Rennen gefahren werden"
+  ],
+  "x": "Die Autos fahren auf der ⟦Rennstrecke⟧.",
+  "sil": "Renn-stre-cke",
+  "fam": [
+   "Rennen",
+   "Strecke"
+  ]
+ },
+ {
+  "w": "Kurve",
+  "m": [
+   "eine Stelle, an der der Weg nicht gerade ist"
+  ],
+  "x": "Das Auto fährt langsam in die ⟦Kurve⟧.",
+  "sil": "Kur-ve",
+  "fam": []
+ },
+ {
+  "w": "Runde",
+  "m": [
+   "ein ganzer Weg, der wieder am Anfang endet"
+  ],
+  "x": "Wir laufen drei ⟦Runden⟧ um den Platz.",
+  "sil": "Run-de",
+  "fam": [
+   "rund"
+  ]
+ },
+ {
+  "w": "Start",
+  "m": [
+   "der Anfang eines Rennens"
+  ],
+  "x": "Beim ⟦Start⟧ laufen alle los.",
+  "sil": "Start",
+  "fam": [
+   "starten"
+  ]
+ },
+ {
+  "w": "Ziel",
+  "m": [
+   "der Ort, wo man ankommen will"
+  ],
+  "x": "Ich bin als Erster im ⟦Ziel⟧.",
+  "sil": "Ziel",
+  "fam": [
+   "zielen",
+   "Ziellinie"
+  ]
+ },
+ {
+  "w": "Boxenstopp",
+  "m": [
+   "ein kurzer Halt, bei dem das Rennauto neue Reifen bekommt"
+  ],
+  "x": "Beim ⟦Boxenstopp⟧ bekommt das Auto neue Reifen.",
+  "sil": "Bo-xen-stopp",
+  "fam": [
+   "Box"
+  ]
+ },
+ {
+  "w": "Box",
+  "m": [
+   "eine Kiste oder ein kleiner Raum"
+  ],
+  "x": "Das Auto steht in der ⟦Box⟧.",
+  "sil": "Box",
+  "fam": []
+ },
+ {
+  "w": "Reifen",
+  "m": [
+   "der Teil vom Rad, der auf der Straße rollt"
+  ],
+  "x": "Mein Fahrrad hat einen platten ⟦Reifen⟧.",
+  "sil": "Rei-fen",
+  "fam": [
+   "Autoreifen"
+  ]
+ },
+ {
+  "w": "Motor",
+  "m": [
+   "die Maschine, die das Auto fahren lässt"
+  ],
+  "x": "Der ⟦Motor⟧ ist ganz schön laut.",
+  "sil": "Mo-tor",
+  "fam": [
+   "Motorrad",
+   "Motorboot"
+  ]
+ },
+ {
+  "w": "Lenkrad",
+  "m": [
+   "das Rad, mit dem man ein Auto lenkt"
+  ],
+  "x": "Der Fahrer hält das ⟦Lenkrad⟧ fest.",
+  "sil": "Lenk-rad",
+  "fam": [
+   "lenken",
+   "Rad"
+  ]
+ },
+ {
+  "w": "Fahrer",
+  "m": [
+   "ein Mann, der ein Auto oder einen Bus fährt"
+  ],
+  "x": "Der ⟦Fahrer⟧ hält an der Haltestelle.",
+  "sil": "Fah-rer",
+  "fam": [
+   "fahren",
+   "Fahrerin"
+  ]
+ },
+ {
+  "w": "Fahrerin",
+  "m": [
+   "eine Frau, die ein Auto oder einen Bus fährt"
+  ],
+  "x": "Die ⟦Fahrerin⟧ des Busses lächelt uns an.",
+  "sil": "Fah-re-rin",
+  "fam": [
+   "fahren",
+   "Fahrer"
+  ]
+ },
+ {
+  "w": "Team",
+  "m": [
+   "Leute, die gemeinsam etwas schaffen wollen"
+  ],
+  "x": "Unser ⟦Team⟧ hat das Spiel gewonnen.",
+  "sil": "Team",
+  "fam": [
+   "Mannschaft"
+  ]
+ },
+ {
+  "w": "Pokal",
+  "m": [
+   "ein Preis für den Gewinner"
+  ],
+  "x": "Die Siegerin hält den ⟦Pokal⟧ hoch.",
+  "sil": "Po-kal",
+  "fam": []
+ },
+ {
+  "w": "Sieger",
+  "m": [
+   "jemand, der gewonnen hat"
+  ],
+  "x": "Der ⟦Sieger⟧ bekommt einen Pokal.",
+  "sil": "Sie-ger",
+  "fam": [
+   "Sieg",
+   "siegen"
+  ]
+ },
+ {
+  "w": "Siegerin",
+  "m": [
+   "ein Mädchen oder eine Frau, die gewonnen hat"
+  ],
+  "x": "Die ⟦Siegerin⟧ freut sich riesig.",
+  "sil": "Sie-ge-rin",
+  "fam": [
+   "Sieg",
+   "siegen"
+  ]
+ },
+ {
+  "w": "Podest",
+  "m": [
+   "eine Stufe, auf der die Besten stehen"
+  ],
+  "x": "Die drei Besten stehen auf dem ⟦Podest⟧.",
+  "sil": "Po-dest",
+  "fam": []
+ },
+ {
+  "w": "überholen",
+  "m": [
+   "schneller sein und vorbeikommen"
+  ],
+  "x": "Das rote Auto ⟦überholt⟧ das blaue.",
+  "sil": "ü-ber-ho-len",
+  "fam": []
+ },
+ {
+  "w": "bremsen",
+  "m": [
+   "langsamer werden oder anhalten"
+  ],
+  "x": "Ich ⟦bremse⟧ mit dem Fahrrad vor der Kreuzung.",
+  "sil": "brem-sen",
+  "fam": [
+   "Bremse"
+  ]
+ },
+ {
+  "w": "beschleunigen",
+  "m": [
+   "schneller werden"
+  ],
+  "x": "Das Auto ⟦beschleunigt⟧ auf der Geraden.",
+  "sil": "be-schleu-ni-gen",
+  "fam": [
+   "schnell",
+   "Beschleunigung"
+  ]
+ },
+ {
+  "w": "Geschwindigkeit",
+  "m": [
+   "wie schnell etwas ist"
+  ],
+  "x": "Das Auto fährt mit hoher ⟦Geschwindigkeit⟧.",
+  "sil": "Ge-schwin-dig-keit",
+  "fam": [
+   "schnell"
+  ]
+ },
+ {
+  "w": "Tank",
+  "m": [
+   "darin ist das Benzin für ein Auto"
+  ],
+  "x": "Der ⟦Tank⟧ ist fast leer.",
+  "sil": "Tank",
+  "fam": [
+   "tanken"
+  ]
+ },
+ {
+  "w": "Benzin",
+  "m": [
+   "damit fährt ein Auto"
+  ],
+  "x": "Das Auto braucht neues ⟦Benzin⟧.",
+  "sil": "Ben-zin",
+  "fam": [
+   "tanken"
+  ]
+ },
+ {
+  "w": "Flügel",
+  "m": [
+   "damit fliegen Vögel und Flugzeuge"
+  ],
+  "x": "Der Vogel breitet die ⟦Flügel⟧ aus.",
+  "sil": "Flü-gel",
+  "fam": [
+   "fliegen",
+   "Flugzeug"
+  ]
+ },
+ {
+  "w": "Flugzeug",
+  "m": [
+   "ein Fahrzeug, das in der Luft fliegt"
+  ],
+  "x": "Das ⟦Flugzeug⟧ fliegt hoch über den Wolken.",
+  "sil": "Flug-zeug",
+  "fam": [
+   "fliegen",
+   "Flughafen"
+  ]
+ },
+ {
+  "w": "Flughafen",
+  "m": [
+   "der Ort, wo Flugzeuge starten und landen"
+  ],
+  "x": "Wir fahren zum ⟦Flughafen⟧.",
+  "sil": "Flug-ha-fen",
+  "fam": [
+   "fliegen",
+   "Flugzeug"
+  ]
+ },
+ {
+  "w": "Pilot",
+  "m": [
+   "ein Mann, der ein Flugzeug steuert"
+  ],
+  "x": "Der ⟦Pilot⟧ sitzt im Cockpit.",
+  "sil": "Pi-lot",
+  "fam": [
+   "Pilotin"
+  ]
+ },
+ {
+  "w": "Pilotin",
+  "m": [
+   "eine Frau, die ein Flugzeug steuert"
+  ],
+  "x": "Die ⟦Pilotin⟧ begrüßt die Fluggäste.",
+  "sil": "Pi-lo-tin",
+  "fam": [
+   "Pilot"
+  ]
+ },
+ {
+  "w": "Cockpit",
+  "m": [
+   "der Raum im Flugzeug, in dem der Pilot sitzt"
+  ],
+  "x": "Im ⟦Cockpit⟧ gibt es viele Knöpfe.",
+  "sil": "Cock-pit",
+  "fam": [
+   "Pilot"
+  ]
+ },
+ {
+  "w": "Kapitän",
+  "m": [
+   "der Chef auf einem Schiff"
+  ],
+  "x": "Der ⟦Kapitän⟧ steht auf der Brücke des Schiffes.",
+  "sil": "Ka-pi-tän",
+  "fam": [
+   "Schiff"
+  ]
+ },
+ {
+  "w": "Tower",
+  "m": [
+   "der hohe Turm am Flughafen, von dem aus man die Flugzeuge lenkt"
+  ],
+  "x": "Vom ⟦Tower⟧ aus sieht man die ganze Landebahn.",
+  "sil": "To-wer",
+  "fam": [
+   "Flughafen"
+  ]
+ },
+ {
+  "w": "Startbahn",
+  "m": [
+   "die lange Straße für Flugzeuge, auf der sie losfahren"
+  ],
+  "x": "Das Flugzeug rollt über die ⟦Startbahn⟧.",
+  "sil": "Start-bahn",
+  "fam": [
+   "starten"
+  ]
+ },
+ {
+  "w": "Landebahn",
+  "m": [
+   "die lange Straße für Flugzeuge, auf der sie wieder ankommen"
+  ],
+  "x": "Das Flugzeug setzt auf der ⟦Landebahn⟧ auf.",
+  "sil": "Lan-de-bahn",
+  "fam": [
+   "landen"
+  ]
+ },
+ {
+  "w": "starten",
+  "m": [
+   "anfangen zu fahren oder zu fliegen"
+  ],
+  "x": "Das Flugzeug ⟦startet⟧ in einer Minute.",
+  "sil": "star-ten",
+  "fam": [
+   "Start"
+  ]
+ },
+ {
+  "w": "landen",
+  "m": [
+   "aus der Luft wieder auf den Boden kommen"
+  ],
+  "x": "Das Flugzeug ⟦landet⟧ sicher.",
+  "sil": "lan-den",
+  "fam": [
+   "Landebahn",
+   "Landung"
+  ]
+ },
+ {
+  "w": "Triebwerk",
+  "m": [
+   "die Maschine, die ein Flugzeug fliegen lässt"
+  ],
+  "x": "Das ⟦Triebwerk⟧ ist unter dem Flügel.",
+  "sil": "Trieb-werk",
+  "fam": []
+ },
+ {
+  "w": "Fahrwerk",
+  "m": [
+   "die Räder unter einem Flugzeug"
+  ],
+  "x": "Das ⟦Fahrwerk⟧ fährt nach dem Start in den Bauch.",
+  "sil": "Fahr-werk",
+  "fam": [
+   "fahren",
+   "Rad"
+  ]
+ },
+ {
+  "w": "Höhe",
+  "m": [
+   "wie weit etwas nach oben reicht"
+  ],
+  "x": "Das Flugzeug fliegt in großer ⟦Höhe⟧.",
+  "sil": "Hö-he",
+  "fam": [
+   "hoch"
+  ],
+  "tip": "Mit ö, denn es kommt von hoch."
+ },
+ {
+  "w": "Höhenmesser",
+  "m": [
+   "ein Gerät, das zeigt, wie hoch man ist"
+  ],
+  "x": "Der Pilot schaut auf den ⟦Höhenmesser⟧.",
+  "sil": "Hö-hen-mes-ser",
+  "fam": [
+   "Höhe",
+   "messen"
+  ]
+ },
+ {
+  "w": "Gepäck",
+  "m": [
+   "alle Taschen und Koffer auf einer Reise"
+  ],
+  "x": "Unser ⟦Gepäck⟧ ist schwer.",
+  "sil": "Ge-päck",
+  "fam": [
+   "Koffer",
+   "Reisegepäck"
+  ]
+ },
+ {
+  "w": "Ticket",
+  "m": [
+   "eine Karte, mit der man fahren, fliegen oder hineingehen darf"
+  ],
+  "x": "Ich zeige mein ⟦Ticket⟧ am Eingang.",
+  "sil": "Ti-cket",
+  "fam": [
+   "Fahrkarte"
+  ]
+ },
+ {
+  "w": "Pass",
+  "m": [
+   "ein Heft mit Foto, das man für Reisen in andere Länder braucht"
+  ],
+  "x": "Ich habe meinen ⟦Pass⟧ im Rucksack.",
+  "sil": "Pass",
+  "fam": [
+   "Reisepass"
+  ],
+  "tip": "Mit ss, denn der Vokal davor ist kurz."
+ },
+ {
+  "w": "Abflug",
+  "m": [
+   "der Moment, wenn ein Flugzeug losfliegt"
+  ],
+  "x": "Der ⟦Abflug⟧ ist um zehn Uhr.",
+  "sil": "Ab-flug",
+  "fam": [
+   "fliegen",
+   "Flug"
+  ],
+  "tip": "Am Ende ein g, denn man hört es in: die Abflüge."
+ },
+ {
+  "w": "Ankunft",
+  "m": [
+   "der Moment, wenn man irgendwo ankommt"
+  ],
+  "x": "Bei der ⟦Ankunft⟧ wartet Oma schon.",
+  "sil": "An-kunft",
+  "fam": [
+   "ankommen"
+  ]
+ },
+ {
+  "w": "Passagier",
+  "m": [
+   "jemand, der im Flugzeug oder Bus mit dabei ist"
+  ],
+  "x": "Jeder ⟦Passagier⟧ hat einen Sitzplatz.",
+  "sil": "Pas-sa-gier",
+  "fam": []
+ },
+ {
+  "w": "Sicherheitsgurt",
+  "m": [
+   "der Gurt im Auto, der dich schützt"
+  ],
+  "x": "Im Auto schnalle ich den ⟦Sicherheitsgurt⟧ an.",
+  "sil": "Si-cher-heits-gurt",
+  "fam": [
+   "sicher"
+  ]
+ },
+ {
+  "w": "anschnallen",
+  "m": [
+   "den Gurt im Auto zumachen"
+  ],
+  "x": "Ich ⟦schnalle⟧ mich im Auto immer ⟦an⟧.",
+  "sil": "an-schnal-len",
+  "fam": []
+ },
+ {
+  "w": "Turbulenz",
+  "m": [
+   "wenn das Flugzeug in der Luft wackelt"
+  ],
+  "x": "Bei der ⟦Turbulenz⟧ wackelt das Flugzeug.",
+  "sil": "Tur-bu-lenz",
+  "fam": []
+ },
+ {
+  "w": "Kurs",
+  "m": [
+   "die Richtung, in die man fährt oder fliegt"
+  ],
+  "x": "Das Schiff hält den ⟦Kurs⟧.",
+  "sil": "Kurs",
+  "fam": []
+ },
+ {
+  "w": "Tennis",
+  "m": [
+   "ein Spiel mit Schläger, Ball und Netz"
+  ],
+  "x": "Meine Schwester spielt gern ⟦Tennis⟧.",
+  "sil": "Ten-nis",
+  "fam": [
+   "Tennisball"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Schläger",
+  "m": [
+   "damit trifft man den Ball"
+  ],
+  "x": "Ich halte den ⟦Schläger⟧ fest in der Hand.",
+  "sil": "Schlä-ger",
+  "fam": [
+   "schlagen"
+  ],
+  "tip": "Mit ä, denn es kommt von schlagen."
+ },
+ {
+  "w": "Netz",
+  "m": [
+   "viele Fäden mit Löchern dazwischen"
+  ],
+  "x": "Der Ball fliegt über das ⟦Netz⟧.",
+  "sil": "Netz",
+  "fam": []
+ },
+ {
+  "w": "Aufschlag",
+  "m": [
+   "der erste Schlag beim Tennis"
+  ],
+  "x": "Mein ⟦Aufschlag⟧ geht ins Netz.",
+  "sil": "Auf-schlag",
+  "fam": [
+   "schlagen"
+  ],
+  "tip": "Am Ende ein g, denn man hört es in: die Aufschläge."
+ },
+ {
+  "w": "Match",
+  "m": [
+   "ein Spiel zwischen zwei Spielern oder Mannschaften"
+  ],
+  "x": "Das ⟦Match⟧ dauert eine Stunde.",
+  "sil": "Match",
+  "fam": [
+   "Spiel"
+  ]
+ },
+ {
+  "w": "Turnier",
+  "m": [
+   "viele Spiele an einem Tag, um den Besten zu finden"
+  ],
+  "x": "Wir machen beim ⟦Turnier⟧ mit.",
+  "sil": "Tur-nier",
+  "fam": []
+ },
+ {
+  "w": "Finale",
+  "m": [
+   "das letzte Spiel, in dem der Sieger feststeht"
+  ],
+  "x": "Im ⟦Finale⟧ spielen die zwei Besten.",
+  "sil": "Fi-na-le",
+  "fam": []
+ },
+ {
+  "w": "Gegner",
+  "m": [
+   "jemand, gegen den man spielt"
+  ],
+  "x": "Mein ⟦Gegner⟧ ist sehr stark.",
+  "sil": "Geg-ner",
+  "fam": [
+   "Gegnerin",
+   "gegen"
+  ]
+ },
+ {
+  "w": "Gegnerin",
+  "m": [
+   "ein Mädchen oder eine Frau, gegen die man spielt"
+  ],
+  "x": "Meine ⟦Gegnerin⟧ schlägt den Ball weit.",
+  "sil": "Geg-ne-rin",
+  "fam": [
+   "Gegner",
+   "gegen"
+  ]
+ },
+ {
+  "w": "Trainer",
+  "m": [
+   "ein Mann, der zeigt, wie man besser spielt"
+  ],
+  "x": "Der ⟦Trainer⟧ gibt uns Tipps.",
+  "sil": "Trai-ner",
+  "fam": [
+   "Trainerin",
+   "trainieren"
+  ]
+ },
+ {
+  "w": "Trainerin",
+  "m": [
+   "eine Frau, die zeigt, wie man besser spielt"
+  ],
+  "x": "Unsere ⟦Trainerin⟧ pfeift das Spiel an.",
+  "sil": "Trai-ne-rin",
+  "fam": [
+   "Trainer",
+   "trainieren"
+  ]
+ },
+ {
+  "w": "Vorhand",
+  "m": [
+   "ein Schlag mit der inneren Hand"
+  ],
+  "x": "Meine ⟦Vorhand⟧ ist stärker als meine Rückhand.",
+  "sil": "Vor-hand",
+  "fam": [
+   "Hand"
+  ]
+ },
+ {
+  "w": "Rückhand",
+  "m": [
+   "ein Schlag mit der anderen Seite der Hand"
+  ],
+  "x": "Die ⟦Rückhand⟧ ist schwer.",
+  "sil": "Rück-hand",
+  "fam": [
+   "Hand"
+  ]
+ },
+ {
+  "w": "Volley",
+  "m": [
+   "ein Schlag, bevor der Ball den Boden berührt"
+  ],
+  "x": "Er schlägt den Ball im ⟦Volley⟧ zurück.",
+  "sil": "Vol-ley",
+  "fam": []
+ },
+ {
+  "w": "zurückspielen",
+  "m": [
+   "den Ball wieder zu jemandem schießen oder schlagen"
+  ],
+  "x": "Ich ⟦spiele⟧ den Ball zu dir ⟦zurück⟧.",
+  "sil": "zu-rück-spie-len",
+  "fam": [
+   "spielen",
+   "zurück"
+  ]
+ },
+ {
+  "w": "Schiedsrichter",
+  "m": [
+   "ein Mann, der im Spiel auf die Regeln achtet"
+  ],
+  "x": "Der ⟦Schiedsrichter⟧ pfeift das Spiel an.",
+  "sil": "Schieds-rich-ter",
+  "fam": [
+   "Schiedsrichterin",
+   "Regel"
+  ]
+ },
+ {
+  "w": "Schiedsrichterin",
+  "m": [
+   "eine Frau, die im Spiel auf die Regeln achtet"
+  ],
+  "x": "Die ⟦Schiedsrichterin⟧ zeigt die gelbe Karte.",
+  "sil": "Schieds-rich-te-rin",
+  "fam": [
+   "Schiedsrichter",
+   "Regel"
+  ]
+ },
+ {
+  "w": "am",
+  "m": [
+   "zeigt, wo oder wann etwas ist"
+  ],
+  "x": "Wir treffen uns ⟦am⟧ Montag.",
+  "sil": "am",
+  "fam": []
+ },
+ {
+  "w": "im",
+  "m": [
+   "zeigt, dass etwas innen ist"
+  ],
+  "x": "Das Buch liegt ⟦im⟧ Ranzen.",
+  "sil": "im",
+  "fam": []
+ },
+ {
+  "w": "ins",
+  "m": [
+   "zeigt, wohin man geht, zum Beispiel hinein"
+  ],
+  "x": "Wir gehen ⟦ins⟧ Schwimmbad.",
+  "sil": "ins",
+  "fam": []
+ },
+ {
+  "w": "vom",
+  "m": [
+   "zeigt, woher etwas kommt"
+  ],
+  "x": "Ich komme gerade ⟦vom⟧ Sport.",
+  "sil": "vom",
+  "fam": []
+ },
+ {
+  "w": "zum",
+  "m": [
+   "zeigt, wohin man geht oder wozu etwas dient"
+  ],
+  "x": "Ich gehe ⟦zum⟧ Bäcker.",
+  "sil": "zum",
+  "fam": []
+ },
+ {
+  "w": "zur",
+  "m": [
+   "zeigt, wohin man geht"
+  ],
+  "x": "Wir gehen ⟦zur⟧ Schule.",
+  "sil": "zur",
+  "fam": []
+ },
+ {
+  "w": "beim",
+  "m": [
+   "zeigt, wo oder wobei etwas passiert"
+  ],
+  "x": "Ich helfe Papa ⟦beim⟧ Kochen.",
+  "sil": "beim",
+  "fam": []
+ },
+ {
+  "w": "alles",
+  "m": [
+   "jedes Ding, nichts fehlt"
+  ],
+  "x": "Ich habe ⟦alles⟧ in den Ranzen gepackt.",
+  "sil": "al-les",
+  "fam": [
+   "alle"
+  ]
+ },
+ {
+  "w": "jede",
+  "m": [
+   "alle einzeln, keiner fehlt"
+  ],
+  "x": "⟦Jede⟧ Schülerin bekommt ein Heft.",
+  "sil": "je-de",
+  "fam": [
+   "jeder"
+  ]
+ },
+ {
+  "w": "nächste",
+  "m": [
+   "der oder die direkt danach"
+  ],
+  "x": "Wer ist als ⟦Nächste⟧ dran?",
+  "sil": "nächs-te",
+  "fam": [
+   "nah"
+  ],
+  "tip": "Mit ä, denn es kommt von nah."
+ },
+ {
+  "w": "das",
+  "m": [
+   "ein Wort vor einem Nomen mit „das“"
+  ],
+  "x": "⟦Das⟧ Buch liegt auf dem Tisch.",
+  "sil": "das",
+  "fam": [],
+  "tip": "Mit s, denn man kann es durch dieses ersetzen."
+ },
+ {
+  "w": "den",
+  "m": [
+   "ein Wort vor einem Nomen mit „der“, wenn man etwas tut"
+  ],
+  "x": "Ich esse ⟦den⟧ Apfel.",
+  "sil": "den",
+  "fam": []
+ },
+ {
+  "w": "dem",
+  "m": [
+   "ein Wort vor einem Nomen, wenn man jemandem etwas gibt"
+  ],
+  "x": "Ich gebe ⟦dem⟧ Hund Wasser.",
+  "sil": "dem",
+  "fam": []
+ },
+ {
+  "w": "dass",
+  "m": [
+   "ein kleines Wort vor dem zweiten Teil eines Satzes"
+  ],
+  "x": "Ich weiß, ⟦dass⟧ du mein Freund bist.",
+  "sil": "dass",
+  "fam": [],
+  "tip": "Mit ss, denn man kann es nicht durch dieses ersetzen."
+ },
+ {
+  "w": "meinen",
+  "m": [
+   "denken oder sagen, was man glaubt"
+  ],
+  "x": "Was ⟦meinst⟧ du dazu?",
+  "sil": "mei-nen",
+  "fam": [
+   "Meinung"
+  ]
+ },
+ {
+  "w": "geben",
+  "m": [
+   "jemandem etwas reichen"
+  ],
+  "x": "Kannst du mir bitte den Stift ⟦geben⟧?",
+  "sil": "ge-ben",
+  "fam": [
+   "Gabe",
+   "Geschenk"
+  ]
+ },
+ {
+  "w": "tun",
+  "m": [
+   "etwas machen"
+  ],
+  "x": "Was ⟦tust⟧ du gerade?",
+  "sil": "tun",
+  "fam": [
+   "Tat"
+  ]
+ },
+ {
+  "w": "bitte",
+  "m": [
+   "ein höfliches Wort, wenn man etwas möchte"
+  ],
+  "x": "Gibst du mir ⟦bitte⟧ den Ball?",
+  "sil": "bit-te",
+  "fam": [
+   "bitten"
+  ]
+ },
+ {
+  "w": "Hab",
+  "skip": true
+ },
+ {
+  "w": "danke",
+  "m": [
+   "ein Wort, das man sagt, wenn man sich freut"
+  ],
+  "x": "⟦Danke⟧ für das schöne Geschenk!",
+  "sil": "dan-ke",
+  "fam": [
+   "Dank",
+   "bedanken"
+  ]
+ },
+ {
+  "w": "einfach",
+  "m": [
+   "nicht schwer"
+  ],
+  "x": "Die Aufgabe ist ganz ⟦einfach⟧.",
+  "sil": "ein-fach",
+  "fam": [
+   "Einfachheit"
+  ]
+ },
+ {
+  "w": "zeit",
+  "skip": true
+ },
+ {
+  "w": "Gott",
+  "skip": true
+ },
+ {
+  "w": "leid",
+  "m": [
+   "traurig, weil etwas schlecht ist"
+  ],
+  "x": "Es tut mir ⟦leid⟧, dass ich zu spät bin.",
+  "sil": "leid",
+  "fam": [
+   "Leid"
+  ]
+ },
+ {
+  "w": "na",
+  "m": [
+   "ein kleines Wort, das man am Anfang einer Frage sagt"
+  ],
+  "x": "⟦Na⟧, wie war dein Tag?",
+  "sil": "na",
+  "fam": []
+ },
+ {
+  "w": "Hallo",
+  "m": [
+   "ein Wort, mit dem man Leute begrüßt"
+  ],
+  "x": "Ich sage jeden Morgen ⟦Hallo⟧ zu meinen Freunden.",
+  "sil": "Hal-lo",
+  "fam": []
+ },
+ {
+  "w": "helfen",
+  "m": [
+   "jemandem etwas leichter machen"
+  ],
+  "x": "Ich ⟦helfe⟧ meiner Mama beim Tischdecken.",
+  "sil": "hel-fen",
+  "fam": [
+   "Hilfe",
+   "Helfer"
+  ]
+ },
+ {
+  "w": "los",
+  "m": [
+   "jetzt geht es an"
+  ],
+  "x": "Auf die Plätze, fertig, ⟦los⟧!",
+  "sil": "los",
+  "fam": [
+   "loslassen"
+  ]
+ },
+ {
+  "w": "Ware",
+  "m": [
+   "etwas, das man im Laden kaufen kann"
+  ],
+  "x": "Im Laden liegt viel frische ⟦Ware⟧.",
+  "sil": "Wa-re",
+  "fam": []
+ },
+ {
+  "w": "passieren",
+  "m": [
+   "geschehen"
+  ],
+  "x": "Was ist auf dem Schulhof ⟦passiert⟧?",
+  "sil": "pas-sie-ren",
+  "fam": [
+   "Passant"
+  ]
+ },
+ {
+  "w": "Leute",
+  "m": [
+   "viele Menschen"
+  ],
+  "x": "Auf dem Spielplatz sind viele ⟦Leute⟧.",
+  "sil": "Leu-te",
+  "fam": [
+   "Mensch"
+  ]
+ },
+ {
+  "w": "Ganzes",
+  "skip": true
+ },
+ {
+  "w": "Guter",
+  "m": [
+   "jemand, der nett und lieb ist"
+  ],
+  "x": "Im Märchen siegt am Ende der ⟦Gute⟧.",
+  "sil": "Gu-ter",
+  "fam": [
+   "gut"
+  ]
+ },
+ {
+  "w": "raus",
+  "m": [
+   "nach draußen"
+  ],
+  "x": "Wir gehen ⟦raus⟧ und spielen.",
+  "sil": "raus",
+  "fam": [
+   "heraus",
+   "hinaus"
+  ]
+ },
+ {
+  "w": "Gutes",
+  "m": [
+   "etwas Schönes"
+  ],
+  "x": "Ich wünsche dir viel ⟦Gutes⟧.",
+  "sil": "Gu-tes",
+  "fam": [
+   "gut"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Mach",
+  "skip": true
+ },
+ {
+  "w": "töten",
+  "skip": true
+ },
+ {
+  "w": "wieso",
+  "m": [
+   "eine Frage nach dem Grund"
+  ],
+  "x": "⟦Wieso⟧ kommst du zu spät?",
+  "sil": "wie-so",
+  "fam": [
+   "warum",
+   "weshalb"
+  ]
+ },
+ {
+  "w": "Sir",
+  "skip": true
+ },
+ {
+  "w": "lange",
+  "m": [
+   "für eine große Zeit"
+  ],
+  "x": "Ich habe ⟦lange⟧ geschlafen.",
+  "sil": "lan-ge",
+  "fam": [
+   "lang"
+  ]
+ },
+ {
+  "w": "her",
+  "m": [
+   "in meine Richtung"
+  ],
+  "x": "Komm ⟦her⟧ zu mir!",
+  "sil": "her",
+  "fam": [
+   "herkommen",
+   "hierher"
+  ]
+ },
+ {
+  "w": "weißen",
+  "m": [
+   "mit Farbe hell machen"
+  ],
+  "x": "Der Maler ⟦weißt⟧ die Wand.",
+  "sil": "wei-ßen",
+  "fam": []
+ },
+ {
+  "w": "sterben",
+  "m": [
+   "aufhören zu leben"
+  ],
+  "x": "Pflanzen ⟦sterben⟧, wenn sie kein Wasser bekommen.",
+  "sil": "ster-ben",
+  "fam": [
+   "tot"
+  ]
+ },
+ {
+  "w": "bekommen",
+  "m": [
+   "etwas erhalten"
+  ],
+  "x": "Ich ⟦bekomme⟧ ein Eis.",
+  "sil": "be-kom-men",
+  "fam": [
+   "kommen"
+  ]
+ },
+ {
+  "w": "owegehn",
+  "skip": true
+ },
+ {
+  "w": "davon",
+  "m": [
+   "von dort oder von dieser Sache weg"
+  ],
+  "x": "Er rennt schnell ⟦davon⟧.",
+  "sil": "da-von",
+  "fam": []
+ },
+ {
+  "w": "Problem",
+  "m": [
+   "eine schwierige Aufgabe, die man lösen muss"
+  ],
+  "x": "Wir finden zusammen eine Lösung für das ⟦Problem⟧.",
+  "sil": "Pro-blem",
+  "fam": [
+   "lösen"
+  ]
+ },
+ {
+  "w": "damit",
+  "m": [
+   "ein Wort, das sagt, wozu etwas gemacht wird"
+  ],
+  "x": "Ich lerne, ⟦damit⟧ ich besser lesen kann.",
+  "sil": "da-mit",
+  "fam": []
+ },
+ {
+  "w": "dafür",
+  "m": [
+   "für diese Sache"
+  ],
+  "x": "Ich lerne viel, ⟦dafür⟧ bekomme ich gute Noten.",
+  "sil": "da-für",
+  "fam": []
+ },
+ {
+  "w": "hin",
+  "m": [
+   "in Richtung von mir weg"
+  ],
+  "x": "Wo gehst du ⟦hin⟧?",
+  "sil": "hin",
+  "fam": [
+   "hingehen",
+   "dahin"
+  ]
+ },
+ {
+  "w": "sorgen",
+  "m": [
+   "sich um jemanden kümmern"
+  ],
+  "x": "Ich ⟦sorge⟧ für meinen kleinen Bruder.",
+  "sil": "sor-gen",
+  "fam": [
+   "Sorge",
+   "versorgen"
+  ]
+ },
+ {
+  "w": "Welt",
+  "m": [
+   "die Erde mit allen Menschen, Tieren und Ländern"
+  ],
+  "x": "Auf der ganzen ⟦Welt⟧ gibt es Kinder.",
+  "sil": "Welt",
+  "fam": [
+   "Weltall",
+   "Weltkarte"
+  ]
+ },
+ {
+  "w": "tot",
+  "m": [
+   "nicht mehr lebendig"
+  ],
+  "x": "Die Blume ist ⟦tot⟧.",
+  "sil": "tot",
+  "fam": [
+   "Tod",
+   "sterben"
+  ],
+  "tip": "Am Ende ein t, denn man hört es in: der Tod."
+ },
+ {
+  "w": "angsteinflößend",
+  "m": [
+   "so, dass man Angst bekommt"
+  ],
+  "x": "Der Film war ⟦angsteinflößend⟧.",
+  "sil": "angst-ein-flö-ßend",
+  "fam": [
+   "Angst"
+  ]
+ },
+ {
+  "w": "verdammen",
+  "skip": true
+ },
+ {
+  "w": "holen",
+  "m": [
+   "hingehen und etwas mitbringen"
+  ],
+  "x": "Ich ⟦hole⟧ ein Glas Wasser.",
+  "sil": "ho-len",
+  "fam": [
+   "abholen"
+  ]
+ },
+ {
+  "w": "gehören",
+  "m": [
+   "jemandem sein"
+  ],
+  "x": "Das Fahrrad ⟦gehört⟧ mir.",
+  "sil": "ge-hö-ren",
+  "fam": [
+   "gehorchen"
+  ]
+ },
+ {
+  "w": "wohl",
+  "m": [
+   "gut und gesund"
+  ],
+  "x": "Ich fühle mich hier sehr ⟦wohl⟧.",
+  "sil": "wohl",
+  "fam": [
+   "Wohlfühlen",
+   "Wohlgefühl"
+  ]
+ },
+ {
+  "w": "scheiße",
+  "skip": true
+ },
+ {
+  "w": "kriegen",
+  "m": [
+   "bekommen"
+  ],
+  "x": "Ich ⟦kriege⟧ ein Stück Kuchen.",
+  "sil": "krie-gen",
+  "fam": [
+   "bekommen"
+  ]
+ },
+ {
+  "w": "genau",
+  "m": [
+   "ganz richtig, ohne Fehler"
+  ],
+  "x": "Ich messe ganz ⟦genau⟧.",
+  "sil": "ge-nau",
+  "fam": [
+   "Genauigkeit"
+  ]
+ },
+ {
+  "w": "sonst",
+  "m": [
+   "wenn nicht, oder zu anderen Zeiten"
+  ],
+  "x": "Beeil dich, ⟦sonst⟧ verpasst du den Bus.",
+  "sil": "sonst",
+  "fam": []
+ },
+ {
+  "w": "Musik",
+  "m": [
+   "Klänge, die man singt oder spielt"
+  ],
+  "x": "Ich höre gern ⟦Musik⟧.",
+  "sil": "Mu-sik",
+  "fam": [
+   "Musiker"
+  ]
+ },
+ {
+  "w": "Arbeit",
+  "m": [
+   "eine Aufgabe, die man erledigt"
+  ],
+  "x": "Die ⟦Arbeit⟧ in der Schule macht mir Spaß.",
+  "sil": "Ar-beit",
+  "fam": [
+   "arbeiten",
+   "Arbeitsblatt"
+  ]
+ },
+ {
+  "w": "Kleine",
+  "m": [
+   "ein Kind, das noch nicht groß ist"
+  ],
+  "x": "Die ⟦Kleine⟧ spielt im Sand.",
+  "sil": "Klei-ne",
+  "fam": [
+   "klein"
+  ]
+ },
+ {
+  "w": "dabei",
+  "m": [
+   "zur gleichen Zeit"
+  ],
+  "x": "Ich höre Musik und male ⟦dabei⟧.",
+  "sil": "da-bei",
+  "fam": []
+ },
+ {
+  "w": "erinnern",
+  "m": [
+   "an etwas denken, das früher war"
+  ],
+  "x": "Ich ⟦erinnere⟧ mich an unseren Urlaub.",
+  "sil": "er-in-nern",
+  "fam": [
+   "Erinnerung"
+  ]
+ },
+ {
+  "w": "stunden",
+  "skip": true
+ },
+ {
+  "w": "sofort",
+  "m": [
+   "gleich, ohne zu warten"
+  ],
+  "x": "Komm bitte ⟦sofort⟧ her!",
+  "sil": "so-fort",
+  "fam": []
+ },
+ {
+  "w": "bevor",
+  "m": [
+   "sagt, was zuerst kommt"
+  ],
+  "x": "Wasch dir die Hände, ⟦bevor⟧ du isst.",
+  "sil": "be-vor",
+  "fam": []
+ },
+ {
+  "w": "entschuldigen",
+  "m": [
+   "um Verzeihung bitten"
+  ],
+  "x": "Ich muss mich bei dir ⟦entschuldigen⟧.",
+  "sil": "ent-schul-di-gen",
+  "fam": [
+   "Schuld",
+   "Entschuldigung"
+  ]
+ },
+ {
+  "w": "enden",
+  "m": [
+   "aufhören"
+  ],
+  "x": "Die Stunde ⟦endet⟧ um zehn Uhr.",
+  "sil": "en-den",
+  "fam": [
+   "Ende"
+  ]
+ },
+ {
+  "w": "fertig",
+  "m": [
+   "nichts mehr zu tun"
+  ],
+  "x": "Ich bin mit den Hausaufgaben ⟦fertig⟧.",
+  "sil": "fer-tig",
+  "fam": [
+   "fertigmachen"
+  ]
+ },
+ {
+  "w": "Hilfe",
+  "m": [
+   "wenn man jemandem etwas leichter macht"
+  ],
+  "x": "Ich brauche ⟦Hilfe⟧ bei der Aufgabe.",
+  "sil": "Hil-fe",
+  "fam": [
+   "helfen",
+   "Helfer"
+  ]
+ },
+ {
+  "w": "echt",
+  "m": [
+   "wirklich so"
+  ],
+  "x": "Das ist ein ⟦echter⟧ Diamant.",
+  "sil": "echt",
+  "fam": []
+ },
+ {
+  "w": "darüber",
+  "m": [
+   "über einer Sache"
+  ],
+  "x": "Das Bild hängt ⟦darüber⟧.",
+  "sil": "da-rü-ber",
+  "fam": [
+   "drüber"
+  ]
+ },
+ {
+  "w": "nennen",
+  "m": [
+   "einen Namen geben"
+  ],
+  "x": "Wir ⟦nennen⟧ unsere Katze Mimi.",
+  "sil": "nen-nen",
+  "fam": [
+   "Name",
+   "benennen"
+  ]
+ },
+ {
+  "w": "dazu",
+  "m": [
+   "außerdem, noch eins obendrauf"
+  ],
+  "x": "Ich esse Brot und trinke Milch ⟦dazu⟧.",
+  "sil": "da-zu",
+  "fam": []
+ },
+ {
+  "w": "daran",
+  "m": [
+   "an einer Sache dran"
+  ],
+  "x": "Ich denke oft ⟦daran⟧.",
+  "sil": "da-ran",
+  "fam": []
+ },
+ {
+  "w": "dank",
+  "m": [
+   "wegen jemandem oder etwas Gutes"
+  ],
+  "x": "⟦Dank⟧ meiner Hilfe sind wir früher fertig.",
+  "sil": "dank",
+  "fam": [
+   "danken",
+   "danke"
+  ]
+ },
+ {
+  "w": "Würde",
+  "m": [
+   "der Wert, den jeder Mensch hat"
+  ],
+  "x": "Jeder Mensch hat seine ⟦Würde⟧.",
+  "sil": "Wür-de",
+  "fam": [
+   "würdig"
+  ]
+ },
+ {
+  "w": "lieber",
+  "m": [
+   "etwas mehr gern"
+  ],
+  "x": "Ich spiele ⟦lieber⟧ draußen.",
+  "sil": "lie-ber",
+  "fam": [
+   "lieb",
+   "gern"
+  ]
+ },
+ {
+  "w": "zuhause",
+  "m": [
+   "in der Wohnung, wo man lebt"
+  ],
+  "x": "Ich bin heute ⟦zuhause⟧.",
+  "sil": "zu-hau-se",
+  "fam": [
+   "Haus",
+   "Zuhause"
+  ]
+ },
+ {
+  "w": "Große",
+  "m": [
+   "ein älteres Kind"
+  ],
+  "x": "Die ⟦Große⟧ hilft der Kleinen.",
+  "sil": "Gro-ße",
+  "fam": [
+   "groß"
+  ]
+ },
+ {
+  "w": "Namen",
+  "m": [
+   "mehrere Wörter, mit denen man Personen oder Dinge nennt"
+  ],
+  "x": "Ich schreibe alle ⟦Namen⟧ an die Tafel.",
+  "sil": "Na-men",
+  "fam": [
+   "Name",
+   "nennen"
+  ]
+ },
+ {
+  "w": "letzte",
+  "m": [
+   "die Nummer ganz am Ende"
+  ],
+  "x": "Das ist die ⟦letzte⟧ Seite.",
+  "sil": "letz-te",
+  "fam": [
+   "zuletzt"
+  ]
+ },
+ {
+  "w": "setzen",
+  "m": [
+   "Platz nehmen"
+  ],
+  "x": "Ich ⟦setze⟧ mich auf den Stuhl.",
+  "sil": "set-zen",
+  "fam": [
+   "Sitz",
+   "sitzen"
+  ]
+ },
+ {
+  "w": "darauf",
+  "m": [
+   "oben auf einer Sache"
+  ],
+  "x": "Das Buch liegt auf dem Tisch, ich lege den Stift ⟦darauf⟧.",
+  "sil": "da-rauf",
+  "fam": [
+   "drauf"
+  ]
+ },
+ {
+  "w": "verrücken",
+  "m": [
+   "etwas an einen anderen Platz schieben"
+  ],
+  "x": "Wir ⟦verrücken⟧ den Tisch.",
+  "sil": "ver-rü-cken",
+  "fam": [
+   "rücken"
+  ]
+ },
+ {
+  "w": "bedeuten",
+  "m": [
+   "etwas heißen"
+  ],
+  "x": "Was ⟦bedeutet⟧ dieses Wort?",
+  "sil": "be-deu-ten",
+  "fam": [
+   "Bedeutung"
+  ]
+ },
+ {
+  "w": "richtig",
+  "m": [
+   "ohne Fehler"
+  ],
+  "x": "Das ist die ⟦richtige⟧ Lösung.",
+  "sil": "rich-tig",
+  "fam": [
+   "Richtung",
+   "berichtigen"
+  ],
+  "tip": "Am Ende ein g, denn man hört es in: richtige."
+ },
+ {
+  "w": "Idee",
+  "m": [
+   "ein guter Gedanke"
+  ],
+  "x": "Ich habe eine tolle ⟦Idee⟧!",
+  "sil": "I-dee",
+  "fam": []
+ },
+ {
+  "w": "bereit",
+  "m": [
+   "fertig für etwas"
+  ],
+  "x": "Ich bin ⟦bereit⟧ für die Schule.",
+  "sil": "be-reit",
+  "fam": [
+   "vorbereiten",
+   "Bereitschaft"
+  ]
+ }
+]

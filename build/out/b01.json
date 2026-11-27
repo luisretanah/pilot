@@ -1,0 +1,2546 @@
+[
+ {
+  "w": "ab",
+  "m": [
+   "von einem Ort weg",
+   "von einer Zeit an"
+  ],
+  "x": "Der Zug fährt um acht Uhr von hier ⟦ab⟧.",
+  "sil": "ab",
+  "fam": [
+   "abfahren",
+   "abholen"
+  ]
+ },
+ {
+  "w": "aber",
+  "m": [
+   "zeigt einen Gegensatz"
+  ],
+  "x": "Ich will raus, ⟦aber⟧ es regnet.",
+  "sil": "a-ber",
+  "fam": []
+ },
+ {
+  "w": "acht",
+  "m": [
+   "die Zahl nach sieben"
+  ],
+  "x": "Wir haben heute ⟦acht⟧ Stunden Schule.",
+  "sil": "acht",
+  "fam": [
+   "achtzehn",
+   "achtzig"
+  ]
+ },
+ {
+  "w": "alle",
+  "m": [
+   "jeder, niemand fehlt",
+   "nichts ist mehr da"
+  ],
+  "x": "⟦Alle⟧ Kinder sitzen auf ihrem Platz.",
+  "sil": "al-le",
+  "fam": []
+ },
+ {
+  "w": "als",
+  "m": [
+   "zeigt, wann etwas war",
+   "zeigt einen Unterschied"
+  ],
+  "x": "⟦Als⟧ ich klein war, hatte ich einen Hasen.",
+  "sil": "als",
+  "fam": []
+ },
+ {
+  "w": "Ameise",
+  "m": [
+   "ein ganz kleines Tier, das im Wald in einem Haufen wohnt"
+  ],
+  "x": "Die ⟦Ameise⟧ trägt ein Blatt über den Weg.",
+  "sil": "A-mei-se",
+  "fam": [
+   "Ameisenhaufen"
+  ]
+ },
+ {
+  "w": "Ampel",
+  "m": [
+   "damit regelt man, wann Autos fahren und wann sie halten"
+  ],
+  "x": "Bei Rot bleiben wir an der ⟦Ampel⟧ stehen.",
+  "sil": "Am-pel",
+  "fam": []
+ },
+ {
+  "w": "Amsel",
+  "m": [
+   "ein schwarzer Vogel mit gelbem Mund"
+  ],
+  "x": "Die ⟦Amsel⟧ singt am Morgen im Garten.",
+  "sil": "Am-sel",
+  "fam": []
+ },
+ {
+  "w": "an",
+  "m": [
+   "nahe bei etwas",
+   "zeigt, dass etwas berührt wird"
+  ],
+  "x": "Das Bild hängt ⟦an⟧ der Wand.",
+  "sil": "an",
+  "fam": []
+ },
+ {
+  "w": "Anfang",
+  "m": [
+   "die Stelle, wo etwas beginnt"
+  ],
+  "x": "Am ⟦Anfang⟧ der Stunde lesen wir.",
+  "sil": "An-fang",
+  "fam": [
+   "anfangen",
+   "Anfänger"
+  ]
+ },
+ {
+  "w": "Apfel",
+  "m": [
+   "eine runde Frucht, die am Baum wächst"
+  ],
+  "x": "Ich esse in der Pause einen ⟦Apfel⟧.",
+  "sil": "Ap-fel",
+  "fam": [
+   "Apfelbaum",
+   "Apfelsaft"
+  ]
+ },
+ {
+  "w": "April",
+  "m": [
+   "der vierte Monat im Jahr"
+  ],
+  "x": "Im ⟦April⟧ regnet es oft.",
+  "sil": "A-pril",
+  "fam": []
+ },
+ {
+  "w": "arbeiten",
+  "m": [
+   "etwas tun, das man schaffen muss"
+  ],
+  "x": "Mama ⟦arbeitet⟧ jeden Tag im Büro.",
+  "sil": "ar-bei-ten",
+  "fam": [
+   "Arbeit",
+   "Arbeiter",
+   "Arbeitszimmer"
+  ]
+ },
+ {
+  "w": "arm",
+  "m": [
+   "ohne Geld",
+   "so, dass man Mitleid hat"
+  ],
+  "x": "Der ⟦arme⟧ Hund hat sich wehgetan.",
+  "sil": "arm",
+  "fam": [
+   "Armut"
+  ]
+ },
+ {
+  "w": "Arm",
+  "m": [
+   "der Teil des Körpers zwischen Schulter und Hand"
+  ],
+  "x": "Ich hebe den ⟦Arm⟧, wenn ich etwas weiß.",
+  "sil": "Arm",
+  "fam": [
+   "Armband",
+   "Ärmel"
+  ]
+ },
+ {
+  "w": "Ast",
+  "m": [
+   "ein dicker Teil am Baum, der zur Seite wächst"
+  ],
+  "x": "Der Vogel sitzt auf einem ⟦Ast⟧.",
+  "sil": "Ast",
+  "fam": []
+ },
+ {
+  "w": "auf",
+  "m": [
+   "oben auf etwas",
+   "nicht zu"
+  ],
+  "x": "Das Buch liegt ⟦auf⟧ dem Tisch.",
+  "sil": "auf",
+  "fam": [
+   "aufstehen",
+   "aufmachen"
+  ]
+ },
+ {
+  "w": "Aufgabe",
+  "m": [
+   "etwas, das man machen soll"
+  ],
+  "x": "Die ⟦Aufgabe⟧ in Mathe ist leicht.",
+  "sil": "Auf-ga-be",
+  "fam": [
+   "aufgeben",
+   "Hausaufgabe"
+  ]
+ },
+ {
+  "w": "aufwachen",
+  "m": [
+   "nicht mehr schlafen"
+  ],
+  "x": "Ich ⟦wache⟧ jeden Morgen um sieben ⟦auf⟧.",
+  "sil": "auf-wa-chen",
+  "fam": [
+   "wach",
+   "aufstehen"
+  ]
+ },
+ {
+  "w": "August",
+  "m": [
+   "der achte Monat im Jahr"
+  ],
+  "x": "Im ⟦August⟧ sind in Berlin Ferien.",
+  "sil": "Au-gust",
+  "fam": []
+ },
+ {
+  "w": "aus",
+  "m": [
+   "von drinnen nach draußen",
+   "zeigt, woher etwas kommt"
+  ],
+  "x": "Ich nehme das Heft ⟦aus⟧ der Tasche.",
+  "sil": "aus",
+  "fam": [
+   "ausmachen",
+   "Ausflug"
+  ]
+ },
+ {
+  "w": "Baby",
+  "m": [
+   "ein ganz kleines Kind"
+  ],
+  "x": "Das ⟦Baby⟧ schläft im Bett.",
+  "sil": "Ba-by",
+  "fam": []
+ },
+ {
+  "w": "Bach",
+  "m": [
+   "ein kleines Wasser, das durch die Wiese fließt"
+  ],
+  "x": "Wir bauen am ⟦Bach⟧ einen Damm.",
+  "sil": "Bach",
+  "fam": []
+ },
+ {
+  "w": "backen",
+  "m": [
+   "etwas im Ofen heiß machen, bis es fertig ist"
+  ],
+  "x": "Wir ⟦backen⟧ am Sonntag einen Kuchen.",
+  "sil": "ba-cken",
+  "fam": [
+   "Bäcker",
+   "Kuchen"
+  ]
+ },
+ {
+  "w": "baden",
+  "m": [
+   "sich in der Wanne oder im Wasser waschen oder schwimmen"
+  ],
+  "x": "Im Sommer ⟦baden⟧ wir im See.",
+  "sil": "ba-den",
+  "fam": [
+   "Bad",
+   "Badewanne"
+  ]
+ },
+ {
+  "w": "Bär",
+  "m": [
+   "ein großes, starkes Tier mit braunen Haaren"
+  ],
+  "x": "Der ⟦Bär⟧ schläft im Winter in einer Höhle.",
+  "sil": "Bär",
+  "fam": [
+   "Bärenhöhle"
+  ]
+ },
+ {
+  "w": "Bank",
+  "m": [
+   "darauf sitzen mehrere Leute",
+   "dort bringt man Geld hin"
+  ],
+  "x": "Wir sitzen auf der ⟦Bank⟧ im Schulhof.",
+  "sil": "Bank",
+  "fam": []
+ },
+ {
+  "w": "Bauch",
+  "m": [
+   "der dicke Teil des Körpers vorne"
+  ],
+  "x": "Mein ⟦Bauch⟧ knurrt, ich habe Hunger.",
+  "sil": "Bauch",
+  "fam": [
+   "Bauchweh"
+  ]
+ },
+ {
+  "w": "Baum",
+  "m": [
+   "eine hohe Pflanze mit Stamm und Ästen"
+  ],
+  "x": "Wir klettern auf einen ⟦Baum⟧.",
+  "sil": "Baum",
+  "fam": [
+   "Apfelbaum",
+   "Weihnachtsbaum"
+  ]
+ },
+ {
+  "w": "Bein",
+  "m": [
+   "damit läuft und steht man"
+  ],
+  "x": "Mein ⟦Bein⟧ tut vom Laufen weh.",
+  "sil": "Bein",
+  "fam": []
+ },
+ {
+  "w": "bequem",
+  "m": [
+   "so, dass man sich gut fühlt"
+  ],
+  "x": "Das Sofa ist schön ⟦bequem⟧.",
+  "sil": "be-quem",
+  "fam": []
+ },
+ {
+  "w": "Besen",
+  "m": [
+   "damit macht man den Boden sauber"
+  ],
+  "x": "Papa kehrt den Hof mit dem ⟦Besen⟧.",
+  "sil": "Be-sen",
+  "fam": []
+ },
+ {
+  "w": "Biene",
+  "m": [
+   "ein kleines Tier mit Flügeln, das Blumen besucht"
+  ],
+  "x": "Die ⟦Biene⟧ fliegt von Blume zu Blume.",
+  "sil": "Bie-ne",
+  "fam": []
+ },
+ {
+  "w": "Birne",
+  "m": [
+   "eine Frucht, die oben dünn und unten dick ist"
+  ],
+  "x": "Die ⟦Birne⟧ ist süß und saftig.",
+  "sil": "Bir-ne",
+  "fam": []
+ },
+ {
+  "w": "bis",
+  "m": [
+   "zeigt, wann etwas aufhört"
+  ],
+  "x": "Warte ⟦bis⟧ ich fertig bin.",
+  "sil": "bis",
+  "fam": []
+ },
+ {
+  "w": "bitten",
+  "m": [
+   "höflich nach etwas fragen"
+  ],
+  "x": "Ich ⟦bitte⟧ Mama um ein Glas Wasser.",
+  "sil": "bit-ten",
+  "fam": [
+   "Bitte"
+  ]
+ },
+ {
+  "w": "blau",
+  "m": [
+   "so wie der Himmel an einem schönen Tag"
+  ],
+  "x": "Der Himmel ist heute ganz ⟦blau⟧.",
+  "sil": "blau",
+  "fam": []
+ },
+ {
+  "w": "bleiben",
+  "m": [
+   "an einem Ort sein und nicht weggehen"
+  ],
+  "x": "Heute ⟦bleibe⟧ ich zu Hause.",
+  "sil": "blei-ben",
+  "fam": []
+ },
+ {
+  "w": "Blüte",
+  "m": [
+   "der bunte Teil einer Pflanze, aus dem eine Frucht wird"
+  ],
+  "x": "Die ⟦Blüte⟧ vom Kirschbaum ist weiß.",
+  "sil": "Blü-te",
+  "fam": [
+   "blühen",
+   "Blume"
+  ]
+ },
+ {
+  "w": "Blume",
+  "m": [
+   "eine Pflanze mit bunten Blüten"
+  ],
+  "x": "Ich schenke Oma eine ⟦Blume⟧.",
+  "sil": "Blu-me",
+  "fam": [
+   "Blüte",
+   "Blumenstrauß"
+  ]
+ },
+ {
+  "w": "bluten",
+  "m": [
+   "wenn aus einer Wunde etwas Rotes kommt"
+  ],
+  "x": "Mein Knie ⟦blutet⟧, ich bin hingefallen.",
+  "sil": "blu-ten",
+  "fam": [
+   "Blut"
+  ]
+ },
+ {
+  "w": "böse",
+  "m": [
+   "nicht lieb",
+   "sehr wütend"
+  ],
+  "x": "Der ⟦böse⟧ Wolf will die Kinder fressen.",
+  "sil": "bö-se",
+  "fam": []
+ },
+ {
+  "w": "boxen",
+  "m": [
+   "mit den Fäusten kämpfen, mit dicken Handschuhen"
+  ],
+  "x": "Mein Bruder ⟦boxt⟧ im Sportverein.",
+  "sil": "bo-xen",
+  "fam": [
+   "Boxer"
+  ]
+ },
+ {
+  "w": "brauchen",
+  "m": [
+   "etwas haben müssen"
+  ],
+  "x": "Ich ⟦brauche⟧ einen neuen Stift.",
+  "sil": "brau-chen",
+  "fam": []
+ },
+ {
+  "w": "braun",
+  "m": [
+   "so wie Schokolade oder Erde"
+  ],
+  "x": "Der Bär hat ein ⟦braunes⟧ Fell.",
+  "sil": "braun",
+  "fam": []
+ },
+ {
+  "w": "Brief",
+  "m": [
+   "ein Blatt Papier mit Text, das man mit der Post schickt"
+  ],
+  "x": "Ich schreibe Oma einen ⟦Brief⟧.",
+  "sil": "Brief",
+  "fam": [
+   "Briefmarke",
+   "Briefkasten"
+  ]
+ },
+ {
+  "w": "bringen",
+  "m": [
+   "etwas mitnehmen und an einen Ort tragen"
+  ],
+  "x": "Kannst du mir bitte ein Glas Wasser ⟦bringen⟧?",
+  "sil": "brin-gen",
+  "fam": []
+ },
+ {
+  "w": "Brot",
+  "m": [
+   "ein Essen, das der Bäcker macht"
+  ],
+  "x": "Zum Frühstück esse ich ⟦Brot⟧ mit Butter.",
+  "sil": "Brot",
+  "fam": [
+   "Brötchen",
+   "Bäcker"
+  ]
+ },
+ {
+  "w": "Bruder",
+  "m": [
+   "ein Junge, der dieselben Eltern hat wie du"
+  ],
+  "x": "Mein ⟦Bruder⟧ spielt gern Fußball.",
+  "sil": "Bru-der",
+  "fam": [
+   "Geschwister"
+  ]
+ },
+ {
+  "w": "Buch",
+  "m": [
+   "viele Seiten mit Text, die man liest"
+  ],
+  "x": "Ich lese ein spannendes ⟦Buch⟧.",
+  "sil": "Buch",
+  "fam": [
+   "Bücherei",
+   "Buchstabe"
+  ]
+ },
+ {
+  "w": "Butter",
+  "m": [
+   "ein gelbes Essen aus Milch, das man aufs Brot macht"
+  ],
+  "x": "Ich streiche ⟦Butter⟧ auf mein Brot.",
+  "sil": "But-ter",
+  "fam": [],
+  "pl": ""
+ },
+ {
+  "w": "Cent",
+  "m": [
+   "ein kleines Stück Geld, hundert davon sind ein Euro"
+  ],
+  "x": "Das Eis kostet einen Euro und fünf ⟦Cent⟧.",
+  "sil": "Cent",
+  "fam": [
+   "Euro"
+  ]
+ },
+ {
+  "w": "Comic",
+  "m": [
+   "ein Heft mit lustigen Bildern und kurzen Texten"
+  ],
+  "x": "Ich lese gern einen ⟦Comic⟧ im Bett.",
+  "sil": "Co-mic",
+  "fam": []
+ },
+ {
+  "w": "da",
+  "m": [
+   "sagt den Grund",
+   "an dieser Stelle"
+  ],
+  "x": "⟦Da⟧ es regnet, bleiben wir drinnen.",
+  "sil": "da",
+  "fam": []
+ },
+ {
+  "w": "Dach",
+  "m": [
+   "oben auf dem Haus, es hält den Regen ab"
+  ],
+  "x": "Die Katze sitzt auf dem ⟦Dach⟧.",
+  "sil": "Dach",
+  "fam": [
+   "Dachboden"
+  ]
+ },
+ {
+  "w": "Dachs",
+  "m": [
+   "ein Tier mit schwarz-weißem Gesicht, das in der Erde wohnt"
+  ],
+  "x": "Der ⟦Dachs⟧ gräbt sich eine Höhle.",
+  "sil": "Dachs",
+  "fam": []
+ },
+ {
+  "w": "danken",
+  "m": [
+   "sagen, dass man sich freut, weil jemand nett war"
+  ],
+  "x": "Ich ⟦danke⟧ dir für das Geschenk.",
+  "sil": "dan-ken",
+  "fam": [
+   "Dank",
+   "dankbar"
+  ]
+ },
+ {
+  "w": "dann",
+  "m": [
+   "als Nächstes, später"
+  ],
+  "x": "Erst essen wir, ⟦dann⟧ spielen wir.",
+  "sil": "dann",
+  "fam": []
+ },
+ {
+  "w": "Daumen",
+  "m": [
+   "der dicke Finger an der Hand"
+  ],
+  "x": "Ich drücke dir die ⟦Daumen⟧ für die Prüfung.",
+  "sil": "Dau-men",
+  "fam": [
+   "Finger"
+  ]
+ },
+ {
+  "w": "Decke",
+  "m": [
+   "damit wärmt man sich im Bett",
+   "oben im Zimmer, über uns"
+  ],
+  "x": "Ich ziehe die ⟦Decke⟧ bis zum Kinn.",
+  "sil": "De-cke",
+  "fam": [
+   "zudecken",
+   "Tischdecke"
+  ]
+ },
+ {
+  "w": "denken",
+  "m": [
+   "im Kopf überlegen"
+  ],
+  "x": "Ich ⟦denke⟧ nach, wie man das löst.",
+  "sil": "den-ken",
+  "fam": [
+   "Gedanke",
+   "nachdenken"
+  ]
+ },
+ {
+  "w": "Dezember",
+  "m": [
+   "der letzte Monat im Jahr"
+  ],
+  "x": "Im ⟦Dezember⟧ ist Weihnachten.",
+  "sil": "De-zem-ber",
+  "fam": []
+ },
+ {
+  "w": "dich",
+  "m": [
+   "sagt, dass man mit dir spricht"
+  ],
+  "x": "Ich habe ⟦dich⟧ gestern im Park gesehen.",
+  "sil": "dich",
+  "fam": []
+ },
+ {
+  "w": "Dieb",
+  "m": [
+   "jemand, der Dinge nimmt, die ihm nicht gehören"
+  ],
+  "x": "Der ⟦Dieb⟧ ist mit dem Fahrrad weggelaufen.",
+  "sil": "Dieb",
+  "fam": [
+   "stehlen"
+  ]
+ },
+ {
+  "w": "Dienstag",
+  "m": [
+   "der Tag nach Montag"
+  ],
+  "x": "Am ⟦Dienstag⟧ haben wir Sport.",
+  "sil": "Diens-tag",
+  "fam": [
+   "Dienst"
+  ]
+ },
+ {
+  "w": "dir",
+  "m": [
+   "sagt, dass etwas für dich ist"
+  ],
+  "x": "Ich schenke ⟦dir⟧ ein Buch.",
+  "sil": "dir",
+  "fam": []
+ },
+ {
+  "w": "Donnerstag",
+  "m": [
+   "der Tag vor Freitag"
+  ],
+  "x": "Am ⟦Donnerstag⟧ haben wir Musik.",
+  "sil": "Don-ners-tag",
+  "fam": [
+   "Donner"
+  ]
+ },
+ {
+  "w": "dort",
+  "m": [
+   "an jenem Ort, nicht hier"
+  ],
+  "x": "Mein Freund wohnt ⟦dort⟧ drüben.",
+  "sil": "dort",
+  "fam": [
+   "dorthin"
+  ]
+ },
+ {
+  "w": "Dose",
+  "m": [
+   "eine kleine Schachtel, in die man etwas tut"
+  ],
+  "x": "Die Kekse sind in der ⟦Dose⟧.",
+  "sil": "Do-se",
+  "fam": [
+   "Dosenöffner"
+  ]
+ },
+ {
+  "w": "Drache",
+  "m": [
+   "ein riesiges Tier aus Märchen mit Flügeln"
+  ],
+  "x": "Der ⟦Drache⟧ bewacht den Schatz.",
+  "sil": "Dra-che",
+  "fam": []
+ },
+ {
+  "w": "drei",
+  "m": [
+   "die Zahl nach zwei"
+  ],
+  "x": "Ich habe ⟦drei⟧ Stifte in der Tasche.",
+  "sil": "drei",
+  "fam": [
+   "dreizehn",
+   "dreißig"
+  ]
+ },
+ {
+  "w": "du",
+  "m": [
+   "sagt, dass man mit einer Person spricht"
+  ],
+  "x": "⟦Du⟧ bist mein bester Freund.",
+  "sil": "du",
+  "fam": []
+ },
+ {
+  "w": "dürfen",
+  "m": [
+   "erlaubt sein"
+  ],
+  "x": "Ich ⟦darf⟧ heute lange aufbleiben.",
+  "sil": "dür-fen",
+  "fam": [
+   "Erlaubnis"
+  ]
+ },
+ {
+  "w": "dunkel",
+  "m": [
+   "ohne Licht"
+  ],
+  "x": "Im Keller ist es ⟦dunkel⟧.",
+  "sil": "dun-kel",
+  "fam": [
+   "Dunkelheit"
+  ]
+ },
+ {
+  "w": "Dusche",
+  "m": [
+   "damit macht man sich unter Wasser sauber"
+  ],
+  "x": "Ich stelle mich unter die ⟦Dusche⟧.",
+  "sil": "Du-sche",
+  "fam": [
+   "duschen"
+  ]
+ },
+ {
+  "w": "Eimer",
+  "m": [
+   "damit trägt man Wasser oder Sand"
+  ],
+  "x": "Wir füllen den ⟦Eimer⟧ mit Sand.",
+  "sil": "Ei-mer",
+  "fam": []
+ },
+ {
+  "w": "ein",
+  "m": [
+   "nur einer, nicht mehr"
+  ],
+  "x": "Ich habe ⟦ein⟧ Eis gegessen.",
+  "sil": "ein",
+  "fam": []
+ },
+ {
+  "w": "einmal",
+  "m": [
+   "ein Mal, nicht öfter"
+  ],
+  "x": "Ich war schon ⟦einmal⟧ am Meer.",
+  "sil": "ein-mal",
+  "fam": []
+ },
+ {
+  "w": "Eis",
+  "m": [
+   "gefrorenes Wasser",
+   "etwas Kaltes und Süßes zum Essen"
+  ],
+  "x": "Im Sommer essen wir gern ⟦Eis⟧.",
+  "sil": "Eis",
+  "fam": [
+   "Eiswürfel",
+   "Eiscreme"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "Ende",
+  "m": [
+   "die Stelle, wo etwas aufhört"
+  ],
+  "x": "Am ⟦Ende⟧ der Stunde klingelt es.",
+  "sil": "En-de",
+  "fam": [
+   "enden",
+   "endlich"
+  ]
+ },
+ {
+  "w": "Engel",
+  "m": [
+   "ein Wesen mit Flügeln, das uns beschützt"
+  ],
+  "x": "Der ⟦Engel⟧ hat weiße Flügel.",
+  "sil": "En-gel",
+  "fam": []
+ },
+ {
+  "w": "Enkel",
+  "m": [
+   "das Kind von der eigenen Tochter oder dem eigenen Sohn"
+  ],
+  "x": "Oma freut sich über ihren ⟦Enkel⟧.",
+  "sil": "En-kel",
+  "fam": [
+   "Enkelin"
+  ]
+ },
+ {
+  "w": "Ente",
+  "m": [
+   "ein Vogel, der schwimmen kann und quakt"
+  ],
+  "x": "Die ⟦Ente⟧ schwimmt auf dem Teich.",
+  "sil": "En-te",
+  "fam": []
+ },
+ {
+  "w": "er",
+  "m": [
+   "sagt etwas über einen Jungen oder Mann"
+  ],
+  "x": "⟦Er⟧ spielt gern Fußball.",
+  "sil": "er",
+  "fam": []
+ },
+ {
+  "w": "Erde",
+  "m": [
+   "der Boden, in dem Pflanzen wachsen",
+   "unser Planet"
+  ],
+  "x": "Die Blume wächst in der ⟦Erde⟧.",
+  "sil": "Er-de",
+  "fam": []
+ },
+ {
+  "w": "erst",
+  "m": [
+   "zuerst, nicht später"
+  ],
+  "x": "⟦Erst⟧ mache ich die Hausaufgaben.",
+  "sil": "erst",
+  "fam": []
+ },
+ {
+  "w": "es",
+  "m": [
+   "sagt etwas über eine Sache oder ein Tier"
+  ],
+  "x": "⟦Es⟧ regnet heute den ganzen Tag.",
+  "sil": "es",
+  "fam": []
+ },
+ {
+  "w": "Esel",
+  "m": [
+   "ein graues Tier mit langen Ohren, das Lasten trägt"
+  ],
+  "x": "Der ⟦Esel⟧ trägt die schweren Säcke.",
+  "sil": "E-sel",
+  "fam": []
+ },
+ {
+  "w": "essen",
+  "m": [
+   "Nahrung in den Mund nehmen und schlucken"
+  ],
+  "x": "Wir ⟦essen⟧ um zwölf Uhr zu Mittag.",
+  "sil": "es-sen",
+  "fam": [
+   "Essen",
+   "Abendessen"
+  ]
+ },
+ {
+  "w": "euch",
+  "m": [
+   "sagt, dass man mit mehreren spricht"
+  ],
+  "x": "Ich helfe ⟦euch⟧ bei den Aufgaben.",
+  "sil": "euch",
+  "fam": []
+ },
+ {
+  "w": "Eule",
+  "m": [
+   "ein Vogel, der nachts wach ist und große Augen hat"
+  ],
+  "x": "Die ⟦Eule⟧ ruft nachts im Wald.",
+  "sil": "Eu-le",
+  "fam": []
+ },
+ {
+  "w": "Fach",
+  "m": [
+   "ein Platz im Schrank",
+   "ein Thema in der Schule"
+  ],
+  "x": "Mathe ist mein Lieblings⟦fach⟧.",
+  "sil": "Fach",
+  "fam": []
+ },
+ {
+  "w": "Faden",
+  "m": [
+   "ein dünnes Stück Wolle, mit dem man näht"
+  ],
+  "x": "Oma fädelt den ⟦Faden⟧ in die Nadel.",
+  "sil": "Fa-den",
+  "fam": []
+ },
+ {
+  "w": "fallen",
+  "m": [
+   "von oben nach unten kommen"
+  ],
+  "x": "Im Herbst ⟦fallen⟧ die Blätter vom Baum.",
+  "sil": "fal-len",
+  "fam": [
+   "Fall"
+  ]
+ },
+ {
+  "w": "fangen",
+  "m": [
+   "etwas packen, das sich bewegt"
+  ],
+  "x": "Ich kann den Ball gut ⟦fangen⟧.",
+  "sil": "fan-gen",
+  "fam": [
+   "Fang"
+  ]
+ },
+ {
+  "w": "Farbe",
+  "m": [
+   "so sieht etwas aus, zum Beispiel rot oder blau"
+  ],
+  "x": "Meine Lieblings⟦farbe⟧ ist Grün.",
+  "sil": "Far-be",
+  "fam": [
+   "bunt",
+   "Farbstift"
+  ]
+ },
+ {
+  "w": "Februar",
+  "m": [
+   "der zweite Monat im Jahr"
+  ],
+  "x": "Im ⟦Februar⟧ ist Fasching.",
+  "sil": "Fe-bru-ar",
+  "fam": []
+ },
+ {
+  "w": "Feder",
+  "m": [
+   "Vögel haben viele davon, sie ist ganz leicht"
+  ],
+  "x": "Ich finde im Park eine ⟦Feder⟧.",
+  "sil": "Fe-der",
+  "fam": [
+   "Federmäppchen"
+  ]
+ },
+ {
+  "w": "Fenster",
+  "m": [
+   "damit sieht man aus dem Haus, es ist aus Glas"
+  ],
+  "x": "Ich sehe aus dem ⟦Fenster⟧.",
+  "sil": "Fens-ter",
+  "fam": []
+ },
+ {
+  "w": "Fest",
+  "m": [
+   "eine große Feier"
+  ],
+  "x": "Wir feiern ein ⟦Fest⟧ mit der ganzen Familie.",
+  "sil": "Fest",
+  "fam": [
+   "feiern",
+   "festlich"
+  ]
+ },
+ {
+  "w": "Fieber",
+  "m": [
+   "wenn der Körper krank und zu warm ist"
+  ],
+  "x": "Ich habe ⟦Fieber⟧ und bleibe im Bett.",
+  "sil": "Fie-ber",
+  "fam": [
+   "Fieberthermometer"
+  ]
+ },
+ {
+  "w": "finden",
+  "m": [
+   "etwas sehen, das man gesucht hat"
+  ],
+  "x": "Ich kann meinen Stift nicht ⟦finden⟧.",
+  "sil": "fin-den",
+  "fam": [
+   "Fund"
+  ]
+ },
+ {
+  "w": "Finger",
+  "m": [
+   "ein Teil der Hand"
+  ],
+  "x": "Ich zeige mit dem ⟦Finger⟧ auf den Vogel.",
+  "sil": "Fin-ger",
+  "fam": [
+   "Daumen",
+   "Fingernagel"
+  ]
+ },
+ {
+  "w": "Fisch",
+  "m": [
+   "ein Tier, das im Wasser lebt und schwimmt"
+  ],
+  "x": "Der ⟦Fisch⟧ schwimmt im Aquarium.",
+  "sil": "Fisch",
+  "fam": [
+   "fischen",
+   "Fischer"
+  ]
+ },
+ {
+  "w": "Flasche",
+  "m": [
+   "damit trägt man Wasser oder Saft mit"
+  ],
+  "x": "Ich trinke Wasser aus der ⟦Flasche⟧.",
+  "sil": "Fla-sche",
+  "fam": [
+   "Wasserflasche"
+  ]
+ },
+ {
+  "w": "Fliege",
+  "m": [
+   "ein kleines Tier mit Flügeln, das summt"
+  ],
+  "x": "Eine ⟦Fliege⟧ sitzt auf dem Tisch.",
+  "sil": "Flie-ge",
+  "fam": [
+   "fliegen"
+  ]
+ },
+ {
+  "w": "fliegen",
+  "m": [
+   "sich in der Luft bewegen"
+  ],
+  "x": "Die Vögel ⟦fliegen⟧ nach Süden.",
+  "sil": "flie-gen",
+  "fam": [
+   "Flug",
+   "Flugzeug"
+  ]
+ },
+ {
+  "w": "fließen",
+  "m": [
+   "sich bewegen wie Wasser im Bach"
+  ],
+  "x": "Das Wasser ⟦fließt⟧ den Berg hinunter.",
+  "sil": "flie-ßen",
+  "fam": [
+   "Fluss",
+   "flüssig"
+  ]
+ },
+ {
+  "w": "Flöte",
+  "m": [
+   "damit macht man Musik mit dem Mund"
+  ],
+  "x": "Ich spiele ⟦Flöte⟧ in der Schule.",
+  "sil": "Flö-te",
+  "fam": []
+ },
+ {
+  "w": "Frage",
+  "m": [
+   "das, was man wissen will"
+  ],
+  "x": "Ich habe eine ⟦Frage⟧ an dich.",
+  "sil": "Fra-ge",
+  "fam": [
+   "fragen"
+  ]
+ },
+ {
+  "w": "fragen",
+  "m": [
+   "etwas wissen wollen und jemanden darum bitten"
+  ],
+  "x": "Ich ⟦frage⟧ die Lehrerin.",
+  "sil": "fra-gen",
+  "fam": [
+   "Frage"
+  ]
+ },
+ {
+  "w": "Frau",
+  "m": [
+   "eine erwachsene weibliche Person"
+  ],
+  "x": "Die ⟦Frau⟧ wartet an der Haltestelle.",
+  "sil": "Frau",
+  "fam": []
+ },
+ {
+  "w": "Freitag",
+  "m": [
+   "der Tag vor Samstag"
+  ],
+  "x": "Am ⟦Freitag⟧ beginnt das Wochenende.",
+  "sil": "Frei-tag",
+  "fam": []
+ },
+ {
+  "w": "Freude",
+  "m": [
+   "ein schönes Gefühl, wenn man glücklich ist"
+  ],
+  "x": "Das Geschenk macht mir viel ⟦Freude⟧.",
+  "sil": "Freu-de",
+  "fam": [
+   "freuen",
+   "fröhlich"
+  ]
+ },
+ {
+  "w": "Freund",
+  "m": [
+   "jemand, den man sehr mag und mit dem man spielt"
+  ],
+  "x": "Mein ⟦Freund⟧ kommt heute zu Besuch.",
+  "sil": "Freund",
+  "fam": [
+   "Freundin",
+   "freundlich"
+  ]
+ },
+ {
+  "w": "Frosch",
+  "m": [
+   "ein kleines grünes Tier, das quakt und springt"
+  ],
+  "x": "Der ⟦Frosch⟧ springt in den Teich.",
+  "sil": "Frosch",
+  "fam": []
+ },
+ {
+  "w": "Frühling",
+  "m": [
+   "die Jahreszeit nach dem Winter"
+  ],
+  "x": "Im ⟦Frühling⟧ blühen die Blumen.",
+  "sil": "Früh-ling",
+  "fam": []
+ },
+ {
+  "w": "Fuchs",
+  "m": [
+   "ein wildes Tier mit roten Haaren und langem Schwanz"
+  ],
+  "x": "Der ⟦Fuchs⟧ schleicht durch den Wald.",
+  "sil": "Fuchs",
+  "fam": []
+ },
+ {
+  "w": "Füller",
+  "m": [
+   "ein Stift mit blauer Farbe zum Schreiben"
+  ],
+  "x": "Ich schreibe mit dem ⟦Füller⟧.",
+  "sil": "Fül-ler",
+  "fam": []
+ },
+ {
+  "w": "Fuß",
+  "m": [
+   "der Teil vom Körper, auf dem man steht"
+  ],
+  "x": "Mein ⟦Fuß⟧ tut weh.",
+  "sil": "Fuß",
+  "fam": [
+   "Fußball",
+   "Fußboden"
+  ]
+ },
+ {
+  "w": "Gabel",
+  "m": [
+   "damit nimmt man das Essen vom Teller"
+  ],
+  "x": "Ich esse die Nudeln mit der ⟦Gabel⟧.",
+  "sil": "Ga-bel",
+  "fam": []
+ },
+ {
+  "w": "Garten",
+  "m": [
+   "ein Stück Land beim Haus mit Blumen und Gras"
+  ],
+  "x": "Wir spielen im ⟦Garten⟧.",
+  "sil": "Gar-ten",
+  "fam": [
+   "Gärtner"
+  ]
+ },
+ {
+  "w": "Gast",
+  "m": [
+   "jemand, der zu Besuch ist"
+  ],
+  "x": "Heute kommt ein ⟦Gast⟧ zum Essen.",
+  "sil": "Gast",
+  "fam": []
+ },
+ {
+  "w": "Gemüse",
+  "m": [
+   "Pflanzen zum Essen, zum Beispiel Salat"
+  ],
+  "x": "Ich esse gern ⟦Gemüse⟧.",
+  "sil": "Ge-mü-se",
+  "fam": []
+ },
+ {
+  "w": "gern",
+  "m": [
+   "mit Freude"
+  ],
+  "x": "Ich spiele ⟦gern⟧ Fußball.",
+  "sil": "gern",
+  "fam": []
+ },
+ {
+  "w": "Geschenk",
+  "m": [
+   "etwas, das man jemandem aus Freude gibt"
+  ],
+  "x": "Zum Geburtstag bekomme ich ein ⟦Geschenk⟧.",
+  "sil": "Ge-schenk",
+  "fam": [
+   "schenken"
+  ]
+ },
+ {
+  "w": "Gesicht",
+  "m": [
+   "da sind Augen, Nase und Mund"
+  ],
+  "x": "Ich wasche mir das ⟦Gesicht⟧.",
+  "sil": "Ge-sicht",
+  "fam": []
+ },
+ {
+  "w": "Glas",
+  "m": [
+   "daraus trinkt man",
+   "hartes Material, durch das man sehen kann"
+  ],
+  "x": "Ich trinke ein ⟦Glas⟧ Milch.",
+  "sil": "Glas",
+  "fam": [
+   "Fenster"
+  ]
+ },
+ {
+  "w": "glauben",
+  "m": [
+   "denken, dass etwas wahr ist"
+  ],
+  "x": "Ich ⟦glaube⟧, es regnet gleich.",
+  "sil": "glau-ben",
+  "fam": []
+ },
+ {
+  "w": "gleich",
+  "m": [
+   "so, dass es genau so ist wie das andere",
+   "sofort"
+  ],
+  "x": "Wir haben ⟦gleich⟧ viele Stifte.",
+  "sil": "gleich",
+  "fam": [
+   "vergleichen"
+  ]
+ },
+ {
+  "w": "graben",
+  "m": [
+   "ein Loch in die Erde machen"
+  ],
+  "x": "Wir ⟦graben⟧ ein Loch im Sand.",
+  "sil": "gra-ben",
+  "fam": [
+   "Graben"
+  ]
+ },
+ {
+  "w": "Gras",
+  "m": [
+   "die vielen grünen Pflanzen auf der Wiese"
+  ],
+  "x": "Wir liegen im ⟦Gras⟧.",
+  "sil": "Gras",
+  "fam": []
+ },
+ {
+  "w": "grau",
+  "m": [
+   "so wie eine Wolke vor dem Regen"
+  ],
+  "x": "Der Himmel ist heute ⟦grau⟧.",
+  "sil": "grau",
+  "fam": []
+ },
+ {
+  "w": "grün",
+  "m": [
+   "so wie Gras und Blätter"
+  ],
+  "x": "Die Blätter sind im Sommer ⟦grün⟧.",
+  "sil": "grün",
+  "fam": []
+ },
+ {
+  "w": "gut",
+  "m": [
+   "nicht schlecht"
+  ],
+  "x": "Das Essen schmeckt ⟦gut⟧.",
+  "sil": "gut",
+  "fam": []
+ },
+ {
+  "w": "haben",
+  "m": [
+   "etwas besitzen"
+  ],
+  "x": "Ich ⟦habe⟧ einen Hund.",
+  "sil": "ha-ben",
+  "fam": []
+ },
+ {
+  "w": "Hamster",
+  "m": [
+   "ein kleines Tier mit weichen Haaren, das in einem Käfig wohnt"
+  ],
+  "x": "Mein ⟦Hamster⟧ schläft am Tag.",
+  "sil": "Hams-ter",
+  "fam": []
+ },
+ {
+  "w": "Handy",
+  "m": [
+   "ein kleines Telefon, das man mitnehmen kann"
+  ],
+  "x": "Papa ruft mich mit dem ⟦Handy⟧ an.",
+  "sil": "Han-dy",
+  "fam": [
+   "Telefon"
+  ]
+ },
+ {
+  "w": "hart",
+  "m": [
+   "nicht weich"
+  ],
+  "x": "Der Stein ist ⟦hart⟧.",
+  "sil": "hart",
+  "fam": []
+ },
+ {
+  "w": "Hase",
+  "m": [
+   "ein Tier mit langen Ohren, das springt"
+  ],
+  "x": "Der ⟦Hase⟧ läuft über das Feld.",
+  "sil": "Ha-se",
+  "fam": [
+   "Osterhase"
+  ]
+ },
+ {
+  "w": "Haus",
+  "m": [
+   "ein Gebäude, in dem man wohnt"
+  ],
+  "x": "Wir wohnen in einem großen ⟦Haus⟧.",
+  "sil": "Haus",
+  "fam": [
+   "Hausaufgabe",
+   "Haustür"
+  ]
+ },
+ {
+  "w": "Herbst",
+  "m": [
+   "die Jahreszeit nach dem Sommer"
+  ],
+  "x": "Im ⟦Herbst⟧ fallen die Blätter.",
+  "sil": "Herbst",
+  "fam": []
+ },
+ {
+  "w": "Herz",
+  "m": [
+   "es klopft in der Brust und bringt Blut durch den Körper"
+  ],
+  "x": "Mein ⟦Herz⟧ klopft nach dem Rennen schnell.",
+  "sil": "Herz",
+  "fam": [
+   "herzlich"
+  ]
+ },
+ {
+  "w": "Hexe",
+  "m": [
+   "eine böse Frau in Märchen, die zaubern kann"
+  ],
+  "x": "Die ⟦Hexe⟧ fliegt auf einem Besen.",
+  "sil": "He-xe",
+  "fam": []
+ },
+ {
+  "w": "hier",
+  "m": [
+   "an diesem Ort"
+  ],
+  "x": "Ich bin ⟦hier⟧ im Garten.",
+  "sil": "hier",
+  "fam": []
+ },
+ {
+  "w": "Himmel",
+  "m": [
+   "der Raum über uns mit Wolken und Sonne"
+  ],
+  "x": "Am ⟦Himmel⟧ sind viele Sterne.",
+  "sil": "Him-mel",
+  "fam": []
+ },
+ {
+  "w": "Hitze",
+  "m": [
+   "sehr große Wärme"
+  ],
+  "x": "Bei der ⟦Hitze⟧ trinke ich viel Wasser.",
+  "sil": "Hit-ze",
+  "fam": [
+   "heiß"
+  ]
+ },
+ {
+  "w": "hören",
+  "m": [
+   "etwas mit den Ohren merken"
+  ],
+  "x": "Ich ⟦höre⟧ die Vögel singen.",
+  "sil": "hö-ren",
+  "fam": [
+   "Ohr",
+   "zuhören"
+  ]
+ },
+ {
+  "w": "Hose",
+  "m": [
+   "das trägt man an den Beinen"
+  ],
+  "x": "Ich ziehe eine warme ⟦Hose⟧ an.",
+  "sil": "Ho-se",
+  "fam": []
+ },
+ {
+  "w": "Hund",
+  "m": [
+   "ein Tier, das bellt und gern mit uns spielt"
+  ],
+  "x": "Unser ⟦Hund⟧ wartet jeden Tag an der Tür.",
+  "sil": "Hund",
+  "fam": [
+   "Hündin",
+   "Hundehütte"
+  ]
+ },
+ {
+  "w": "Hunger",
+  "m": [
+   "das Gefühl, dass man etwas essen möchte"
+  ],
+  "x": "Ich habe großen ⟦Hunger⟧.",
+  "sil": "Hun-ger",
+  "fam": [
+   "hungrig"
+  ],
+  "pl": ""
+ },
+ {
+  "w": "husten",
+  "m": [
+   "Luft laut aus dem Hals stoßen, wenn man krank ist"
+  ],
+  "x": "Ich muss die ganze Nacht ⟦husten⟧.",
+  "sil": "hus-ten",
+  "fam": [
+   "Husten"
+  ]
+ },
+ {
+  "w": "ich",
+  "m": [
+   "sagt, dass man von sich selbst spricht"
+  ],
+  "x": "⟦Ich⟧ gehe in die dritte Klasse.",
+  "sil": "ich",
+  "fam": []
+ },
+ {
+  "w": "immer",
+  "m": [
+   "jedes Mal, zu jeder Zeit"
+  ],
+  "x": "Mein Hund wartet ⟦immer⟧ an der Tür.",
+  "sil": "im-mer",
+  "fam": []
+ },
+ {
+  "w": "in",
+  "m": [
+   "im Inneren von etwas"
+  ],
+  "x": "Das Heft ist ⟦in⟧ der Tasche.",
+  "sil": "in",
+  "fam": []
+ },
+ {
+  "w": "Insel",
+  "m": [
+   "ein Stück Land mitten im Wasser"
+  ],
+  "x": "Die ⟦Insel⟧ liegt mitten im Meer.",
+  "sil": "In-sel",
+  "fam": []
+ },
+ {
+  "w": "ja",
+  "m": [
+   "sagt, dass etwas stimmt"
+  ],
+  "x": "⟦Ja⟧, ich komme mit.",
+  "sil": "ja",
+  "fam": []
+ },
+ {
+  "w": "Jacke",
+  "m": [
+   "etwas zum Anziehen, wenn es kalt ist"
+  ],
+  "x": "Zieh deine ⟦Jacke⟧ an, es ist kalt.",
+  "sil": "Ja-cke",
+  "fam": []
+ },
+ {
+  "w": "Januar",
+  "m": [
+   "der erste Monat im Jahr"
+  ],
+  "x": "Im ⟦Januar⟧ schneit es oft.",
+  "sil": "Ja-nu-ar",
+  "fam": []
+ },
+ {
+  "w": "Juli",
+  "m": [
+   "der Monat nach Juni"
+  ],
+  "x": "Im ⟦Juli⟧ fahren wir ans Meer.",
+  "sil": "Ju-li",
+  "fam": []
+ },
+ {
+  "w": "jung",
+  "m": [
+   "noch nicht alt"
+  ],
+  "x": "Der ⟦junge⟧ Hund spielt im Garten.",
+  "sil": "jung",
+  "fam": []
+ },
+ {
+  "w": "Junge",
+  "m": [
+   "ein Kind, das später ein Mann wird"
+  ],
+  "x": "Der ⟦Junge⟧ spielt Fußball.",
+  "sil": "Jun-ge",
+  "fam": []
+ },
+ {
+  "w": "Juni",
+  "m": [
+   "der Monat vor Juli"
+  ],
+  "x": "Im ⟦Juni⟧ beginnt der Sommer.",
+  "sil": "Ju-ni",
+  "fam": []
+ },
+ {
+  "w": "Käse",
+  "m": [
+   "ein gelbes oder weißes Essen aus Milch"
+  ],
+  "x": "Ich esse ⟦Käse⟧ aufs Brot.",
+  "sil": "Kä-se",
+  "fam": [
+   "Käsebrot"
+  ]
+ },
+ {
+  "w": "Karte",
+  "m": [
+   "ein Stück dickes Papier mit Bild oder Text",
+   "ein Bild von einem Land"
+  ],
+  "x": "Ich schreibe Oma eine ⟦Karte⟧.",
+  "sil": "Kar-te",
+  "fam": [
+   "Postkarte",
+   "Landkarte"
+  ]
+ },
+ {
+  "w": "Kater",
+  "m": [
+   "eine Katze, die ein Junge ist"
+  ],
+  "x": "Unser ⟦Kater⟧ schläft auf dem Sofa.",
+  "sil": "Ka-ter",
+  "fam": [
+   "Katze"
+  ]
+ },
+ {
+  "w": "Katze",
+  "m": [
+   "ein kleines Haustier, das Mäuse fängt"
+  ],
+  "x": "Die ⟦Katze⟧ trinkt Milch.",
+  "sil": "Kat-ze",
+  "fam": [
+   "Kater"
+  ]
+ },
+ {
+  "w": "kaufen",
+  "m": [
+   "etwas mit Geld holen"
+  ],
+  "x": "Mama ⟦kauft⟧ im Laden Brot.",
+  "sil": "kau-fen",
+  "fam": [
+   "Laden",
+   "verkaufen"
+  ]
+ },
+ {
+  "w": "kennen",
+  "m": [
+   "von jemandem oder etwas wissen"
+  ],
+  "x": "Ich ⟦kenne⟧ den Jungen aus meiner Klasse.",
+  "sil": "ken-nen",
+  "fam": [
+   "bekannt"
+  ]
+ },
+ {
+  "w": "Kerze",
+  "m": [
+   "aus Wachs, oben brennt eine kleine Flamme"
+  ],
+  "x": "Auf dem Kuchen brennt eine ⟦Kerze⟧.",
+  "sil": "Ker-ze",
+  "fam": []
+ },
+ {
+  "w": "kicken",
+  "m": [
+   "einen Ball mit dem Fuß schießen"
+  ],
+  "x": "Wir ⟦kicken⟧ auf dem Schulhof.",
+  "sil": "ki-cken",
+  "fam": [
+   "Fußball"
+  ]
+ },
+ {
+  "w": "Kind",
+  "m": [
+   "ein junger Mensch, der noch nicht erwachsen ist"
+  ],
+  "x": "Jedes ⟦Kind⟧ hat einen Platz in der Klasse.",
+  "sil": "Kind",
+  "fam": [
+   "Kindergarten",
+   "Kinderzimmer"
+  ]
+ },
+ {
+  "w": "Kirche",
+  "m": [
+   "ein großes Haus, in dem Menschen beten"
+  ],
+  "x": "Die ⟦Kirche⟧ hat einen hohen Turm.",
+  "sil": "Kir-che",
+  "fam": []
+ },
+ {
+  "w": "Kirsche",
+  "m": [
+   "eine kleine rote Frucht mit einem Kern"
+  ],
+  "x": "Die ⟦Kirsche⟧ ist süß.",
+  "sil": "Kir-sche",
+  "fam": [
+   "Kirschbaum"
+  ]
+ },
+ {
+  "w": "Kissen",
+  "m": [
+   "ein weicher Sack, auf den man den Kopf legt"
+  ],
+  "x": "Ich lege den Kopf auf das ⟦Kissen⟧.",
+  "sil": "Kis-sen",
+  "fam": []
+ },
+ {
+  "w": "klar",
+  "m": [
+   "so sauber, dass man hindurch sehen kann"
+  ],
+  "x": "Das Wasser im See ist ganz ⟦klar⟧.",
+  "sil": "klar",
+  "fam": []
+ },
+ {
+  "w": "Klasse",
+  "m": [
+   "alle Kinder, die zusammen lernen"
+  ],
+  "x": "Unsere ⟦Klasse⟧ fährt ins Schullandheim.",
+  "sil": "Klas-se",
+  "fam": [
+   "Klassenzimmer",
+   "Klassenlehrerin"
+  ]
+ },
+ {
+  "w": "kleben",
+  "m": [
+   "Dinge so verbinden, dass sie halten"
+  ],
+  "x": "Ich ⟦klebe⟧ das Bild ins Heft.",
+  "sil": "kle-ben",
+  "fam": []
+ },
+ {
+  "w": "Kleid",
+  "m": [
+   "das trägt ein Mädchen, ein Stück für den ganzen Körper"
+  ],
+  "x": "Sie trägt ein rotes ⟦Kleid⟧.",
+  "sil": "Kleid",
+  "fam": [
+   "Kleidung"
+  ]
+ },
+ {
+  "w": "klein",
+  "m": [
+   "nicht groß"
+  ],
+  "x": "Der Hund ist noch ⟦klein⟧.",
+  "sil": "klein",
+  "fam": []
+ },
+ {
+  "w": "Knie",
+  "m": [
+   "die Stelle in der Mitte vom Bein"
+  ],
+  "x": "Ich bin hingefallen und habe mir das ⟦Knie⟧ verletzt.",
+  "sil": "Knie",
+  "fam": []
+ },
+ {
+  "w": "Knopf",
+  "m": [
+   "damit macht man eine Jacke zu",
+   "etwas zum Drücken"
+  ],
+  "x": "Mein ⟦Knopf⟧ ist an der Jacke abgegangen.",
+  "sil": "Knopf",
+  "fam": []
+ },
+ {
+  "w": "kochen",
+  "m": [
+   "Essen warm machen, bis es fertig ist"
+  ],
+  "x": "Papa ⟦kocht⟧ heute Nudeln.",
+  "sil": "ko-chen",
+  "fam": [
+   "Koch",
+   "Küche"
+  ]
+ },
+ {
+  "w": "können",
+  "m": [
+   "etwas tun, weil man es gelernt hat"
+  ],
+  "x": "Ich ⟦kann⟧ schon schwimmen.",
+  "sil": "kön-nen",
+  "fam": []
+ },
+ {
+  "w": "Körper",
+  "m": [
+   "alles am Menschen, vom Kopf bis zu den Füßen"
+  ],
+  "x": "Mein ⟦Körper⟧ ist müde vom Sport.",
+  "sil": "Kör-per",
+  "fam": []
+ },
+ {
+  "w": "Koffer",
+  "m": [
+   "eine Tasche mit Griff, in die man Kleidung packt"
+  ],
+  "x": "Ich packe meinen ⟦Koffer⟧ für die Reise.",
+  "sil": "Kof-fer",
+  "fam": []
+ },
+ {
+  "w": "kommen",
+  "m": [
+   "an einen Ort gehen, wo jemand ist"
+  ],
+  "x": "Du ⟦kommst⟧ zu spät in die Schule.",
+  "sil": "kom-men",
+  "fam": [
+   "ankommen",
+   "Besuch"
+  ]
+ },
+ {
+  "w": "Kopf",
+  "m": [
+   "der oberste Teil des Körpers mit Gesicht und Haaren"
+  ],
+  "x": "Ich setze mir die Mütze auf den ⟦Kopf⟧.",
+  "sil": "Kopf",
+  "fam": [
+   "Kopfweh"
+  ]
+ },
+ {
+  "w": "Krone",
+  "m": [
+   "ein goldener Schmuck für den Kopf von Königen"
+  ],
+  "x": "Der König trägt eine goldene ⟦Krone⟧.",
+  "sil": "Kro-ne",
+  "fam": [
+   "König"
+  ]
+ },
+ {
+  "w": "Küche",
+  "m": [
+   "der Raum, in dem man kocht"
+  ],
+  "x": "Mama steht in der ⟦Küche⟧.",
+  "sil": "Kü-che",
+  "fam": [
+   "Koch"
+  ]
+ },
+ {
+  "w": "lachen",
+  "m": [
+   "lustig sein und dabei Laute machen"
+  ],
+  "x": "Wir ⟦lachen⟧ über den Witz.",
+  "sil": "la-chen",
+  "fam": []
+ },
+ {
+  "w": "Lampe",
+  "m": [
+   "damit macht man es im Zimmer hell"
+  ],
+  "x": "Ich mache die ⟦Lampe⟧ an.",
+  "sil": "Lam-pe",
+  "fam": [
+   "Licht"
+  ]
+ },
+ {
+  "w": "lang",
+  "m": [
+   "nicht kurz"
+  ],
+  "x": "Die Hose ist zu ⟦lang⟧.",
+  "sil": "lang",
+  "fam": [
+   "Länge"
+  ]
+ },
+ {
+  "w": "langsam",
+  "m": [
+   "nicht schnell"
+  ],
+  "x": "Die Schnecke kriecht ⟦langsam⟧.",
+  "sil": "lang-sam",
+  "fam": []
+ },
+ {
+  "w": "lassen",
+  "m": [
+   "etwas erlauben oder nicht wegnehmen"
+  ],
+  "x": "Mama ⟦lässt⟧ mich heute lange spielen.",
+  "sil": "las-sen",
+  "fam": []
+ },
+ {
+  "w": "laufen",
+  "m": [
+   "sich schnell auf den Beinen bewegen"
+  ],
+  "x": "Ich ⟦laufe⟧ zur Schule.",
+  "sil": "lau-fen",
+  "fam": [
+   "Läufer"
+  ]
+ },
+ {
+  "w": "laut",
+  "m": [
+   "so, dass man es weit hört"
+  ],
+  "x": "Der Lärm im Hof ist ⟦laut⟧.",
+  "sil": "laut",
+  "fam": [
+   "Lärm"
+  ]
+ },
+ {
+  "w": "leben",
+  "m": [
+   "nicht tot sein"
+  ],
+  "x": "Der Hund ⟦lebt⟧ schon zehn Jahre bei uns.",
+  "sil": "le-ben",
+  "fam": [
+   "Leben",
+   "lebendig"
+  ]
+ },
+ {
+  "w": "lecker",
+  "m": [
+   "so, dass es gut schmeckt"
+  ],
+  "x": "Der Kuchen ist ⟦lecker⟧.",
+  "sil": "le-cker",
+  "fam": []
+ },
+ {
+  "w": "leicht",
+  "m": [
+   "nicht schwer",
+   "einfach"
+  ],
+  "x": "Die Aufgabe ist ⟦leicht⟧.",
+  "sil": "leicht",
+  "fam": []
+ },
+ {
+  "w": "leise",
+  "m": [
+   "nicht laut"
+  ],
+  "x": "Wir sind ganz ⟦leise⟧, weil das Baby schläft.",
+  "sil": "lei-se",
+  "fam": []
+ },
+ {
+  "w": "Leiter",
+  "m": [
+   "jemand, der eine Gruppe führt"
+  ],
+  "x": "Der ⟦Leiter⟧ der Gruppe erklärt die Regeln.",
+  "sil": "Lei-ter",
+  "fam": [
+   "leiten"
+  ]
+ },
+ {
+  "w": "lenken",
+  "m": [
+   "ein Fahrzeug in eine Richtung steuern"
+  ],
+  "x": "Ich ⟦lenke⟧ das Fahrrad um die Kurve.",
+  "sil": "len-ken",
+  "fam": [
+   "Lenker"
+  ]
+ },
+ {
+  "w": "lernen",
+  "m": [
+   "etwas Neues wissen oder können"
+  ],
+  "x": "Ich ⟦lerne⟧ Lesen und Schreiben.",
+  "sil": "ler-nen",
+  "fam": [
+   "Lehrer"
+  ]
+ },
+ {
+  "w": "lesen",
+  "m": [
+   "geschriebene Wörter verstehen"
+  ],
+  "x": "Ich ⟦lese⟧ abends im Bett.",
+  "sil": "le-sen",
+  "fam": [
+   "Leser"
+  ]
+ },
+ {
+  "w": "Licht",
+  "m": [
+   "das, was es hell macht"
+  ],
+  "x": "Mach bitte das ⟦Licht⟧ an.",
+  "sil": "Licht",
+  "fam": [
+   "leuchten"
+  ]
+ },
+ {
+  "w": "lieben",
+  "m": [
+   "jemanden sehr mögen"
+  ],
+  "x": "Ich ⟦liebe⟧ meine Eltern.",
+  "sil": "lie-ben",
+  "fam": [
+   "Liebe",
+   "lieb"
+  ]
+ },
+ {
+  "w": "Lied",
+  "m": [
+   "Wörter mit Melodie, die man singt"
+  ],
+  "x": "Wir singen ein ⟦Lied⟧.",
+  "sil": "Lied",
+  "fam": [
+   "singen"
+  ]
+ },
+ {
+  "w": "liegen",
+  "m": [
+   "wie im Bett: nicht stehen und nicht sitzen"
+  ],
+  "x": "Ich ⟦liege⟧ im Bett.",
+  "sil": "lie-gen",
+  "fam": []
+ },
+ {
+  "w": "Loch",
+  "m": [
+   "eine Stelle, wo etwas fehlt"
+  ],
+  "x": "In meiner Socke ist ein ⟦Loch⟧.",
+  "sil": "Loch",
+  "fam": []
+ },
+ {
+  "w": "Löffel",
+  "m": [
+   "damit isst man Suppe"
+  ],
+  "x": "Ich esse die Suppe mit dem ⟦Löffel⟧.",
+  "sil": "Löf-fel",
+  "fam": []
+ },
+ {
+  "w": "Löwe",
+  "m": [
+   "eine große, starke Katze aus Afrika"
+  ],
+  "x": "Der ⟦Löwe⟧ brüllt im Zoo.",
+  "sil": "Lö-we",
+  "fam": []
+ },
+ {
+  "w": "Luchs",
+  "m": [
+   "eine wilde Katze mit Pinseln an den Ohren"
+  ],
+  "x": "Der ⟦Luchs⟧ lebt im Wald.",
+  "sil": "Luchs",
+  "fam": []
+ },
+ {
+  "w": "machen",
+  "m": [
+   "etwas tun oder bauen"
+  ],
+  "x": "Wir ⟦machen⟧ zusammen die Hausaufgaben.",
+  "sil": "ma-chen",
+  "fam": []
+ },
+ {
+  "w": "März",
+  "m": [
+   "der dritte Monat im Jahr"
+  ],
+  "x": "Im ⟦März⟧ wird es wärmer.",
+  "sil": "März",
+  "fam": []
+ },
+ {
+  "w": "Mai",
+  "m": [
+   "der Monat nach April"
+  ],
+  "x": "Im ⟦Mai⟧ blühen viele Blumen.",
+  "sil": "Mai",
+  "fam": []
+ },
+ {
+  "w": "malen",
+  "m": [
+   "mit Farben ein Bild machen"
+  ],
+  "x": "Ich ⟦male⟧ ein Bild von meinem Hund.",
+  "sil": "ma-len",
+  "fam": [
+   "Maler",
+   "Farbe"
+  ]
+ },
+ {
+  "w": "man",
+  "m": [
+   "jemand, irgendwer"
+  ],
+  "x": "Im Zoo ⟦darf⟧ man die Tiere nicht füttern.",
+  "sil": "man",
+  "fam": []
+ },
+ {
+  "w": "Mantel",
+  "m": [
+   "das trägt man im Winter über der Kleidung"
+  ],
+  "x": "Im Winter ziehe ich einen dicken ⟦Mantel⟧ an.",
+  "sil": "Man-tel",
+  "fam": []
+ },
+ {
+  "w": "Maus",
+  "m": [
+   "ein kleines Tier mit langem Schwanz",
+   "damit bewegt man den Pfeil am Computer"
+  ],
+  "x": "Die ⟦Maus⟧ frisst den Käse.",
+  "sil": "Maus",
+  "fam": []
+ },
+ {
+  "w": "Messer",
+  "m": [
+   "damit schneidet man Brot"
+  ],
+  "x": "Ich schneide das Brot mit dem ⟦Messer⟧.",
+  "sil": "Mes-ser",
+  "fam": [
+   "schneiden"
+  ]
+ },
+ {
+  "w": "Meter",
+  "m": [
+   "ein Maß für die Länge"
+  ],
+  "x": "Das Zimmer ist vier ⟦Meter⟧ lang.",
+  "sil": "Me-ter",
+  "fam": [
+   "Zentimeter"
+  ]
+ },
+ {
+  "w": "mich",
+  "m": [
+   "sagt, dass man selbst gemeint ist"
+  ],
+  "x": "Der Hund hat ⟦mich⟧ gebissen.",
+  "sil": "mich",
+  "fam": []
+ },
+ {
+  "w": "Milch",
+  "m": [
+   "was man trinkt und von der Kuh kommt"
+  ],
+  "x": "Ich trinke ein Glas ⟦Milch⟧.",
+  "sil": "Milch",
+  "fam": []
+ },
+ {
+  "w": "mir",
+  "m": [
+   "sagt, dass etwas für einen selbst ist"
+  ],
+  "x": "Mama hat ⟦mir⟧ ein Buch geschenkt.",
+  "sil": "mir",
+  "fam": []
+ },
+ {
+  "w": "mit",
+  "m": [
+   "zusammen"
+  ],
+  "x": "Ich spiele ⟦mit⟧ meinem Freund.",
+  "sil": "mit",
+  "fam": []
+ },
+ {
+  "w": "Mittwoch",
+  "m": [
+   "der Tag nach Dienstag"
+  ],
+  "x": "Am ⟦Mittwoch⟧ gehe ich zum Schwimmen.",
+  "sil": "Mitt-woch",
+  "fam": []
+ },
+ {
+  "w": "mögen",
+  "m": [
+   "etwas gern haben"
+  ],
+  "x": "Ich ⟦mag⟧ Schokolade und Eis.",
+  "sil": "mö-gen",
+  "fam": []
+ },
+ {
+  "w": "Montag",
+  "m": [
+   "der Tag nach Sonntag"
+  ],
+  "x": "Am ⟦Montag⟧ beginnt die Schule wieder.",
+  "sil": "Mon-tag",
+  "fam": []
+ },
+ {
+  "w": "morgen",
+  "m": [
+   "an dem Tag nach heute"
+  ],
+  "x": "⟦Morgen⟧ habe ich Geburtstag.",
+  "sil": "mor-gen",
+  "fam": [
+   "Morgen"
+  ]
+ },
+ {
+  "w": "müssen",
+  "m": [
+   "etwas tun, weil es sein muss"
+  ],
+  "x": "Ich ⟦muss⟧ meine Hausaufgaben machen.",
+  "sil": "müs-sen",
+  "fam": []
+ },
+ {
+  "w": "Mütze",
+  "m": [
+   "das trägt man im Winter auf dem Kopf"
+  ],
+  "x": "Ich ziehe eine warme ⟦Mütze⟧ auf.",
+  "sil": "Müt-ze",
+  "fam": []
+ },
+ {
+  "w": "Muschel",
+  "m": [
+   "ein hartes Haus von kleinen Tieren am Meer"
+  ],
+  "x": "Ich sammle eine ⟦Muschel⟧ am Strand.",
+  "sil": "Mu-schel",
+  "fam": []
+ },
+ {
+  "w": "Mutter",
+  "m": [
+   "die Frau, die ein Kind bekommen hat"
+  ],
+  "x": "Meine ⟦Mutter⟧ kocht das Essen.",
+  "sil": "Mut-ter",
+  "fam": [
+   "Mama"
+  ]
+ },
+ {
+  "w": "Nacht",
+  "m": [
+   "die Zeit, wenn es dunkel ist und man schläft"
+  ],
+  "x": "In der ⟦Nacht⟧ scheint der Mond.",
+  "sil": "Nacht",
+  "fam": []
+ },
+ {
+  "w": "Nadel",
+  "m": [
+   "ein dünnes, spitzes Stück Metall zum Nähen"
+  ],
+  "x": "Oma näht mit einer ⟦Nadel⟧.",
+  "sil": "Na-del",
+  "fam": [
+   "nähen"
+  ]
+ },
+ {
+  "w": "Name",
+  "m": [
+   "so heißt jemand oder etwas"
+  ],
+  "x": "Mein ⟦Name⟧ ist Tim.",
+  "sil": "Na-me",
+  "fam": [
+   "nennen"
+  ]
+ },
+ {
+  "w": "Nase",
+  "m": [
+   "damit riecht man, mitten im Gesicht"
+  ],
+  "x": "Ich putze mir die ⟦Nase⟧.",
+  "sil": "Na-se",
+  "fam": []
+ },
+ {
+  "w": "nein",
+  "m": [
+   "sagt, dass etwas nicht stimmt"
+  ],
+  "x": "⟦Nein⟧, das möchte ich nicht.",
+  "sil": "nein",
+  "fam": []
+ },
+ {
+  "w": "neu",
+  "m": [
+   "nicht alt"
+  ],
+  "x": "Ich habe ein ⟦neues⟧ Fahrrad.",
+  "sil": "neu",
+  "fam": []
+ },
+ {
+  "w": "nie",
+  "m": [
+   "kein einziges Mal"
+  ],
+  "x": "Ich war ⟦nie⟧ in Spanien.",
+  "sil": "nie",
+  "fam": []
+ },
+ {
+  "w": "niesen",
+  "m": [
+   "plötzlich laut aus der Nase stoßen"
+  ],
+  "x": "Ich muss ⟦niesen⟧, weil ich erkältet bin.",
+  "sil": "nie-sen",
+  "fam": []
+ },
+ {
+  "w": "November",
+  "m": [
+   "der Monat vor Dezember"
+  ],
+  "x": "Im ⟦November⟧ ist es oft nebelig.",
+  "sil": "No-vem-ber",
+  "fam": []
+ },
+ {
+  "w": "Nudel",
+  "m": [
+   "ein Essen, das lang und dünn ist"
+  ],
+  "x": "Ich esse ⟦Nudeln⟧ mit Tomatensoße.",
+  "sil": "Nu-del",
+  "fam": []
+ },
+ {
+  "w": "nun",
+  "m": [
+   "jetzt"
+  ],
+  "x": "Es ist ⟦nun⟧ Zeit zum Essen.",
+  "sil": "nun",
+  "fam": []
+ },
+ {
+  "w": "nur",
+  "m": [
+   "nicht mehr als"
+  ],
+  "x": "Ich habe ⟦nur⟧ einen Euro.",
+  "sil": "nur",
+  "fam": []
+ },
+ {
+  "w": "ob",
+  "m": [
+   "zeigt, dass man etwas nicht sicher weiß"
+  ],
+  "x": "Ich weiß nicht, ⟦ob⟧ es regnet.",
+  "sil": "ob",
+  "fam": []
+ },
+ {
+  "w": "oben",
+  "m": [
+   "an einer hohen Stelle"
+  ],
+  "x": "Der Vogel sitzt ganz ⟦oben⟧ im Baum.",
+  "sil": "o-ben",
+  "fam": []
+ },
+ {
+  "w": "oder",
+  "m": [
+   "zeigt, dass es zwei Möglichkeiten gibt"
+  ],
+  "x": "Willst du Tee ⟦oder⟧ Milch?",
+  "sil": "o-der",
+  "fam": []
+ },
+ {
+  "w": "Öl",
+  "m": [
+   "etwas, das man zum Kochen braucht"
+  ],
+  "x": "Mama gießt ⟦Öl⟧ in den Topf.",
+  "sil": "Öl",
+  "fam": []
+ }
+]
