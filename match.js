@@ -8,14 +8,15 @@ const { $, $$, esc, shuffle, go, store, speak, view } = window.WF;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
+const ALL = ['reim', 'gegen', 'gruppe', 'familie', 'bedeutung', 'wort', 'luecke', 'silben'];
 const CUPS = [
-  { id: 'acapulco', city: 'Acapulco', flag: '🇲🇽', vs: 'Zverev', kinds: ['reim'], what: 'Was reimt sich?', court: '#3B6FB6', rally: [1], klex: 'Tennis' },
-  { id: 'miami', city: 'Miami', flag: '🇺🇸', vs: 'Medvedev', kinds: ['gegen'], what: 'Was ist das Gegenteil?', court: '#3E8E7E', rally: [1, 1, 2], klex: 'Tennis' },
-  { id: 'madrid', city: 'Madrid', flag: '🇪🇸', vs: 'Nadal', kinds: ['gruppe'], what: 'Was gehört zusammen?', court: '#C8693D', rally: [1, 2], klex: 'Rafael Nadal' },
-  { id: 'paris', city: 'Paris', flag: '🇫🇷', vs: 'Djokovic', kinds: ['familie'], what: 'Welche Wörter sind eine Familie?', court: '#C8693D', rally: [1, 2], klex: 'Novak Djokovic' },
-  { id: 'london', city: 'London', flag: '🇬🇧', vs: 'Sinner', kinds: ['reim', 'gegen', 'gruppe', 'familie'], what: 'Alles gemischt', court: '#4E9A4A', rally: [1, 2, 2], klex: 'Tennis' },
-  { id: 'newyork', city: 'New York', flag: '🇺🇸', vs: 'Alcaraz', kinds: ['gegen', 'gruppe', 'familie', 'reim'], what: 'Alles gemischt, längere Ballwechsel', court: '#2F5DA8', rally: [2], klex: 'Tennis' },
-  { id: 'basel', city: 'Basel', flag: '🇨🇭', vs: 'Federer', kinds: ['familie', 'gegen', 'gruppe', 'reim'], what: 'Das Finale gegen die Legende', court: '#5B4B8A', rally: [2, 2, 3], klex: 'Roger Federer' },
+  { id: 'acapulco', city: 'Acapulco', flag: '🇲🇽', vs: 'Zverev', kinds: ['bedeutung', 'reim', 'silben'], what: 'Bedeutungen, Reime und Silben', court: '#3B6FB6', rally: [1], lv: 2, klex: 'Tennis' },
+  { id: 'miami', city: 'Miami', flag: '🇺🇸', vs: 'Medvedev', kinds: ['gegen', 'luecke', 'wort'], what: 'Gegenteile und Lückensätze', court: '#3E8E7E', rally: [1, 1, 2], lv: 2, klex: 'Tennis' },
+  { id: 'madrid', city: 'Madrid', flag: '🇪🇸', vs: 'Nadal', kinds: ['gruppe', 'bedeutung', 'luecke'], what: 'Was gehört zusammen?', court: '#C8693D', rally: [1, 2], lv: 2, klex: 'Rafael Nadal' },
+  { id: 'paris', city: 'Paris', flag: '🇫🇷', vs: 'Djokovic', kinds: ['familie', 'wort', 'silben', 'reim'], what: 'Wortfamilien und Silben', court: '#C8693D', rally: [1, 2], lv: 2, klex: 'Novak Djokovic' },
+  { id: 'london', city: 'London', flag: '🇬🇧', vs: 'Sinner', kinds: ALL, what: 'Alles gemischt', court: '#4E9A4A', rally: [1, 2, 2], lv: 2, klex: 'Tennis' },
+  { id: 'newyork', city: 'New York', flag: '🇺🇸', vs: 'Alcaraz', kinds: ALL, what: 'Alles gemischt, längere Ballwechsel', court: '#2F5DA8', rally: [2], lv: 3, klex: 'Tennis' },
+  { id: 'basel', city: 'Basel', flag: '🇨🇭', vs: 'Federer', kinds: ALL, what: 'Das Finale gegen die Legende', court: '#5B4B8A', rally: [2, 2, 3], lv: 3, klex: 'Roger Federer' },
 ];
 const RACKETS = ['#E0483D', '#2C6BE0', '#F2A93B', '#2E9B5A', '#8E5BD9', '#111827', '#EC4899', '#0EA5E9'];
 
@@ -25,10 +26,34 @@ const loadM = () => M ? Promise.resolve(M) : fetch('match.json').then(r => r.jso
 const D = () => window.WF.dict(), BY = () => window.WF.by();
 const norm = w => w.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u');
 const stem = w => norm(w).slice(0, 4);
-function q(kind) {
+const plain = w => !/\s|-/.test(w);
+function q(kind, lv = 2) {
+  const near = (pos, not) => D().filter(e => e.l <= lv && e.m && (!pos || e.p === pos) && !not.has(e.w) && plain(e.w));
+  if (kind === 'bedeutung' || kind === 'wort') {
+    const e = pick(D().filter(x => x.l <= lv && x.m && plain(x.w) && ['n', 'v', 'a'].includes(x.p)));
+    const others = shuffle(near(e.p, new Set([e.w])).filter(x => x.m[0] !== e.m[0])).slice(0, 2);
+    const name = (e.a ? e.a + ' ' : '') + e.w;
+    if (kind === 'bedeutung') return { key: 'b|' + e.w, ball: e.w, prompt: `Was bedeutet „${name}“?`, opts: shuffle([e.m[0], ...others.map(x => x.m[0])]), ok: e.m[0], why: `${name}: ${e.m[0]}` };
+    return { key: 'w|' + e.w, ball: '?', prompt: `Welches Wort ist das? „${e.m[0]}“`, opts: shuffle([e.w, ...others.map(x => x.w)]), ok: e.w, why: `„${e.m[0]}“ ist ${name}.` };
+  }
+  if (kind === 'luecke') {
+    const mark = e => (e.x || '').match(/⟦(.+?)⟧/);
+    const e = pick(D().filter(x => x.l <= lv && mark(x) && !/\s/.test(mark(x)[1]) && ['n', 'v', 'a'].includes(x.p)));
+    const right = mark(e)[1];
+    const others = shuffle(D().filter(x => x.l <= lv && x.p === e.p && x.w !== e.w && mark(x) && !/\s/.test(mark(x)[1]))).slice(0, 2).map(x => mark(x)[1]);
+    return { key: 'l|' + e.w, ball: '…', prompt: e.x.replace(/⟦.+?⟧/, '___'), opts: shuffle([right, ...others]), ok: right, why: e.x.replace(/[⟦⟧]/g, '') };
+  }
+  if (kind === 'silben') {
+    const e = pick(D().filter(x => x.l <= 2 && x.s && x.s.split('-').length >= 2 && x.s.split('-').length <= 4));
+    const n = e.s.split('-').length, lo = Math.max(1, n - Math.floor(Math.random() * 3)), opts = [lo, lo + 1, lo + 2].map(String); // the right count is not always in the middle
+    return { key: 's|' + e.w, ball: e.w, prompt: `Wie viele Silben hat „${e.w}“?`, opts, ok: String(n), why: `${e.s.split('-').join(' · ')}: ${n} Silben` };
+  }
   if (kind === 'reim') {
     const g = pick(M.rhyme), [a, b] = shuffle(g);
-    const others = shuffle(M.rhyme.filter(x => x !== g).flat()).slice(0, 2);
+    // decoys end with the same two letters but do not rhyme (Garten: Kissen, Besen), so the ending alone gives nothing away
+    const tail2 = a.slice(-2).toLowerCase(), tail3 = a.slice(-3).toLowerCase(), inG = new Set(g);
+    const look = shuffle(D().filter(e => e.l <= 2 && plain(e.w) && !inG.has(e.w) && e.w.toLowerCase().endsWith(tail2) && !e.w.toLowerCase().endsWith(tail3) && !M.rhyme.some(r => r.includes(e.w) && r.some(x => inG.has(x))))).map(e => e.w);
+    const others = look.slice(0, 2).concat(shuffle(M.rhyme.filter(x => x !== g).flat())).slice(0, 2);
     return { key: 'r|' + a, ball: a, prompt: `Was reimt sich auf ${a}?`, opts: shuffle([b, ...others]), ok: b, why: `${a} und ${b} reimen sich.` };
   }
   if (kind === 'gegen') {
@@ -58,11 +83,11 @@ function q(kind) {
 function nextQ(c, n) {
   const miss = store.get('mmiss', {});
   for (let t = 0; t < 8; t++) {
-    const it = q(c.kinds[n % c.kinds.length]);
+    const it = q(c.kinds[n % c.kinds.length], c.lv);
     if (Math.random() < .3 && !miss[it.key] && Object.keys(miss).length) continue;
     return it;
   }
-  return q(c.kinds[n % c.kinds.length]);
+  return q(c.kinds[n % c.kinds.length], c.lv);
 }
 
 // ---------- sound ----------
@@ -171,7 +196,7 @@ async function matchPage(id) {
       ctx.fillStyle = '#D7F04A'; ctx.beginPath(); ctx.arc(bx, by - h, 7 * sc + 1, 0, 7); ctx.fill();
       if (S.label) {
         ctx.font = `800 ${Math.round(15 + 4 * sc)}px ui-rounded, system-ui, sans-serif`;
-        const tw = ctx.measureText(S.label).width, px = Math.min(W - tw / 2 - 14, Math.max(tw / 2 + 14, bx)), py = Math.max(30, Math.min(H - 70, by - h - 34));
+        const tw = ctx.measureText(S.label).width, px = Math.min(W - tw / 2 - 14, Math.max(tw / 2 + 14, bx)), py = Math.max(30, Math.min(proj(0, .5)[1] - 16, by - h - 34)); // the word stays above the net, clear of the players
         ctx.fillStyle = 'rgba(255,255,255,.95)'; roundRect(px - tw / 2 - 10, py - 18, tw + 20, 30, 15); ctx.fill();
         ctx.fillStyle = '#1C2230'; ctx.textAlign = 'center'; ctx.fillText(S.label, px, py + 3);
       }
@@ -179,29 +204,49 @@ async function matchPage(id) {
   }
   function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
   function player(x, y, shirt, racket, far) {
-    const [px, py, sc] = proj(x, y), s = (far ? 15 : 22) * sc + 4;
-    ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(px, py, s * .9, s * .3, 0, 0, 7); ctx.fill();
-    ctx.fillStyle = shirt; ctx.beginPath(); ctx.ellipse(px, py - s * 1.1, s * .55, s * .8, 0, 0, 7); ctx.fill();
-    ctx.fillStyle = '#E8C4A0'; ctx.beginPath(); ctx.arc(px, py - s * 2.1, s * .38, 0, 7); ctx.fill();
-    ctx.strokeStyle = racket; ctx.lineWidth = 3; ctx.beginPath(); ctx.ellipse(px + s * .9, py - s * 1.5, s * .32, s * .42, .4, 0, 7); ctx.stroke();
+    // a player: legs, shorts, shirt, head with cap, the racket held out to the side
+    const [px, py, sc] = proj(x, y), s = (far ? 13 : 20) * sc + 3, dir = x > 0 ? -1 : 1;
+    ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(px, py, s * .8, s * .25, 0, 0, 7); ctx.fill();
+    ctx.strokeStyle = '#E8C4A0'; ctx.lineCap = 'round'; ctx.lineWidth = s * .22;
+    ctx.beginPath(); ctx.moveTo(px - s * .18, py - s * .9); ctx.lineTo(px - s * .32, py - s * .05); ctx.moveTo(px + s * .18, py - s * .9); ctx.lineTo(px + s * .3, py - s * .05); ctx.stroke();
+    ctx.fillStyle = '#F4F6FA'; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - s * .38, py - s * 1.2, s * .76, s * .42, s * .1) : ctx.rect(px - s * .38, py - s * 1.2, s * .76, s * .42); ctx.fill();
+    ctx.fillStyle = shirt; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - s * .42, py - s * 1.95, s * .84, s * .82, s * .25) : ctx.rect(px - s * .42, py - s * 1.95, s * .84, s * .82); ctx.fill();
+    ctx.strokeStyle = '#E8C4A0'; ctx.lineWidth = s * .18;
+    ctx.beginPath(); ctx.moveTo(px + dir * s * .38, py - s * 1.75); ctx.lineTo(px + dir * s * .85, py - s * 1.45); ctx.stroke();
+    ctx.strokeStyle = '#1C2230'; ctx.lineWidth = s * .12; ctx.beginPath(); ctx.moveTo(px + dir * s * .85, py - s * 1.45); ctx.lineTo(px + dir * s * 1.15, py - s * 1.6); ctx.stroke();
+    ctx.strokeStyle = racket; ctx.lineWidth = Math.max(2, s * .12); ctx.beginPath(); ctx.ellipse(px + dir * s * 1.45, py - s * 1.78, s * .3, s * .4, dir * .9, 0, 7); ctx.stroke();
+    ctx.fillStyle = '#E8C4A0'; ctx.beginPath(); ctx.arc(px, py - s * 2.25, s * .32, 0, 7); ctx.fill();
+    ctx.fillStyle = shirt; ctx.beginPath(); ctx.arc(px, py - s * 2.33, s * .33, Math.PI, 0); ctx.fill();
   }
+
   function shade(hex, p) { const n = parseInt(hex.slice(1), 16), f = v => Math.max(0, Math.min(255, v + p)); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; }
   let anim = null;
   function frame(t) {
     if (!alive) return;
     if (anim) {
-      const k = Math.min(1, (t - anim.t0) / anim.dur);
-      S.ball = { x: anim.x0 + (anim.x1 - anim.x0) * k, y: anim.y0 + (anim.y1 - anim.y0) * k, h: Math.sin(Math.PI * Math.min(1, k * 1.15)) * anim.arc + (k > .87 ? Math.sin(Math.PI * (k - .87) / .13) * .25 : 0) };
-      const tgt = anim.y1 < .5 ? S.me : S.op; tgt.x += (anim.x1 - tgt.x) * .08;
+      // two parts: the flight to the bounce (always inside the singles lines), then the ball after the bounce
+      const k = Math.min(1, (t - anim.t0) / anim.dur), f = .72;
+      if (k < f) { const q = k / f; S.ball = { x: anim.x0 + (anim.xb - anim.x0) * q, y: anim.y0 + (anim.yb - anim.y0) * q, h: Math.sin(Math.PI * q) * anim.arc }; }
+      else { const q = (k - f) / (1 - f); S.ball = { x: anim.xb + (anim.x2 - anim.xb) * q, y: anim.yb + (anim.y2 - anim.yb) * q, h: Math.sin(Math.PI * q) * .32 }; }
+      // the receiver runs to the ball; on a winner or a miss he only gets halfway
+      const tgt = anim.toMe ? S.me : S.op, goal = anim.reach ? anim.x2 : anim.from + (anim.x2 - anim.from) * .45;
+      tgt.x += (goal - tgt.x) * .07;
       if (k >= 1) { const done = anim.done; anim = null; done && done(); }
     }
     ctx.clearRect(0, 0, W, H); draw(); raf = requestAnimationFrame(frame);
   }
-  const fly = (toMe, label, done, out) => {
-    const x0 = S.ball ? S.ball.x : (toMe ? S.op.x : S.me.x), x1 = out ? (Math.random() < .5 ? -1.25 : 1.25) : (Math.random() * 1.1 - .55);
+  // singles lines are at x = ±0.78: every bounce lands well inside them
+  const fly = (toMe, label, done, past) => {
+    const x0 = S.ball ? S.ball.x : (toMe ? S.op.x : S.me.x);
+    const xb = past ? (Math.random() < .5 ? -.58 : .58) : Math.random() * .9 - .45;
+    const yb = toMe ? (past ? .2 : .26) : (past ? .8 : .74);
+    const x2 = past ? xb * 1.15 : xb * .9, y2 = toMe ? (past ? -.25 : .02) : (past ? 1.25 : .98);
     S.label = label; pock();
-    anim = { t0: performance.now(), dur: reduce ? 200 : 1100, x0, x1, y0: toMe ? .98 : .03, y1: toMe ? (out ? -.15 : .03) : (out ? 1.15 : .98), arc: .9, done };
+    const rec = toMe ? S.me : S.op;
+    anim = { t0: performance.now(), dur: reduce ? 200 : 1250, x0, y0: toMe ? .98 : .02, xb, yb, x2, y2, arc: .9, done, toMe, reach: !past, from: rec.x };
   };
+  // a missed ball: it slips past his racket and rolls behind him, still inside the lines
+  const slip = () => { const b = S.ball || { x: S.me.x, y: .02 }; S.label = ''; anim = { t0: performance.now(), dur: reduce ? 150 : 700, x0: b.x, y0: b.y, xb: b.x, yb: b.y, x2: b.x + (b.x < 0 ? -.12 : .12), y2: -.3, arc: 0, toMe: true, reach: false, from: S.me.x }; };
   alive = true; raf = requestAnimationFrame(frame);
 
   // score
@@ -242,7 +287,7 @@ async function matchPage(id) {
       window.MTcur = it; // for tests
       $('#qbox').innerHTML = `<div class="card qcard">
         <div class="eyebrow">${esc(c.vs)} spielt dir zu</div><p class="mq">${esc(it.prompt)}</p>
-        <div class="opts">${it.opts.map((o, j) => `<button class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div></div>`;
+        <div class="opts">${it.opts.map((o, j) => `<button class="opt ${o.length > 16 ? 'long' : ''}" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div></div>`;
       $$('.opt').forEach(b => b.onclick = () => {
         const ok = it.opts[+b.dataset.j] === it.ok, miss = store.get('mmiss', {});
         $$('.opt').forEach(x => { x.disabled = true; if (it.opts[+x.dataset.j] === it.ok) x.classList.add('right'); });
@@ -254,7 +299,7 @@ async function matchPage(id) {
           $('#fb').innerHTML = `<div class="fb ok"><div><span class="fb-t">${winner ? 'Gewinnschlag!' : 'Gut zurückgespielt!'}</span><p>${esc(it.why)}</p></div></div>`;
           fly(false, it.ok, () => winner ? setTimeout(() => point(true), 300) : setTimeout(ask, 500), winner);
         } else {
-          S.ball = { x: 0, y: .03, h: 0 }; fly(true, '', null, true);
+          slip();
           $('#fb').innerHTML = `<div class="fb no"><div><span class="fb-t">Daneben! So ist es richtig:</span><p>${esc(it.why)}</p></div><button class="btn-next" id="next">Weiter</button></div>`;
           $('#next').onclick = () => point(false);
         }
@@ -303,5 +348,5 @@ async function matchPage(id) {
   $('#go').onclick = () => { ac(); rally(); };
 }
 window.matchPage = matchPage;
-window.MTgen = { q: k => q(k), load: loadM }; // for tests
+window.MTgen = { q: (k, lv) => q(k, lv), load: loadM }; // for tests
 })();

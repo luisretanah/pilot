@@ -220,15 +220,22 @@ function racePage(id) {
     return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, ang: Math.atan2(b[1] - a[1], b[0] - a[0]) };
   }
   function drawCar(x, y, ang, col, me) {
-    const s = T.tw / 24;
+    // F1 car from above, nose forward: wide front wing, narrow nose, open wheels, sidepods, halo, rear wing
+    const s = T.tw / 26;
     ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(s, s);
-    ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.fillRect(-11, -5, 24, 12);
-    ctx.fillStyle = '#111'; [[-8, -7], [5, -7], [-8, 4], [5, 4]].forEach(([a, b]) => ctx.fillRect(a, b, 5, 3));
-    ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-11, -4); ctx.lineTo(8, -3); ctx.lineTo(13, 0); ctx.lineTo(8, 3); ctx.lineTo(-11, 4); ctx.closePath(); ctx.fill();
-    ctx.fillRect(-13, -6, 3, 12); ctx.fillStyle = '#1C2230'; ctx.beginPath(); ctx.ellipse(0, 0, 3, 2.2, 0, 0, 7); ctx.fill();
-    if (me) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(-11, -4); ctx.lineTo(8, -3); ctx.lineTo(13, 0); ctx.lineTo(8, 3); ctx.lineTo(-11, 4); ctx.closePath(); ctx.stroke(); }
+    ctx.fillStyle = 'rgba(0,0,0,.28)'; ctx.fillRect(-13, -6, 28, 13);
+    ctx.fillStyle = '#14171D';
+    [[6, -7.5, 5, 3], [6, 4.5, 5, 3], [-9, -8.5, 6, 3.6], [-9, 4.9, 6, 3.6]].forEach(([a, b, w, h]) => ctx.fillRect(a, b, w, h));
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.moveTo(15, -1); ctx.lineTo(15, 1); ctx.lineTo(4, 2); ctx.lineTo(1, 4.5); ctx.lineTo(-7, 4.5); ctx.lineTo(-11, 2); ctx.lineTo(-11, -2); ctx.lineTo(-7, -4.5); ctx.lineTo(1, -4.5); ctx.lineTo(4, -2); ctx.closePath(); ctx.fill();
+    ctx.fillRect(12, -6.5, 2.5, 13);   // front wing
+    ctx.fillStyle = '#14171D'; ctx.fillRect(-13.5, -5.5, 2.5, 11);   // rear wing
+    ctx.fillStyle = '#F2F4F7'; ctx.beginPath(); ctx.arc(-1, 0, 1.9, 0, 7); ctx.fill();   // helmet
+    ctx.strokeStyle = '#14171D'; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(-1, 0, 3.2, -1.2, 1.2); ctx.stroke();   // halo
+    if (me) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(15, -1); ctx.lineTo(4, -2); ctx.lineTo(1, -4.5); ctx.lineTo(-7, -4.5); ctx.lineTo(-11, -2); ctx.lineTo(-11, 2); ctx.lineTo(-7, 4.5); ctx.lineTo(1, 4.5); ctx.lineTo(4, 2); ctx.lineTo(15, 1); ctx.closePath(); ctx.stroke(); }
     ctx.restore();
   }
+
 
   // race state: progress in "steps"; the player's perfect race is RIGHT*Q steps = 2 laps
   const myCol = store.get('car', COLORS[0]);

@@ -9,7 +9,7 @@ async def play(pg, name, cup, right_rate, shots):
     await pg.goto(BASE + '#/match/' + cup); await pg.wait_for_selector('#go')
     if shots: await pg.screenshot(path=f'{OUT}/{name}-m1-start.png')
     await pg.click('#go'); n = 0; shot_q = False
-    while n < 300:
+    while n < 900:
         n += 1
         if await pg.query_selector('.result'): break
         if await pg.query_selector('.opt:not([disabled])'):

@@ -174,30 +174,50 @@ function home() {
   bindSearch();
 }
 function carArt(col) {
-  return `<g transform="translate(20 30)">
-    <rect x="10" y="62" width="250" height="10" rx="5" fill="#000" opacity=".18"/>
-    <path d="M40 60 L70 30 Q78 22 92 22 L150 22 Q166 22 176 32 L196 48 L240 52 Q258 54 258 64 L258 70 L30 70 Q24 70 26 64 Z" fill="${col}"/>
-    <path d="M98 30 L140 30 Q150 30 156 38 L166 48 L92 48 Z" fill="#1C2230" opacity=".85"/>
-    <rect x="200" y="40" width="48" height="8" rx="3" fill="${col}"/><rect x="236" y="30" width="10" height="20" rx="3" fill="#1C2230"/>
-    <circle cx="70" cy="70" r="20" fill="#1C2230"/><circle cx="70" cy="70" r="8" fill="#B8BDC7"/>
-    <circle cx="210" cy="70" r="20" fill="#1C2230"/><circle cx="210" cy="70" r="8" fill="#B8BDC7"/>
-    <text x="120" y="64" font-family="ui-rounded, system-ui" font-weight="800" font-size="16" fill="#fff">8</text></g>`;
+  // modern F1 car seen from the side, nose to the right: open wheels, front and rear wing, halo, airbox
+  const dark = '#1C2230';
+  return `<g transform="translate(6 18)">
+    <ellipse cx="150" cy="112" rx="132" ry="6" fill="#000" opacity=".18"/>
+    <path d="M22 44 h40 v8 h-34 z" fill="${dark}"/><rect x="24" y="44" width="6" height="46" rx="2" fill="${dark}"/>
+    <path d="M30 60 h26 v5 h-26 z" fill="${col}"/>
+    <path d="M40 92 L58 70 Q70 62 96 62 L112 60 L122 44 Q126 38 134 40 L142 58 L150 60 Q156 50 168 50 Q178 50 184 60 L262 80 Q286 86 290 92 L290 96 L40 98 Z" fill="${col}"/>
+    <path d="M96 70 Q120 66 150 68 L182 70 L182 92 L96 94 Z" fill="${dark}" opacity=".22"/>
+    <path d="M150 60 Q154 46 168 46 Q182 46 186 60" fill="none" stroke="${dark}" stroke-width="4" stroke-linecap="round"/>
+    <line x1="168" y1="46" x2="174" y2="62" stroke="${dark}" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="164" cy="58" r="7" fill="#F2F4F7"/><path d="M158 57 h11" stroke="${dark}" stroke-width="3" stroke-linecap="round"/>
+    <path d="M118 58 Q124 44 132 46" fill="none" stroke="${dark}" stroke-width="3" opacity=".5"/>
+    <path d="M246 100 h46 v-4 l-6 -10 h-6 l4 10 h-38 z" fill="${dark}"/>
+    <text x="118" y="88" font-family="ui-rounded, system-ui, sans-serif" font-weight="800" font-size="17" fill="#fff">8</text>
+    <circle cx="70" cy="90" r="22" fill="${dark}"/><circle cx="70" cy="90" r="11" fill="#9AA3B2"/><circle cx="70" cy="90" r="16" fill="none" stroke="${col}" stroke-width="2"/>
+    <circle cx="226" cy="92" r="19" fill="${dark}"/><circle cx="226" cy="92" r="9.5" fill="#9AA3B2"/><circle cx="226" cy="92" r="14" fill="none" stroke="${col}" stroke-width="2"/>
+  </g>`;
 }
 function ballArt() {
-  return `<g transform="translate(150 78)"><g transform="rotate(-30)"><ellipse cx="0" cy="-10" rx="44" ry="56" fill="none" stroke="#fff" stroke-width="9"/>
-    ${[-24, -12, 0, 12, 24].map(x => `<line x1="${x}" y1="-62" x2="${x}" y2="42" stroke="rgba(255,255,255,.55)" stroke-width="2"/>`).join('')}
-    ${[-40, -24, -8, 8, 24].map(y => `<line x1="-40" y1="${y}" x2="40" y2="${y}" stroke="rgba(255,255,255,.55)" stroke-width="2"/>`).join('')}
-    <rect x="-7" y="44" width="14" height="60" rx="7" fill="#1C2230"/></g>
-    <circle cx="78" cy="30" r="20" fill="#D7F04A"/><path d="M62 20 Q78 32 94 22 M62 42 Q78 30 96 40" stroke="#fff" stroke-width="3" fill="none"/></g>`;
+  // a tennis racket (head, open throat, grip) and a ball with its seam
+  return `<g transform="translate(150 80) rotate(-32)">
+    <defs><clipPath id="rh"><ellipse cx="0" cy="-22" rx="38" ry="48"/></clipPath></defs>
+    <g clip-path="url(#rh)" stroke="rgba(255,255,255,.6)" stroke-width="1.6">
+      ${[-30, -20, -10, 0, 10, 20, 30].map(x => `<line x1="${x}" y1="-72" x2="${x}" y2="28"/>`).join('')}
+      ${[-60, -48, -36, -24, -12, 0, 12].map(y => `<line x1="-40" y1="${y}" x2="40" y2="${y}"/>`).join('')}</g>
+    <ellipse cx="0" cy="-22" rx="38" ry="48" fill="none" stroke="#fff" stroke-width="7"/>
+    <path d="M-18 21 L-6 46 L6 46 L18 21" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-7" y="42" width="14" height="58" rx="6" fill="#1C2230"/>
+    ${[52, 62, 72, 82].map(y => `<line x1="-7" y1="${y}" x2="7" y2="${y + 6}" stroke="#3A4252" stroke-width="2"/>`).join('')}
+  </g>
+  <g transform="translate(232 108)"><circle r="17" fill="#D7F04A"/><path d="M-15 -8 Q0 -2 -3 15 M15 8 Q0 2 3 -15" stroke="#fff" stroke-width="2.6" fill="none"/></g>`;
 }
 function planeArt() {
-  return `<g transform="translate(30 20)">
-    <path d="M10 70 Q10 58 30 56 L190 50 Q235 50 250 62 Q235 74 190 74 L30 78 Q10 80 10 70 Z" fill="#F4F6FA"/>
-    <path d="M200 54 Q228 54 242 62 L212 62 Z" fill="#1C2230" opacity=".8"/>
-    <path d="M95 60 L150 10 L170 10 L135 62 Z" fill="#DDE3EC"/><path d="M95 72 L140 112 L160 112 L130 72 Z" fill="#C9D1DD"/>
-    <path d="M14 60 L4 24 L22 24 L44 58 Z" fill="#F2A93B"/>
-    <rect x="120" y="76" width="40" height="14" rx="7" fill="#9AA5B5"/>
-    ${[60, 80, 100, 120, 140, 160, 180].map(x => `<circle cx="${x}" cy="62" r="3.2" fill="#2A4E8C"/>`).join('')}</g>`;
+  // airliner from the side, nose to the right: wings and tail swept back toward the tail
+  return `<g transform="translate(14 22)">
+    <path d="M44 56 L22 10 Q20 4 28 4 L40 4 Q46 4 50 10 L84 56 Z" fill="#F2A93B"/>
+    <path d="M30 70 L6 82 Q2 85 8 86 L24 86 L60 72 Z" fill="#D5DBE5"/>
+    <path d="M30 54 Q30 52 40 52 L230 52 Q262 52 276 62 Q282 68 276 74 Q262 82 230 82 L40 82 Q24 82 22 70 Q22 60 30 54 Z" fill="#F4F6FA"/>
+    <path d="M30 74 L276 74 Q264 82 230 82 L40 82 Q26 82 23 74 Z" fill="#DDE3EC"/>
+    <path d="M250 58 Q262 58 270 64 L252 64 Z" fill="#1C2230" opacity=".85"/>
+    ${[70, 86, 102, 118, 134, 150, 166, 182, 198, 214, 230].map(x => `<rect x="${x}" y="61" width="7" height="8" rx="2.5" fill="#2A4E8C"/>`).join('')}
+    <path d="M178 78 L150 78 L96 120 Q92 124 98 124 L114 124 Z" fill="#C9D1DD"/>
+    <rect x="140" y="90" width="40" height="15" rx="7.5" fill="#9AA5B5"/><rect x="174" y="92" width="7" height="11" rx="2" fill="#5E6878"/>
+  </g>`;
 }
 function searchPage() {
   setTab('suchen');

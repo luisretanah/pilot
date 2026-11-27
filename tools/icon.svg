@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#2A4E8C"/><stop offset="1" stop-color="#14284A"/></linearGradient>
+    <radialGradient id="shell" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#FFD27A"/><stop offset=".55" stop-color="#F2A93B"/><stop offset="1" stop-color="#C97A1C"/></radialGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D5A8A"/><stop offset=".45" stop-color="#16213A"/><stop offset="1" stop-color="#0C1220"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <ellipse cx="540" cy="832" rx="330" ry="34" fill="#000" opacity=".28"/>
+  <!-- shell: rounded crown, chin bar reaching forward -->
+  <path d="M232 650 C205 420 365 222 575 220 C778 218 892 368 900 528 L908 612 C912 700 878 770 812 796 L380 808 C300 810 245 750 232 650 Z" fill="url(#shell)"/>
+  <!-- rear spoiler -->
+  <path d="M300 330 C340 290 400 262 452 250 L470 292 C420 304 372 330 334 362 Z" fill="#1A1F2B"/>
+  <!-- side stripes -->
+  <path d="M240 590 C380 548 500 610 604 652 L894 640 L899 694 L596 710 C486 676 372 624 246 652 Z" fill="#FFFFFF"/>
+  <path d="M246 652 C372 624 486 676 596 710 L899 694 L902 730 L590 748 C480 716 368 668 254 700 Z" fill="#E0483D"/>
+  <!-- visor -->
+  <path d="M540 418 C640 392 800 392 892 438 L904 568 C808 566 658 580 548 598 C512 545 515 466 540 418 Z" fill="url(#visor)"/>
+  <path d="M572 436 C660 418 790 418 860 446 L866 470 C780 452 664 456 584 474 Z" fill="#FFFFFF" opacity=".28"/>
+  <path d="M540 418 C640 392 800 392 892 438 L904 568 C808 566 658 580 548 598 C512 545 515 466 540 418 Z" fill="none" stroke="#1A1F2B" stroke-width="14"/>
+  <!-- neck pad -->
+  <path d="M380 808 L812 796 C800 826 770 842 732 842 L410 846 C380 846 370 828 380 808 Z" fill="#1A1F2B"/>
+  <!-- crown highlight -->
+  <path d="M330 360 C400 280 500 248 580 250" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity=".35"/>
+</svg>

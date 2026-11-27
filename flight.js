@@ -22,12 +22,18 @@ const CITIES = [
   ['cai', 'Kairo', '🇪🇬', 'Kairo', 30.0, 31.2], ['cpt', 'Kapstadt', '🇿🇦', 'Kapstadt', -33.9, 18.4], ['dxb', 'Dubai', '🇦🇪', 'Dubai', 25.2, 55.3],
   ['del', 'Delhi', '🇮🇳', 'Delhi', 28.6, 77.2], ['sin', 'Singapur', '🇸🇬', 'Singapur', 1.35, 103.8], ['pek', 'Peking', '🇨🇳', 'Peking', 39.9, 116.4],
   ['tyo', 'Tokio', '🇯🇵', 'Tokio', 35.7, 139.7], ['syd', 'Sydney', '🇦🇺', 'Sydney', -33.9, 151.2],
+  ['vlc', 'Valencia', '🇪🇸', 'Valencia', 39.5, -0.4], ['buh', 'Bukarest', '🇷🇴', 'Bukarest', 44.4, 26.1],
+  ['fdh', 'Friedrichshafen', '🇩🇪', 'Bodensee', 47.65, 9.48], ['kon', 'Konstanz', '🇩🇪', 'Konstanz', 47.66, 9.18],
+  ['vce', 'Venedig', '🇮🇹', 'Venedig', 45.44, 12.33], ['ist', 'Istanbul', '🇹🇷', 'Istanbul', 41.0, 28.98],
+  ['prg', 'Prag', '🇨🇿', 'Prag', 50.08, 14.44], ['hkg', 'Hongkong', '🇭🇰', 'Hongkong', 22.3, 114.17],
 ].map(([id, name, flag, klex, lat, lon]) => ({ id, name, flag, klex, lat, lon }));
 const CITY = Object.fromEntries(CITIES.map(c => [c.id, c]));
 const km = (a, b) => { const r = Math.PI / 180, x = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
 const BY_DIST = CITIES.filter(c => c.id !== 'gua').sort((a, b) => km(CITY.gua, a) - km(CITY.gua, b)).map(c => c.id);
 
-const S = () => store.get('fl', { at: 'gua', visited: ['gua'], flights: 0, open: BY_DIST.slice(0, 3) });
+// open from the very first flight, besides the nearest three (Luis's choice, 2026-11-27)
+const START = ['bue', 'mia', 'ber', 'vlc', 'buh', 'nyc', 'fdh', 'kon'];
+const S = () => { const s = store.get('fl', { at: 'gua', visited: ['gua'], flights: 0, open: BY_DIST.slice(0, 3) }); START.forEach(id => s.open.includes(id) || s.open.push(id)); return s; };
 const save = s => store.set('fl', s);
 const RANKS = [[0, 'Flugschüler'], [2, 'Copilot'], [4, 'Pilot'], [7, 'Kapitän'], [11, 'Chefpilot']];
 const tierOf = n => RANKS.filter(r => n >= r[0]).length - 1;

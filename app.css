@@ -263,3 +263,4 @@ h2 { font-size: 20px; margin: 0; }
 .qcard.wait { color: var(--ink-3); }
 .court-box { height: min(40dvh, 380px); }
 @media (min-width: 900px) and (orientation: landscape) { .court-box { height: calc(100dvh - 48px - env(safe-area-inset-top)); max-height: 680px; } }
+.opt.long { font-size: 17px; font-weight: 700; line-height: 1.3; }
