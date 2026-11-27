@@ -166,7 +166,11 @@ function home() {
       <span class="go">${flown ? 'Weiterfliegen' : 'Abheben'}</span>
       <svg class="art" viewBox="0 0 300 150" aria-hidden="true">${planeArt()}</svg>
     </a>
-    <div class="soon"><div>Das Match<small>kommt bald</small></div></div>`;
+    <a class="game match-card" href="#/match">
+      <h2>Das Match</h2><p>Jeder Ball bringt ein Wort. Schlag das passende zurück.</p>
+      <span class="go">${Object.keys(store.get('cups', {})).length ? 'Weiterspielen' : 'Aufschlag'}</span>
+      <svg class="art" viewBox="0 0 300 150" aria-hidden="true">${ballArt()}</svg>
+    </a>`;
   bindSearch();
 }
 function carArt(col) {
@@ -178,6 +182,13 @@ function carArt(col) {
     <circle cx="70" cy="70" r="20" fill="#1C2230"/><circle cx="70" cy="70" r="8" fill="#B8BDC7"/>
     <circle cx="210" cy="70" r="20" fill="#1C2230"/><circle cx="210" cy="70" r="8" fill="#B8BDC7"/>
     <text x="120" y="64" font-family="ui-rounded, system-ui" font-weight="800" font-size="16" fill="#fff">8</text></g>`;
+}
+function ballArt() {
+  return `<g transform="translate(150 78)"><g transform="rotate(-30)"><ellipse cx="0" cy="-10" rx="44" ry="56" fill="none" stroke="#fff" stroke-width="9"/>
+    ${[-24, -12, 0, 12, 24].map(x => `<line x1="${x}" y1="-62" x2="${x}" y2="42" stroke="rgba(255,255,255,.55)" stroke-width="2"/>`).join('')}
+    ${[-40, -24, -8, 8, 24].map(y => `<line x1="-40" y1="${y}" x2="40" y2="${y}" stroke="rgba(255,255,255,.55)" stroke-width="2"/>`).join('')}
+    <rect x="-7" y="44" width="14" height="60" rx="7" fill="#1C2230"/></g>
+    <circle cx="78" cy="30" r="20" fill="#D7F04A"/><path d="M62 20 Q78 32 94 22 M62 42 Q78 30 96 40" stroke="#fff" stroke-width="3" fill="none"/></g>`;
 }
 function planeArt() {
   return `<g transform="translate(30 20)">
@@ -280,6 +291,7 @@ async function route() {
   document.body.classList.remove('racing'); view.classList.remove('wide');
   if (window.stopRace) window.stopRace();
   if (window.stopFlight) window.stopFlight();
+  if (window.stopMatch) window.stopMatch();
   const [, page, arg] = decodeURIComponent(location.hash.slice(1)).split('/');
   if (!page) home();
   else if (page === 'suchen') searchPage();
@@ -288,6 +300,7 @@ async function route() {
   else if (page === 'meine') myPage();
   else if (page === 'rennen' && window.racePage) window.racePage(arg);
   else if (page === 'flug' && window.flightPage) window.flightPage(arg);
+  else if (page === 'match' && window.matchPage) window.matchPage(arg);
   else home();
   window.scrollTo(0, 0);
 }

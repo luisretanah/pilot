@@ -244,3 +244,22 @@ h2 { font-size: 20px; margin: 0; }
   .sky-box { height: calc(100dvh - 48px - env(safe-area-inset-top)); max-height: 680px; }
 }
 .panel[hidden] { display: none; }
+
+/* ---------- Das Match ---------- */
+.game.match-card { margin-top: 12px; background: linear-gradient(160deg, #3E9A63, #1F6B43); }
+.racket-art { width: 110px; flex: none; }
+.court-chip { width: 92px; height: 66px; border-radius: 14px; flex: none; position: relative; overflow: hidden; }
+.court-chip i { position: absolute; inset: 10px 16px; border: 2px solid rgba(255,255,255,.85); }
+.court-chip i::after { content: ""; position: absolute; left: -16px; right: -16px; top: 50%; border-top: 3px solid rgba(255,255,255,.95); }
+.court-box { background: #2F5DA8; }
+.board { display: grid; gap: 2px; background: rgba(20, 24, 32, .82); color: #fff; border-radius: 12px; padding: 6px 10px; font-size: 14px; min-width: 150px; }
+.brow { display: grid; grid-template-columns: 1fr 22px 52px; gap: 6px; align-items: center; }
+.brow span { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brow.srv span::after { content: " ●"; color: #D7F04A; font-size: 10px; vertical-align: middle; }
+.brow b { text-align: center; color: #D7F04A; }
+.brow em { font-style: normal; font-weight: 800; text-align: right; }
+.umpire { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); background: rgba(20, 24, 32, .82); color: #fff; padding: 8px 16px; border-radius: 999px; font-weight: 800; font-size: 17px; white-space: nowrap; }
+.mq { font-size: 22px; font-weight: 700; line-height: 1.35; margin: 8px 0 16px; }
+.qcard.wait { color: var(--ink-3); }
+.court-box { height: min(40dvh, 380px); }
+@media (min-width: 900px) and (orientation: landscape) { .court-box { height: calc(100dvh - 48px - env(safe-area-inset-top)); max-height: 680px; } }

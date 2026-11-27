@@ -9,7 +9,9 @@ Write the way a kind teacher explains a word to a third-grader: short, concrete,
 ## Input
 A JSON list. Each item: `w` (the word), `pos` (n noun, v verb, a adjective, d adverb, p preposition,
 k conjunction, r pronoun/article, t particle, z number), `art` (der/die/das), `pl` (plural),
-`wiktionary` (definitions written for adults: the facts to rely on, may be empty).
+`wiktionary` (definitions written for adults: the facts to rely on, may be empty), and sometimes
+`adult_simple` (a plain explanation written for an adult learner: a good starting point, but rewrite it
+for a child; never copy it when it uses words a third-grader does not know).
 
 ## Output
 A JSON list, same order and count, one object per input word:
