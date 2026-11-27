@@ -6,8 +6,11 @@ from playwright.async_api import async_playwright
 OUT = sys.argv[1]; BASE = 'http://127.0.0.1:8766/'
 async def press(pg, req):
     k, v = req.split(':')
-    if k in ('flaps', 'thrust', 'gear'): await pg.click(f'.seg-ctl[data-k="{k}"] button[data-v="{v}"]')
-    else: await pg.click(f'.ctl[data-k="{k}"]')
+    if k == 'hdg':
+        cur = (await pg.evaluate('window.FL.state()'))['hdg']
+        await pg.click(f'.ctl-knob .kb[data-d="{1 if int(v) > cur else -1}"]')
+    elif k in ('flaps', 'thrust'): await pg.click(f'.ctl-lever[data-k="{k}"] .stop[data-v="{v}"]')
+    else: await pg.click(f'[data-k="{k}"]')
 async def fly(pg, name, flights, shots):
     await pg.evaluate(f"localStorage.setItem('wf.fl', JSON.stringify({{at:'gua',visited:['gua'],flights:{flights},open:['mex','pan','hav']}}))")
     await pg.goto(BASE + '#/flug'); await pg.wait_for_selector('.dest')
@@ -26,7 +29,7 @@ async def fly(pg, name, flights, shots):
         need = await pg.evaluate('window.FL && window.FL.need()')
         if need:
             if not wrong_done:
-                await pg.click('.seg-ctl[data-k="gear"] button[data-v="up"]') if 'gear:up' not in need else None
+                await pg.click('.ctl-gear') if 'gear:up' not in need and 'gear:down' not in need else None
                 wrong_done = True; await pg.wait_for_timeout(200)
                 if shots: await pg.screenshot(path=f'{OUT}/{name}-f3-halt.png')
             await press(pg, need[0]); await pg.wait_for_timeout(120)
@@ -49,7 +52,12 @@ async def run(p, name, vp, mobile, dark=False):
     await pg.screenshot(path=f'{OUT}/{name}-f0-home.png', full_page=True)
     # spelling pools per rank
     pools = await pg.evaluate("[0,1,2,3,4].map(t => window.FLgen.landingItems(t, 11).map(i => i.show + '[' + i.gap + ']' + (i.rest||'') + ' / ' + i.opts.join('|')))")
-    for t, items in enumerate(pools): print(name, 'tier', t, len(items), '|', '; '.join(items[:6]))
+    for t, items in enumerate(pools): print(name, 'tier', t, len(items), '|', '; '.join(items[:7]))
+    if name == 'phone':
+        for t in range(5):
+            for run in range(2):
+                pl = await pg.evaluate(f"(()=>{{const p=window.FLgen.flightPlan({t},{{rain:true,cold:true,night:false}},window.FLgen.CITY.ber); return [...p.ground,...p.climb,...p.cruise,...p.approach].map(x=>(x.pre?x.pre+' ':'')+x.text)}})()")
+                print('  rank', t, 'plan', run + 1, '::', ' | '.join(pl))
     for i, fl in enumerate([0, 2, 4, 7, 11] if name == 'phone' else [4]):
         await fly(pg, name, fl, i == 0 or name != 'phone')
     print(name, 'ERRORS:', errs or 'none'); await b.close()
