@@ -317,3 +317,7 @@ h2 { font-size: 20px; margin: 0; }
 .dests.locked .dflag { font-size: 22px; }
 .dests.locked b { font-size: 14px; }
 .dests.locked small { display: none; }
+.epic { font-size: 46px; line-height: 1; }
+.qpic.big { font-size: 76px; margin: 6px 0 0; }
+.opts.picopts { grid-template-columns: repeat(3, 1fr); }
+.opt.picopt { font-size: 52px; min-height: 96px; line-height: 1; }

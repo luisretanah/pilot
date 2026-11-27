@@ -252,6 +252,7 @@ function entryPage(word) {
     <a class="back" href="#/suchen">${ICON.back}Wörterbuch</a>
     <div class="card">
       <div class="entry-head">
+        ${pic(e.w) ? `<span class="epic" aria-hidden="true">${pic(e.w)}</span>` : ''}
         ${e.a ? `<span class="art ${ac}">${e.a}</span>` : ''}
         <span class="word ${ac}">${esc(e.w)}</span>
         <div class="tools">
@@ -325,7 +326,8 @@ async function route() {
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
-window.WF = { $, $$, esc, shuffle, go, store, speak, toast, mine, artClass, exPlain, carArt, ready: () => READY, dict: () => DICT, by: () => BY, view };
+const pic = w => (window.PICS || {})[w] || '';
+window.WF = { pic, $, $$, esc, shuffle, go, store, speak, toast, mine, artClass, exPlain, carArt, ready: () => READY, dict: () => DICT, by: () => BY, view };
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');
 document.addEventListener('DOMContentLoaded', route);
 if (document.readyState !== 'loading') route();

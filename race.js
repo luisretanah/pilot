@@ -66,7 +66,8 @@ function buildRace(c) {
     const kind = c.kinds[i % c.kinds.length];
     const pool = D().filter(e => !used.has(e.w) && fits(e, c, kind));
     // about a third from his own words and earlier mistakes, the rest new
-    const pri = pool.filter(e => my.has(e.w) || miss[e.w + '|' + kind]);
+    // the first circuits lean on words with a picture, so meaning comes with the word
+    const pri = pool.filter(e => my.has(e.w) || miss[e.w + '|' + kind] || (c.lv[0] === 1 && window.WF.pic(e.w)));
     const pick = (pri.length && Math.random() < .35 ? pri : pool)[Math.floor(Math.random() * (pri.length && Math.random() < .35 ? pri : pool).length)];
     const e = pick || pool[0]; if (!e) continue;
     used.add(e.w); items.push(makeItem(e, kind));
@@ -285,7 +286,7 @@ function racePage(id) {
     if (!it) return finish();
     const q = it.kind === 'gk'
       ? `<p class="gk">${esc(it.sentence[1])}<b>${esc(it.sentence[2].toLowerCase())}</b>${esc(it.sentence[3])}</p>`
-      : `<div class="big ${it.kind === 'pl' ? artClass(it.e.a) : ''}">${esc(it.big)}</div>`;
+      : `${window.WF.pic(it.e.w) ? `<div class="qpic" aria-hidden="true">${window.WF.pic(it.e.w)}</div>` : ''}<div class="big ${it.kind === 'pl' ? artClass(it.e.a) : ''}">${esc(it.big)}</div>`;
     $('#qbox').innerHTML = `<div class="card qcard">
       <div class="eyebrow">${esc(it.prompt)}</div>${q}
       <div class="opts ${it.kind === 'art' ? 'arts' : ''}">${it.opts.map((o, i) => `<button class="opt ${it.kind === 'art' ? 'o-' + o : ''}" data-i="${i}">${esc(o)}</button>`).join('')}</div>

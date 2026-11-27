@@ -8,15 +8,16 @@ const { $, $$, esc, shuffle, go, store, speak, view } = window.WF;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
-const ALL = ['reim', 'gegen', 'gruppe', 'familie', 'bedeutung', 'wort', 'luecke', 'silben'];
+const ALL = ['bild', 'bildwort', 'reim', 'gegen', 'gruppe', 'familie', 'bedeutung', 'wort', 'luecke', 'silben'];
+// simple words first: the first tournaments use the Kl. 1/2 school words and lots of pictures
 const CUPS = [
-  { id: 'acapulco', city: 'Acapulco', flag: '🇲🇽', vs: 'Zverev', kinds: ['bedeutung', 'reim', 'silben'], what: 'Bedeutungen, Reime und Silben', court: '#3B6FB6', rally: [1], lv: 2, klex: 'Tennis' },
-  { id: 'miami', city: 'Miami', flag: '🇺🇸', vs: 'Medvedev', kinds: ['gegen', 'luecke', 'wort'], what: 'Gegenteile und Lückensätze', court: '#3E8E7E', rally: [1, 1, 2], lv: 2, klex: 'Tennis' },
-  { id: 'madrid', city: 'Madrid', flag: '🇪🇸', vs: 'Nadal', kinds: ['gruppe', 'bedeutung', 'luecke'], what: 'Was gehört zusammen?', court: '#C8693D', rally: [1, 2], lv: 2, klex: 'Rafael Nadal' },
-  { id: 'paris', city: 'Paris', flag: '🇫🇷', vs: 'Djokovic', kinds: ['familie', 'wort', 'silben', 'reim'], what: 'Wortfamilien und Silben', court: '#C8693D', rally: [1, 2], lv: 2, klex: 'Novak Djokovic' },
+  { id: 'acapulco', city: 'Acapulco', flag: '🇲🇽', vs: 'Zverev', kinds: ['bild', 'bildwort', 'reim'], what: 'Bilder und Reime', court: '#3B6FB6', rally: [1], lv: 1, klex: 'Tennis' },
+  { id: 'miami', city: 'Miami', flag: '🇺🇸', vs: 'Medvedev', kinds: ['bildwort', 'gegen', 'silben'], what: 'Bilder, Gegenteile und Silben', court: '#3E8E7E', rally: [1, 1, 2], lv: 1, klex: 'Tennis' },
+  { id: 'madrid', city: 'Madrid', flag: '🇪🇸', vs: 'Nadal', kinds: ['gruppe', 'bild', 'luecke'], what: 'Was gehört zusammen?', court: '#C8693D', rally: [1, 2], lv: 1, klex: 'Rafael Nadal' },
+  { id: 'paris', city: 'Paris', flag: '🇫🇷', vs: 'Djokovic', kinds: ['familie', 'bedeutung', 'bildwort', 'reim'], what: 'Wortfamilien und Bedeutungen', court: '#C8693D', rally: [1, 2], lv: 2, klex: 'Novak Djokovic' },
   { id: 'london', city: 'London', flag: '🇬🇧', vs: 'Sinner', kinds: ALL, what: 'Alles gemischt', court: '#4E9A4A', rally: [1, 2, 2], lv: 2, klex: 'Tennis' },
-  { id: 'newyork', city: 'New York', flag: '🇺🇸', vs: 'Alcaraz', kinds: ALL, what: 'Alles gemischt, längere Ballwechsel', court: '#2F5DA8', rally: [2], lv: 3, klex: 'Tennis' },
-  { id: 'basel', city: 'Basel', flag: '🇨🇭', vs: 'Federer', kinds: ALL, what: 'Das Finale gegen die Legende', court: '#5B4B8A', rally: [2, 2, 3], lv: 3, klex: 'Roger Federer' },
+  { id: 'newyork', city: 'New York', flag: '🇺🇸', vs: 'Alcaraz', kinds: ALL, what: 'Alles gemischt, längere Ballwechsel', court: '#2F5DA8', rally: [2], lv: 2, klex: 'Tennis' },
+  { id: 'basel', city: 'Basel', flag: '🇨🇭', vs: 'Federer', kinds: ALL, what: 'Das Finale gegen die Legende', court: '#5B4B8A', rally: [2, 2, 3], lv: 2, klex: 'Roger Federer' },
 ];
 const RACKETS = ['#E0483D', '#2C6BE0', '#F2A93B', '#2E9B5A', '#8E5BD9', '#111827', '#EC4899', '#0EA5E9'];
 
@@ -27,21 +28,32 @@ const D = () => window.WF.dict(), BY = () => window.WF.by();
 const norm = w => w.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u');
 const stem = w => norm(w).slice(0, 4);
 const plain = w => !/\s|-/.test(w);
+const words = s => (s || '').split(/\s+/).length;
+const pic = w => window.WF.pic(w);
+const withPic = w => pic(w) ? `${pic(w)} ${w}` : w;
 function q(kind, lv = 2) {
-  const near = (pos, not) => D().filter(e => e.l <= lv && e.m && (!pos || e.p === pos) && !not.has(e.w) && plain(e.w));
+  // short explanations only (at most seven words), so a child can read all three options
+  const near = (pos, not) => D().filter(e => e.l <= lv && e.m && words(e.m[0]) <= 7 && (!pos || e.p === pos) && !not.has(e.w) && plain(e.w));
+  if (kind === 'bild' || kind === 'bildwort') {
+    const nouns = D().filter(e => e.p === 'n' && e.a && e.l <= 2 && pic(e.w));
+    const e = pick(nouns), others = shuffle(nouns.filter(x => pic(x.w) !== pic(e.w))).slice(0, 2), name = `${e.a} ${e.w}`;
+    if (kind === 'bild') return { key: 'p|' + e.w, ball: e.w, prompt: `Welches Bild zeigt ${name}?`, opts: shuffle([pic(e.w), ...others.map(x => pic(x.w))]), ok: pic(e.w), pics: true, why: `${pic(e.w)} ist ${name}.` };
+    return { key: 'q|' + e.w, ball: pic(e.w), big: pic(e.w), prompt: 'Was ist das?', opts: shuffle([name, ...others.map(x => `${x.a} ${x.w}`)]), ok: name, why: `${pic(e.w)} ist ${name}.` };
+  }
   if (kind === 'bedeutung' || kind === 'wort') {
-    const e = pick(D().filter(x => x.l <= lv && x.m && plain(x.w) && ['n', 'v', 'a'].includes(x.p)));
+    const e = pick(D().filter(x => x.l <= lv && x.m && words(x.m[0]) <= 7 && plain(x.w) && ['n', 'v', 'a'].includes(x.p)));
     const others = shuffle(near(e.p, new Set([e.w])).filter(x => x.m[0] !== e.m[0])).slice(0, 2);
     const name = (e.a ? e.a + ' ' : '') + e.w;
     if (kind === 'bedeutung') return { key: 'b|' + e.w, ball: e.w, prompt: `Was bedeutet „${name}“?`, opts: shuffle([e.m[0], ...others.map(x => x.m[0])]), ok: e.m[0], why: `${name}: ${e.m[0]}` };
     return { key: 'w|' + e.w, ball: '?', prompt: `Welches Wort ist das? „${e.m[0]}“`, opts: shuffle([e.w, ...others.map(x => x.w)]), ok: e.w, why: `„${e.m[0]}“ ist ${name}.` };
   }
   if (kind === 'luecke') {
+    // nouns only, with decoys of the same article: only one word makes sense (adjectives often fit twice)
     const mark = e => (e.x || '').match(/⟦(.+?)⟧/);
-    const e = pick(D().filter(x => x.l <= lv && mark(x) && !/\s/.test(mark(x)[1]) && ['n', 'v', 'a'].includes(x.p)));
-    const right = mark(e)[1];
-    const others = shuffle(D().filter(x => x.l <= lv && x.p === e.p && x.w !== e.w && mark(x) && !/\s/.test(mark(x)[1]))).slice(0, 2).map(x => mark(x)[1]);
-    return { key: 'l|' + e.w, ball: '…', prompt: e.x.replace(/⟦.+?⟧/, '___'), opts: shuffle([right, ...others]), ok: right, why: e.x.replace(/[⟦⟧]/g, '') };
+    const ok = x => x.p === 'n' && x.a && x.l <= lv && words(x.x) <= 8 && mark(x) && mark(x)[1] === x.w;
+    const e = pick(D().filter(ok));
+    const others = shuffle(D().filter(x => x.p === 'n' && x.a === e.a && x.l <= lv && x.w !== e.w && plain(x.w))).slice(0, 2).map(x => x.w);
+    return { key: 'l|' + e.w, ball: '…', prompt: 'Welches Wort fehlt?', sentence: e.x.replace(/⟦.+?⟧/, '___'), opts: shuffle([e.w, ...others]), ok: e.w, why: e.x.replace(/[⟦⟧]/g, '') };
   }
   if (kind === 'silben') {
     const e = pick(D().filter(x => x.l <= 2 && x.s && x.s.split('-').length >= 2 && x.s.split('-').length <= 4));
@@ -66,10 +78,10 @@ function q(kind, lv = 2) {
     const names = Object.keys(M.cat), k = pick(names), other = shuffle(names.filter(n => n !== k)).slice(0, 2);
     if (Math.random() < .5) {
       const w = pick(M.cat[k]);
-      return { key: 'k|' + w, ball: k, prompt: `Was gehört zu ${k}?`, opts: shuffle([w, ...other.map(o => pick(M.cat[o]))]), ok: w, why: `${w} gehört zu ${k}.` };
+      return { key: 'k|' + w, ball: k, prompt: `Was gehört zu ${k}?`, opts: shuffle([withPic(w), ...other.map(o => withPic(pick(M.cat[o])))]), ok: withPic(w), why: `${w} gehört zu ${k}.` };
     }
     const three = shuffle(M.cat[k]).slice(0, 3);
-    return { key: 'k|' + k, ball: three.join(', '), prompt: `${three.join(', ')}: Wie heißt die Gruppe?`, opts: shuffle([k, ...other]), ok: k, why: `${three.slice(0, 2).join(', ')} und ${three[2]} sind ${k}.` };
+    return { key: 'k|' + k, ball: three.map(x => pic(x) || x).join(' '), prompt: `${three.map(withPic).join(', ')}: Wie heißt die Gruppe?`, opts: shuffle([k, ...other]), ok: k, why: `${three.slice(0, 2).join(', ')} und ${three[2]} sind ${k}.` };
   }
   // only family words that visibly share the stem (Blüte, blühen), so the link is one a child can see
   const kin = (a, b) => { const x = norm(a), y = norm(b); return x.includes(y.slice(0, 3)) || y.includes(x.slice(0, 3)); };
@@ -286,8 +298,10 @@ async function matchPage(id) {
     const showQ = it => {
       window.MTcur = it; // for tests
       $('#qbox').innerHTML = `<div class="card qcard">
-        <div class="eyebrow">${esc(c.vs)} spielt dir zu</div><p class="mq">${esc(it.prompt)}</p>
-        <div class="opts">${it.opts.map((o, j) => `<button class="opt ${o.length > 16 ? 'long' : ''}" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div></div>`;
+        <div class="eyebrow">${esc(c.vs)} spielt dir zu</div>
+        ${it.big ? `<div class="qpic big" aria-hidden="true">${it.big}</div>` : ''}<p class="mq">${esc(it.prompt)}</p>
+        ${it.sentence ? `<p class="gk">${esc(it.sentence).replace('___', '<b>___</b>')}</p>` : ''}
+        <div class="opts ${it.pics ? 'picopts' : ''}">${it.opts.map((o, j) => `<button class="opt ${it.pics ? 'picopt' : o.length > 16 ? 'long' : ''}" data-j="${j}" ${it.pics ? `aria-label="Bild ${j + 1}"` : ''}>${esc(o)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div></div>`;
       $$('.opt').forEach(b => b.onclick = () => {
         const ok = it.opts[+b.dataset.j] === it.ok, miss = store.get('mmiss', {});
         $$('.opt').forEach(x => { x.disabled = true; if (it.opts[+x.dataset.j] === it.ok) x.classList.add('right'); });

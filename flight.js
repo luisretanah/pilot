@@ -173,7 +173,7 @@ function itemAe(e) { // Ableiten: Baum -> Bäume
   if (e.p !== 'n' || !e.pl || e.l > 2) return null;
   const m = e.pl.match(/äu|ä/); if (!m || /ä/.test(e.w) || norm(e.pl).slice(0, m.index) !== norm(e.w).slice(0, m.index)) return null;
   const right = m[0], wrong = right === 'äu' ? 'eu' : 'e';
-  return { w: 'die ' + e.pl, show: 'die ' + e.pl.slice(0, m.index), rest: e.pl.slice(m.index + right.length), gap: right, opts: shuffle([right, wrong]), why: `Ableiten: ${e.a} ${e.w}, also die ${e.pl}.` };
+  return { w: 'die ' + e.pl, base: e.w, show: 'die ' + e.pl.slice(0, m.index), rest: e.pl.slice(m.index + right.length), gap: right, opts: shuffle([right, wrong]), why: `Ableiten: ${e.a} ${e.w}, also die ${e.pl}.` };
 }
 function itemIe(e) {
   const w = e.w; if (e.l > 2 || /\s|-/.test(w) || !['n', 'v', 'a'].includes(e.p)) return null;
