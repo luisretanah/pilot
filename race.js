@@ -204,6 +204,33 @@ function racePage(id) {
     path(); g.setLineDash([10, 10]); g.strokeStyle = '#E0483D'; g.lineWidth = tw + 8; g.stroke(); g.setLineDash([]);
     path(); g.strokeStyle = dark ? '#2B303A' : '#3A3F4A'; g.lineWidth = tw; g.stroke();
     path(); g.setLineDash([8, 12]); g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 2; g.stroke(); g.setLineDash([]);
+    // scenery: trees and bushes away from the track, a grandstand along the start straight
+    const near = (x, y, d) => P.some(([px, py]) => Math.hypot(px - x, py - y) < d);
+    let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i < 70; i++) {
+      const x = rnd() * W, y = rnd() * H, r = (6 + rnd() * 7) * Math.max(.7, tw / 30);
+      if (near(x, y, tw * .9 + r)) continue;
+      g.fillStyle = 'rgba(0,0,0,.18)'; g.beginPath(); g.arc(x + r * .25, y + r * .3, r, 0, 7); g.fill();
+      g.fillStyle = dark ? '#1F4A2B' : '#2F7D45'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+      g.fillStyle = dark ? '#2A5C37' : '#43A05C'; g.beginPath(); g.arc(x - r * .3, y - r * .3, r * .55, 0, 7); g.fill();
+    }
+    {
+      // grandstand beside the start straight, on the outside of the track
+      const cx = P.reduce((t, q) => t + q[0], 0) / P.length, cy = P.reduce((t, q) => t + q[1], 0) / P.length;
+      // follow the start straight until the track starts to bend
+      const a = P[2], a0 = Math.atan2(P[6][1] - a[1], P[6][0] - a[0]); let j = 8;
+      while (j < P.length / 3 && Math.abs(((Math.atan2(P[j][1] - P[j - 4][1], P[j][0] - P[j - 4][0]) - a0 + 9.42) % 6.28) - 3.14) < .2) j++;
+      const b = P[j - 2], ang2 = Math.atan2(b[1] - a[1], b[0] - a[0]);
+      const nx = -Math.sin(ang2), ny = Math.cos(ang2), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
+      const side = Math.hypot(mx + nx * 10 - cx, my + ny * 10 - cy) > Math.hypot(mx - nx * 10 - cx, my - ny * 10 - cy) ? 1 : -1;
+      const len = Math.min(tw * 7, Math.hypot(b[0] - a[0], b[1] - a[1]) * .92), dep = tw * .62, off = tw * .5 + 6 + dep / 2;
+      g.save(); g.translate(mx + nx * side * off, my + ny * side * off); g.rotate(ang2);
+      g.fillStyle = '#C9CFD8'; g.fillRect(-len / 2, -dep / 2, len, dep);
+      const cols = ['#E0483D', '#2C6BE0', '#F2A93B', '#fff', '#2E9B5A', '#1C2230'];
+      for (let x = -len / 2 + 3; x < len / 2 - 2; x += 4) for (let y = -dep / 2 + 3; y < dep / 2 - 2; y += 4) { g.fillStyle = cols[Math.floor(rnd() * cols.length)]; g.fillRect(x, y, 2.4, 2.4); }
+      g.fillStyle = '#8C939E'; g.fillRect(-len / 2, side > 0 ? dep / 2 - 2 : -dep / 2, len, 2);
+      g.restore();
+    }
     // checkered start line
     const [x0, y0] = P[0], [x1, y1] = P[2], ang = Math.atan2(y1 - y0, x1 - x0);
     g.save(); g.translate(x0, y0); g.rotate(ang);

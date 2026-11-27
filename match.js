@@ -37,7 +37,7 @@ function q(kind, lv = 2) {
   if (kind === 'bild' || kind === 'bildwort') {
     const nouns = D().filter(e => e.p === 'n' && e.a && e.l <= 2 && pic(e.w));
     const e = pick(nouns), others = shuffle(nouns.filter(x => pic(x.w) !== pic(e.w))).slice(0, 2), name = `${e.a} ${e.w}`;
-    if (kind === 'bild') return { key: 'p|' + e.w, ball: e.w, prompt: `Welches Bild zeigt ${name}?`, opts: shuffle([pic(e.w), ...others.map(x => pic(x.w))]), ok: pic(e.w), pics: true, why: `${pic(e.w)} ist ${name}.` };
+    if (kind === 'bild') return { key: 'p|' + e.w, ball: e.w, prompt: `Welches Bild zeigt ${e.a === 'der' ? 'den' : e.a} ${e.w}?`, opts: shuffle([pic(e.w), ...others.map(x => pic(x.w))]), ok: pic(e.w), pics: true, why: `${pic(e.w)} ist ${name}.` };
     return { key: 'q|' + e.w, ball: pic(e.w), big: pic(e.w), prompt: 'Was ist das?', opts: shuffle([name, ...others.map(x => `${x.a} ${x.w}`)]), ok: name, why: `${pic(e.w)} ist ${name}.` };
   }
   if (kind === 'bedeutung' || kind === 'wort') {
@@ -196,10 +196,19 @@ async function matchPage(id) {
     const line = (x1, y1, x2, y2) => { const [a, b] = P(x1, y1), [d, e] = P(x2, y2); ctx.beginPath(); ctx.moveTo(a, b); ctx.lineTo(d, e); ctx.stroke(); };
     line(-1, 0, 1, 0); line(-1, 1, 1, 1); line(-1, 0, -1, 1); line(1, 0, 1, 1); line(-.78, 0, -.78, 1); line(.78, 0, .78, 1);
     line(-.78, .25, .78, .25); line(-.78, .75, .78, .75); line(0, .25, 0, .75);
+    // the stadium: crowd behind the far baseline, the umpire's chair at the net
+    if (!crowd) { crowd = []; let sd = 3; const r = () => (sd = (sd * 9301 + 49297) % 233280) / 233280; for (let i = 0; i < 260; i++) crowd.push([r(), r(), Math.floor(r() * 6)]); }
+    const stand = proj(0, 1.18)[1], cols = ['#E0483D', '#F4F6FA', '#F2A93B', '#2C6BE0', '#2E9B5A', '#1C2230'];
+    ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(0, 0, W, stand);
+    crowd.forEach(([x, y, k]) => { ctx.fillStyle = cols[k]; ctx.beginPath(); ctx.arc(x * W, 6 + y * (stand - 10), 2.6, 0, 7); ctx.fill(); });
+    const [ux, uy] = proj(1.22, .5);
+    ctx.fillStyle = '#2B2F38'; ctx.fillRect(ux - 2, uy - H * .13, 4, H * .13); ctx.fillRect(ux - 9, uy - H * .15, 18, 6);
+    ctx.fillStyle = '#E8C4A0'; ctx.beginPath(); ctx.arc(ux, uy - H * .17, 5, 0, 7); ctx.fill(); ctx.fillStyle = '#2C6BE0'; ctx.fillRect(ux - 5, uy - H * .165, 10, 9);
     // net
     const [nl, ny] = P(-1.1, .5), [nr] = P(1.1, .5);
     ctx.fillStyle = 'rgba(20,24,32,.55)'; ctx.fillRect(nl, ny - H * .05, nr - nl, H * .05);
     ctx.fillStyle = '#fff'; ctx.fillRect(nl, ny - H * .05, nr - nl, 3);
+    ctx.fillStyle = '#2B2F38'; ctx.fillRect(nl - 3, ny - H * .065, 4, H * .065); ctx.fillRect(nr - 1, ny - H * .065, 4, H * .065);
     player(S.op.x, 1.02, '#1C2230', '#C9CED8', true);
     player(S.me.x, -.06, rk, rk, false);
     if (S.ball) {
@@ -232,7 +241,7 @@ async function matchPage(id) {
   }
 
   function shade(hex, p) { const n = parseInt(hex.slice(1), 16), f = v => Math.max(0, Math.min(255, v + p)); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; }
-  let anim = null;
+  let anim = null, crowd = null;
   function frame(t) {
     if (!alive) return;
     if (anim) {

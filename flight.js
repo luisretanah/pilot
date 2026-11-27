@@ -331,6 +331,11 @@ function flightPage(dest) {
       <div class="cockpit">
         <div class="card tower" id="tower"></div>
         <div class="panel" id="panel">
+          <div class="gauges" aria-hidden="true">
+            <div class="gauge"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" class="gface"/>${[...Array(9)].map((_, i) => `<line x1="30" y1="6" x2="30" y2="11" transform="rotate(${-120 + i * 30} 30 30)" class="gtick"/>`).join('')}<line id="spd" x1="30" y1="30" x2="30" y2="10" class="gneedle" transform="rotate(-120 30 30)"/><circle cx="30" cy="30" r="3" fill="#F2A93B"/></svg><small>Tempo</small></div>
+            <div class="gauge"><svg viewBox="0 0 60 60"><defs><clipPath id="hc"><circle cx="30" cy="30" r="26"/></clipPath></defs><g clip-path="url(#hc)"><g id="hor"><rect x="-20" y="-30" width="100" height="60" fill="#3E86D8"/><rect x="-20" y="30" width="100" height="60" fill="#8A5A2B"/><line x1="-20" y1="30" x2="80" y2="30" stroke="#fff" stroke-width="1.5"/></g></g><circle cx="30" cy="30" r="27" fill="none" stroke="#3A4252" stroke-width="3"/><path d="M16 31 h9 l5 4 l5 -4 h9" fill="none" stroke="#F2A93B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Horizont</small></div>
+            <div class="gauge"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" class="gface"/>${[...Array(10)].map((_, i) => `<line x1="30" y1="6" x2="30" y2="10" transform="rotate(${i * 36} 30 30)" class="gtick"/>`).join('')}<line id="alg" x1="30" y1="30" x2="30" y2="9" class="gneedle"/><circle cx="30" cy="30" r="3" fill="#F2A93B"/></svg><small>Höhe</small></div>
+          </div>
           <div class="prow sws">${group(['switch'])}</div>
           <div class="prow pbs">${group(['button', 'knob'])}</div>
           <div class="prow pedestal">${group(['lever', 'gear'])}</div>
@@ -411,7 +416,19 @@ function flightPage(dest) {
     }
   }
   let last = 0;
-  function frame(t) { if (!alive) return; const dt = Math.min(.05, (t - (last || t)) / 1000); last = t; ctx.clearRect(0, 0, W, H); draw(dt); raf = requestAnimationFrame(frame); }
+  // the gauges follow the flight: speed, nose up or down, height
+  const G = { spd: 0, alt: 0, pitch: 0 };
+  function gauges(dt) {
+    const ph = V2.phase, tgt = { spd: ph === 'roll' ? V2.speed / 6 * .7 : ph === 'climb' ? .85 : ph === 'cruise' ? .95 : ph === 'approach' ? .6 : 0, alt: ph === 'climb' ? .7 : ph === 'cruise' ? 1 : ph === 'approach' ? Math.max(.05, 1 - V2.rwy) * .6 : 0, pitch: ph === 'climb' ? 9 : ph === 'approach' ? -4 : 0 };
+    const k = reduce ? 1 : 1 - Math.exp(-dt * 1.2);
+    for (const n in G) G[n] += (tgt[n] - G[n]) * k;
+    const wob = $('#cv').classList.contains('wobble') ? Math.sin(V2.t * 9) * 6 : 0;
+    const sp = $('#spd'), hr = $('#hor'), al = $('#alg'); if (!sp) return;
+    sp.setAttribute('transform', `rotate(${-120 + G.spd * 240} 30 30)`);
+    hr.setAttribute('transform', `rotate(${wob} 30 30) translate(0 ${G.pitch})`);
+    al.setAttribute('transform', `rotate(${G.alt * 330} 30 30)`);
+  }
+  function frame(t) { if (!alive) return; const dt = Math.min(.05, (t - (last || t)) / 1000); last = t; ctx.clearRect(0, 0, W, H); draw(dt); gauges(dt); raf = requestAnimationFrame(frame); }
   alive = true; raf = requestAnimationFrame(frame);
 
   // ----- the panel -----

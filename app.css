@@ -321,3 +321,15 @@ h2 { font-size: 20px; margin: 0; }
 .qpic.big { font-size: 76px; margin: 6px 0 0; }
 .opts.picopts { grid-template-columns: repeat(3, 1fr); }
 .opt.picopt { font-size: 52px; min-height: 96px; line-height: 1; }
+.gauges { display: flex; justify-content: center; gap: 14px; padding-bottom: 4px; }
+.gauge { display: flex; flex-direction: column; align-items: center; gap: 3px; color: #8C93A1; font-size: 11px; font-weight: 700; }
+.gauge svg { width: 62px; height: 62px; }
+.gface { fill: #0C0F14; stroke: #3A4252; stroke-width: 3; }
+.gtick { stroke: #C9CED8; stroke-width: 2; stroke-linecap: round; }
+.gneedle { stroke: #F4F6FA; stroke-width: 2.6; stroke-linecap: round; }
+/* home cards: a little scenery behind each game */
+.game { isolation: isolate; }
+.game::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.game:not(.flight-card):not(.match-card)::before { background: repeating-conic-gradient(rgba(255,255,255,.10) 0 25%, transparent 0 50%) right top / 16px 16px no-repeat; background-size: 16px 16px; -webkit-mask: linear-gradient(90deg, transparent 55%, #000 100%) top / 100% 32px no-repeat; mask: linear-gradient(90deg, transparent 55%, #000 100%) top / 100% 32px no-repeat; }
+.game.flight-card::before { background: radial-gradient(ellipse 60px 22px at 70% 28%, rgba(255,255,255,.22), transparent 70%), radial-gradient(ellipse 80px 26px at 88% 40%, rgba(255,255,255,.16), transparent 70%), radial-gradient(ellipse 50px 18px at 52% 18%, rgba(255,255,255,.14), transparent 70%); }
+.game.match-card::before { background: linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,.14)) 58% 0 / 2px 100% no-repeat, linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,.14)) 0 62% / 100% 2px no-repeat; }
