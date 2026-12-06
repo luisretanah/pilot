@@ -104,7 +104,7 @@ function nextQ(c, n) {
 
 // ---------- sound ----------
 let AC = null;
-const muted = () => !store.get('sound', false);
+const muted = () => store.get('mute', false);
 function ac() { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (AC.state === 'suspended') AC.resume(); return AC; }
 function noise(dur, freq, vol, q = 1) {
   const a = ac(); if (!a || muted()) return;
@@ -178,7 +178,7 @@ async function matchPage(id) {
       <div class="qbox" id="qbox"></div>
     </div>`;
   $('#quit').onclick = () => go('#/match');
-  $('#mute').onclick = ev => { store.set('sound', muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; };
+  $('#mute').onclick = ev => { store.set('mute', !muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; };
 
   // court drawing: seen from behind his baseline, opponent at the top
   const cv = $('#cv'), ctx = cv.getContext('2d'); let W = 0, H = 0;

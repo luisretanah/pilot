@@ -240,7 +240,7 @@ function landingItems(tier, n) {
 
 // ---------- sound ----------
 let AC = null, jet = null;
-const muted = () => !store.get('sound', false);
+const muted = () => store.get('mute', false);
 function ac() { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (AC.state === 'suspended') AC.resume(); return AC; }
 function tone(f, d, type = 'sine', v = .1, w = 0, slide) {
   const a = ac(); if (!a || muted()) return;
@@ -343,7 +343,7 @@ function flightPage(dest) {
       </div>
     </div>`;
   $('#quit').onclick = () => go('#/flug');
-  $('#mute').onclick = ev => { store.set('sound', muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; jetLevel(muted() ? 0 : P.thrust ? P.thrust + 1 : (P.engL || P.engR ? 1 : 0)); };
+  $('#mute').onclick = ev => { store.set('mute', !muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; jetLevel(muted() ? 0 : P.thrust ? P.thrust + 1 : (P.engL || P.engR ? 1 : 0)); };
 
   // ----- the view through the windshield -----
   const cv = $('#cv'), ctx = cv.getContext('2d');
