@@ -91,7 +91,7 @@ function trackPath(pts) { const p = catmull(pts, 10); return 'M' + p.map(q => (q
 
 // ---------- sound (generated in the browser) ----------
 let AC = null, engine = null;
-const muted = () => store.get('mute', false);
+const muted = () => !store.get('sound', false);
 function ac() { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (AC.state === 'suspended') AC.resume(); return AC; }
 function tone(freq, dur, type = 'sine', vol = .12, when = 0, slide) {
   const a = ac(); if (!a || muted()) return;
@@ -177,7 +177,7 @@ function racePage(id) {
       <div class="qbox" id="qbox"></div>
     </div>`;
   $('#quit').onclick = () => go('#/rennen');
-  $('#mute').onclick = ev => { store.set('mute', !muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; if (muted()) engineOff(); else if (alive) engineOn(); };
+  $('#mute').onclick = ev => { store.set('sound', muted()); ev.currentTarget.textContent = muted() ? '🔇' : '🔊'; if (muted()) engineOff(); else if (alive) engineOn(); };
 
   // geometry
   const cv = $('#cv'), ctx = cv.getContext('2d');
