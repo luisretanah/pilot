@@ -103,19 +103,10 @@ function pickVoice() {
   deVoice = vs.find(v => /premium|enhanced|erweitert/i.test(v.name)) || vs.find(v => /Anna|Helena|Petra|Markus|Yannick|Martin/i.test(v.name)) || vs[0] || null;
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', pickVoice) : (speechSynthesis.onvoiceschanged = pickVoice); }
-let audioReady = false;
-// iPhone: route sound like a media app, so it plays through the speaker (Safari 17+ Audio Session API),
-// and play a moment of silence once from the tap to open the audio channel
-function iphoneAudio() {
-  if (audioReady) return; audioReady = true;
-  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
-  try { const a = new Audio('data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'); a.setAttribute('playsinline', ''); a.play().catch(() => {}); } catch (e) {}
-}
 let talking = [];  // keep the sentences referenced, or phones drop them mid-sentence
 function speak(text) {
   const S = window.speechSynthesis;
   if (!S || !window.SpeechSynthesisUtterance) return toast('Vorlesen geht hier nicht');
-  iphoneAudio();
   if (!deVoice) pickVoice();
   const parts = (String(text).match(/[^.!?]+[.!?]*/g) || [String(text)]).map(t => t.trim()).filter(Boolean);
   let warned = false;
@@ -126,13 +117,12 @@ function speak(text) {
     u.onerror = e => { if (!warned && !/interrupted|canceled/.test(e.error)) { warned = true; toast('Vorlesen geht gerade nicht'); } };
     return u;
   });
-  // the iPhone only speaks from inside a tap, so speak right away; stop first only if something is playing
-  const busy = S.speaking || S.pending, mine = talking;
+  // cancel right before speak swallows the new sentence on iPhone and Android: only cancel when something is playing
+  const busy = S.speaking || S.pending;
   if (busy) S.cancel();
   if (S.paused) S.resume();
-  mine.forEach(u => S.speak(u));
-  // some phones swallow the sentence right after a stop: try once more if nothing started
-  if (busy) setTimeout(() => { if (talking === mine && !S.speaking && !S.pending) mine.forEach(u => S.speak(u)); }, 300);
+  const go = () => talking.forEach(u => S.speak(u));
+  busy ? setTimeout(go, 120) : go();
 }
 let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 1800); }
